@@ -1,4 +1,4 @@
-fetched_at=2026-12-04T17:45:30.033Z
+fetched_at=2026-12-05T02:43:34.104Z
 url=https://www.inven.co.kr/webzine/calendar/
 status=200
 error=

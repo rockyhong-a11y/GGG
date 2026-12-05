@@ -2,7 +2,7 @@
   "meta": {
     "title": "GNW — Game New Watch",
     "description": "인벤 발매 캘린더 기반 주요 게임 일정",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "version": 10,
     "sources": [
       {
@@ -18,7 +18,7 @@
       },
       {
         "name": "RuliwebNews",
-        "added": 106
+        "error": "https://bbs.ruliweb.com/news=0,https://bbs.ruliweb.com/news?page=2=0,https://bbs.ruliweb.com/news?page=3=0,https://bbs.ruliweb.com/news/board/1001=0,https://bbs.ruliweb.com/news/board/1001?page=2=0"
       },
       {
         "name": "GameDetails",
@@ -35712,7 +35712,7 @@
       "genres": [],
       "releaseDate": "2026-12-05",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -35760,7 +35760,7 @@
       "genres": [],
       "releaseDate": "2026-12-05",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
