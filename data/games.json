@@ -2,7 +2,7 @@
   "meta": {
     "title": "GNW — Game New Watch",
     "description": "인벤 발매 캘린더 기반 주요 게임 일정",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "version": 10,
     "sources": [
       {
@@ -14,21 +14,21 @@
     "pipeline": [
       {
         "name": "Inven",
-        "added": 1300
+        "added": 1302
       },
       {
         "name": "RuliwebNews",
-        "added": 106
+        "error": "https://bbs.ruliweb.com/news=0,https://bbs.ruliweb.com/news?page=2=0,https://bbs.ruliweb.com/news?page=3=0,https://bbs.ruliweb.com/news/board/1001=0,https://bbs.ruliweb.com/news/board/1001?page=2=0"
       },
       {
         "name": "GameDetails",
-        "added": 0
+        "added": 2
       }
     ],
     "counts": {
-      "total": 1260,
+      "total": 1262,
       "curated": 32,
-      "collected": 1300,
+      "collected": 1302,
       "news": 104
     }
   },
@@ -35808,7 +35808,7 @@
       "genres": [],
       "releaseDate": "2026-12-07",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -35856,7 +35856,7 @@
       "genres": [],
       "releaseDate": "2026-12-07",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -35904,7 +35904,7 @@
       "genres": [],
       "releaseDate": "2026-12-07",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -41731,6 +41731,97 @@
         {
           "t": "yt",
           "v": "WXcEW1nVO1k"
+        }
+      ]
+    },
+    {
+      "id": "inven-14355",
+      "title": "FishOmatic",
+      "titleKr": "피시오매틱",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#27ae60",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14355",
+      "trailer": "https://www.youtube.com/results?search_query=FishOmatic%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "피시오매틱은 바닷가 섬에서 자동화와 경영을 엮어 나가는 아늑한 시뮬레이션 게임이다. 플레이어는 로봇을 활용해 물고기를 수집하고, 이를 가공하는 생산 라인을 차근차근 확장하며 자신만의 물고기 공장을 키워 간다. 낚시 위치를 탐색하고 설비를 늘리는 흐름이 중심이라서, 부담 없이 천천히 효율을 다듬는 재미를 기대할 수 있다."
+        },
+        {
+          "t": "p",
+          "v": "이 작품은 초보자도 쉽게 접근할 수 있도록 설계된 점을 내세우며, 섬과 마을 사이를 오가며 느긋한 분위기를 이어 간다. 귀여운 분위기와 자동화 운영의 만족감을 함께 노린 구성이어서, 복잡한 조작보다 계획 세우기와 성장 체감에 초점이 맞춰져 있다. 혼자서 조용히 파고들기 좋은 타입의 게임으로 보인다."
+        },
+        {
+          "t": "p",
+          "v": "현재 스팀 상점에서는 아직 정식 출시 전으로 표시되며, 공식 페이지에 공개된 정보만으로는 플랫폼별 확정 일자는 확인되지 않는다. 공개된 소개와 영상 기준으로는 PC용 작품이며, 향후 정식 출시와 함께 콘텐츠가 더 확장될 가능성이 있다. 지금은 개발 중 단계의 작품으로 보는 것이 가장 정확하다."
+        }
+      ]
+    },
+    {
+      "id": "inven-14354",
+      "title": "Chrono Seoul",
+      "titleKr": "크로노 서울",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Xbox Series",
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#16a085",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14354",
+      "trailer": "https://www.youtube.com/results?search_query=Chrono%20Seoul%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "가까운 미래의 서울을 배경으로 한 덱빌딩 액션 게임이다. 플레이어는 예지 능력과 기계 팔을 활용해 적의 행동을 읽고, 공격과 방어, 회피를 카드와 턴 기반 전투로 풀어낸다. 서울의 익숙한 공간이 종말 이후의 도시로 재해석되며, 몬스터와 각종 위협이 등장하는 것이 특징이다."
+        },
+        {
+          "t": "p",
+          "v": "공식 채널과 스팀 페이지 기준으로 아직 정식 출시 전이며, 데모와 플레이 테스트를 통해 완성도를 다듬는 단계다. 개발사는 스팀 플레이 테스트와 공식 데모 공개를 예고했고, 정식 출시는 2027년 7월을 목표로 하고 있다."
+        },
+        {
+          "t": "p",
+          "v": "도시 생존과 덱빌딩을 결합한 어반 판타지 콘셉트가 강한 작품이다. 한국적 배경을 전면에 내세우면서도 전투는 카드 조합과 예측 중심의 시스템으로 설계돼 전략적인 손맛을 강조한다."
         }
       ]
     },
