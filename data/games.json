@@ -2,7 +2,7 @@
   "meta": {
     "title": "GNW — Game New Watch",
     "description": "인벤 발매 캘린더 기반 주요 게임 일정",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "version": 10,
     "sources": [
       {
@@ -14,21 +14,21 @@
     "pipeline": [
       {
         "name": "Inven",
-        "added": 1310
+        "added": 1318
       },
       {
         "name": "RuliwebNews",
-        "added": 106
+        "error": "https://bbs.ruliweb.com/news=0,https://bbs.ruliweb.com/news?page=2=0,https://bbs.ruliweb.com/news?page=3=0,https://bbs.ruliweb.com/news/board/1001=0,https://bbs.ruliweb.com/news/board/1001?page=2=0"
       },
       {
         "name": "GameDetails",
-        "added": 0
+        "added": 8
       }
     ],
     "counts": {
-      "total": 1269,
+      "total": 1277,
       "curated": 32,
-      "collected": 1310,
+      "collected": 1318,
       "news": 104
     }
   },
@@ -1797,6 +1797,54 @@
         {
           "t": "yt",
           "v": "xhClV-7ixjU"
+        }
+      ]
+    },
+    {
+      "id": "inven-14367",
+      "title": "RAIDEN FIGHTERS REMIX COLLECTION",
+      "titleKr": "라이덴 파이터즈 리믹스 컬렉션",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "2026-02-26",
+      "eventType": "release",
+      "status": "released",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#8e44ad",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14367",
+      "trailer": "https://youtu.be/R4qec5IGJI8",
+      "content": [
+        {
+          "t": "p",
+          "v": "라이덴 파이터즈 리믹스 컬렉션은 세이부 카이하츠의 아케이드 슈팅 3부작인 라이덴 파이터즈, 라이덴 파이터즈 2, 라이덴 파이터즈 제트를 한데 묶은 합본작이다. 일본판과 해외판을 모두 수록해 취향에 따라 선택할 수 있고, 리믹스 편곡 BGM과 사운드 플레이어, 벽지 커스터마이즈, 세로 화면 모드 같은 현대식 편의 기능을 더했다."
+        },
+        {
+          "t": "p",
+          "v": "기본적으로 점수 경쟁과 고속 전개에 초점을 둔 정통 종스크롤 슈팅 감각을 유지하면서도, 연사 설정과 연습 모드, 재시작 기능을 넣어 진입 장벽을 낮췄다. 원작 특유의 박력 있는 보스전과 파고들수록 깊어지는 루트 공략 재미를 살렸고, 수록곡 30곡의 리믹스 사운드트랙으로 분위기를 새롭게 구성했다."
+        },
+        {
+          "t": "p",
+          "v": "패키지와 다운로드 버전으로 발매되었으며, 플랫폼은 닌텐도 스위치와 플레이스테이션 4, 플레이스테이션 5다. 공식 사이트 기준 출시일은 2026년 2월 26일이며, 단품 다운로드판도 별도로 제공된다. 라이덴 파이터즈 시리즈를 현대 기기로 다시 즐기고 싶은 이용자에게 맞는 복각 컬렉션이다."
+        },
+        {
+          "t": "yt",
+          "v": "R4qec5IGJI8"
         }
       ]
     },
@@ -36724,7 +36772,7 @@
       "genres": [],
       "releaseDate": "2026-12-11",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -36770,7 +36818,7 @@
       "genres": [],
       "releaseDate": "2026-12-11",
       "eventType": "event",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -36805,7 +36853,7 @@
       "genres": [],
       "releaseDate": "2026-12-11",
       "eventType": "update",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -36853,7 +36901,7 @@
       "genres": [],
       "releaseDate": "2026-12-11",
       "eventType": "ea",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -36899,7 +36947,7 @@
       "genres": [],
       "releaseDate": "2026-12-11",
       "eventType": "event",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -37630,6 +37678,44 @@
         {
           "t": "yt",
           "v": "PQcGpEa3UJw"
+        }
+      ]
+    },
+    {
+      "id": "inven-14370",
+      "title": "LUFONA: 리올의 녹턴",
+      "titleKr": "LUFONA: 리올의 녹턴",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC",
+        "Xbox Series",
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-01",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#ff4655",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14370",
+      "trailer": "https://www.youtube.com/results?search_query=LUFONA%3A%20%EB%A6%AC%EC%98%AC%EC%9D%98%20%EB%85%B9%ED%84%B4%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "LUFONA: 리올의 녹턴은 언바운드가 개발 중인 3D 액션 퍼즐 어드벤처 게임이다. 빛을 품은 주인공 리올이 영원한 밤에 갇힌 성에서 최후의 의식 전에 여덟 명의 빛의 아이들을 구하는 이야기를 그린다. 이 작품에서는 모든 상호작용이 주인공에게 빛을 내게 하는 동시에 적의 표적이 되도록 작동하며, 공격과 상호작용을 멈추면 적의 눈을 피해 탐험할 수 있다. 전투에서는 빛을 이용한 공격과 근접 전투, 회피, 함정 등을 조합해 맞서게 된다. 회차를 거듭하며 얻는 지식은 검은 책을 통해 이어지고, 시간에 따라 발생하는 사건과 선택이 새로운 경로와 결말의 변화를 만든다."
         }
       ]
     },
@@ -39263,6 +39349,50 @@
         {
           "t": "yt",
           "v": "aNArWYRBPps"
+        }
+      ]
+    },
+    {
+      "id": "inven-14363",
+      "title": "HUMANKIND 2",
+      "titleKr": "휴먼카인드2(HUMANKIND 2)",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-03-16",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#4a90d9",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14363",
+      "trailer": "https://www.youtube.com/results?search_query=HUMANKIND%202%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "휴먼카인드2는 역사 기반 턴제 전략을 바탕으로 문명 성장과 환경 변화의 상호작용을 강조한 작품이다. 숲, 사막, 극지방 등 7개 생태에 따라 문명 발전 방식이 달라지며, 생태별 자원과 도전 과제, 발전 트리와 관습이 다르게 구성된다. 정착지 선택은 도시 성장에 직접적인 영향을 주고, 새로 도입된 적응 시스템을 통해 주변 환경에 맞는 특성과 능력을 해금할 수 있다."
+        },
+        {
+          "t": "p",
+          "v": "자원을 소비하고 문명을 발전시키는 과정은 지역 조건과 자원 가용성, 전 지구적 기후에 영향을 미치며, 환경적 압박에 따라 사회적·서사적 과제가 발생한다. 이용자는 당장의 번영을 위한 선택이 장기적으로 남길 결과와 환경에 적응하는 방식을 함께 고려해야 한다. 도시 건설, 기술 개발, 동맹과 군대 지휘까지 초기 정착지부터 현대 시대까지 이어지며, 변화하는 자연환경과 기후 위기가 매 플레이마다 다른 전략적 변수를 만든다."
+        },
+        {
+          "t": "p",
+          "v": "개발팀은 얼리 액세스 기간 동안 이용자 의견을 반영해 시스템을 개선하고 정기 업데이트로 콘텐츠를 추가할 계획이다. 인사이더스 프로그램 등록자는 향후 비공개 테스트에 참여할 수 있으며, 게임은 스팀 PC 플랫폼을 지원한다."
         }
       ]
     },
@@ -42016,6 +42146,220 @@
         {
           "t": "yt",
           "v": "WXcEW1nVO1k"
+        }
+      ]
+    },
+    {
+      "id": "inven-14368",
+      "title": "Just Another Soldier",
+      "titleKr": "저스트 어나더 솔저",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Xbox Series",
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#2980b9",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14368",
+      "trailer": "https://youtu.be/ivzDgsSy_NQ",
+      "content": [
+        {
+          "t": "p",
+          "v": "전장의 한 병사가 되어 트로이 전선을 지키는 액션 로그라이트 디펜스 게임이다. 플레이어는 평범한 병사 한 명을 직접 조작해 성벽을 방어하고, 죽더라도 전장 어딘가의 다른 아군으로 다시 깨어나 전투를 이어간다. 병사의 몸이 아니라 영혼에 강화가 귀속되는 구조라서 전투 중 획득한 성장 요소가 계속 이어진다."
+        },
+        {
+          "t": "p",
+          "v": "게임은 포세이돈, 아레스, 하데스, 크로노스 같은 신들의 힘을 빌려 빌드를 구성하는 방식이다. 카드 선택으로 능력을 쌓고, 근접전과 원거리전을 오가며 수천 명의 적과 괴물의 공세를 막아낸다. 1인칭과 3인칭 시점을 모두 지원해 전장의 밀도감과 전체 상황 파악을 함께 노린다."
+        },
+        {
+          "t": "p",
+          "v": "공성 무기 운용도 핵심이다. 배치 단계에서 병사를 원하는 곳에 두고, 발리스타나 투석기, 트레뷰셋, 스콜피온 같은 장비를 설치한 뒤 직접 조준해 사용할 수 있다. 전투 사이에는 망치로 성벽을 수리하고, 업그레이드와 방어 구조를 정비하며 다음 파도를 준비하게 된다."
+        },
+        {
+          "t": "yt",
+          "v": "ivzDgsSy_NQ"
+        }
+      ]
+    },
+    {
+      "id": "inven-14366",
+      "title": "BioShock: Memento Mori",
+      "titleKr": "바이오쇼크: 메멘토 모리",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Xbox Series",
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#00c2cb",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14366",
+      "trailer": "https://www.youtube.com/results?search_query=BioShock%3A%20Memento%20Mori%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "바이오쇼크: 메멘토 모리는 바이오쇼크 시리즈의 신작으로, 2K가 TGA 2026에서 처음 공개했다. 부제인 메멘토 모리는 자신의 죽음을 기억하라는 뜻의 라틴어로, 시리즈가 이어 온 인간의 욕망과 신념, 이상향의 붕괴 같은 철학적 소재를 연상시킨다. 이번 공개만으로는 구체적인 출시 시점이나 플랫폼 정보는 확인되지 않았으며, 현재는 개발 단계로 정리할 수 있다."
+        },
+        {
+          "t": "p",
+          "v": "작품은 바이오쇼크 인피니트 이후 오랜만에 등장한 시리즈 신작으로 소개됐다. 기사에서는 정식 후속작이라는 점과 함께 개발 과정이 여러 차례 조정됐다는 사실이 언급됐지만, 게임의 세부 시스템이나 배경, 플레이 방식은 아직 공개되지 않았다. 따라서 현 단계에서는 시리즈의 정체성을 잇는 새로운 프로젝트라는 정보만 반영하는 것이 적절하다."
+        },
+        {
+          "t": "p",
+          "v": "개발은 2K 산하의 클라우드 챔버가 맡고 있으며, 시리즈 총괄 체제 재정비 이후 다시 추진되고 있다. 기사에 명시된 공식 홈페이지, 스팀 주소, 추가 플랫폼 일정은 확인되지 않아 비워 두었다. 정보가 더 공개되면 장르와 출시 일정, 지원 플랫폼이 구체화될 것으로 보인다."
+        }
+      ]
+    },
+    {
+      "id": "inven-14364",
+      "title": "TALES OF THE ABYSS Reprise",
+      "titleKr": "테일즈 오브 디 어비스: 리프라이즈",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC",
+        "Xbox Series",
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#9b59b6",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14364",
+      "trailer": "https://www.youtube.com/results?search_query=TALES%20OF%20THE%20ABYSS%20Reprise%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "테일즈 오브 디 어비스: 리프라이즈는 2005년 발매된 테일즈 오브 디 어비스의 이야기와 캐릭터를 바탕으로 비주얼과 전투를 새롭게 구성한 RPG다. 원작의 시나리오를 맡았던 다쿠미 미야지마가 다시 참여해 주인공 루크 폰 파브레에 초점을 맞춘 이야기를 재구성했다. 그래픽은 원작의 따뜻하고 다양한 색채를 셀화풍으로 표현했으며, 캐릭터 모델링에도 다양한 표정을 반영해 보다 현대적인 연출을 더했다. 전투에서는 루크를 직접 조작하며 포님을 활용하는 액션과, 변경된 배틀 시스템을 통해 전투 스타일을 전환하는 플레이를 즐길 수 있다. 예언이 세계의 질서와 일상까지 지배하는 배경 속에서 루크는 동료들과의 만남과 국가 간 대립을 거치며 세계의 진실과 자신의 정체성을 마주하게 된다."
+        }
+      ]
+    },
+    {
+      "id": "inven-14362",
+      "title": "Besiege Together",
+      "titleKr": "비시즈 투게더(Besiege Together)",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#00c2cb",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14362",
+      "trailer": "https://www.youtube.com/results?search_query=Besiege%20Together%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "비시즈 투게더는 최대 4명의 플레이어가 함께 공성 병기를 제작하고 직접 운용해 적의 요새를 공략하는 협동 액션 게임이다. 전작의 핵심이었던 자유도 높은 기계 제작 시스템과 물리 기반 파괴 효과를 계승하면서, 제작부터 전장 운용까지 플레이어 간 협동을 중심에 둔 구조로 설계됐다."
+        },
+        {
+          "t": "p",
+          "v": "각종 부품을 조합해 병기를 만들고 실제 전장에서 운용하는 과정에서 물리적 변수가 발생하며, 이에 대응해 살아남는 플레이가 중요하다. 공성전을 통해 얻는 전리품으로 새로운 제작 부품과 장비를 해금하는 성장 요소도 포함됐다."
+        },
+        {
+          "t": "p",
+          "v": "전작과 달리 협동 자체를 핵심 콘텐츠로 삼은 점이 특징이며, 2027년 말 PC 스팀 출시를 목표로 공개됐다."
+        }
+      ]
+    },
+    {
+      "id": "inven-14361",
+      "title": "Koongya Restaurantz",
+      "titleKr": "쿵야 레스토랑즈",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#7b5cff",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14361",
+      "trailer": "https://www.youtube.com/results?search_query=Koongya%20Restaurantz%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "쿵야 레스토랑즈는 넷마블 콘텐츠 마케팅 자회사 엠엔비가 전개하는 쿵야 IP 스핀오프 브랜드다. 공식 브랜드 사이트에서 레스토랑 콘셉트의 세계관, 크루 소개, 메뉴 설정을 운영하며, 양파쿵야를 중심으로 다시 뭉친 쿵야들의 레스토랑 재건 이야기를 보여준다. 브랜드 소개와 히스토리에서 현대사회로 돌아온 양파쿵야가 레스토랑을 되살리기 위해 쿵야들을 모으는 서사가 확인된다."
         }
       ]
     },
