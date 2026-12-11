@@ -1,15 +1,15 @@
-diag_at=2026-12-11T02:23:31.275Z
-game_targets=23
-game inven-14370 https://www.inven.co.kr/webzine/calendar/game/14370 status=200 len=127256
-  title=LUFONA: 리올의 녹턴 - 게임 캘린더 - 인벤
+diag_at=2026-12-11T10:43:50.031Z
+game_targets=38
+game inven-14376 https://www.inven.co.kr/webzine/calendar/game/14376 status=200 len=124156
+  title=인저스티스3 - 게임 캘린더 - 인벤
   og=PC·콘솔·모바일 신작 게임 출시 일정을 한눈에. CBT, OBT, DLC, 업데이트 일정까지 빠짐없이 정리한 인벤 게임 캘린더로 다가올 게임을 미리 확인하세요.
   signals=application/ld+json
-game inven-14363 https://www.inven.co.kr/webzine/calendar/game/14363 status=200 len=124439
-  title=휴먼카인드2(HUMANKIND 2) - 게임 캘린더 - 인벤
+game inven-14391 https://www.inven.co.kr/webzine/calendar/game/14391 status=200 len=128365
+  title=심슨: 히트 앤 런 - 게임 캘린더 - 인벤
   og=PC·콘솔·모바일 신작 게임 출시 일정을 한눈에. CBT, OBT, DLC, 업데이트 일정까지 빠짐없이 정리한 인벤 게임 캘린더로 다가올 게임을 미리 확인하세요.
   signals=application/ld+json
-game inven-14367 https://www.inven.co.kr/webzine/calendar/game/14367 status=200 len=124800
-  title=라이덴 파이터즈 리믹스 컬렉션 - 게임 캘린더 - 인벤
+game inven-14401 https://www.inven.co.kr/webzine/calendar/game/14401 status=200 len=122576
+  title=머신 마인드 - 게임 캘린더 - 인벤
   og=PC·콘솔·모바일 신작 게임 출시 일정을 한눈에. CBT, OBT, DLC, 업데이트 일정까지 빠짐없이 정리한 인벤 게임 캘린더로 다가올 게임을 미리 확인하세요.
   signals=application/ld+json
 img noref status=200 type=image/jpeg .../column/webzine3/gamelogo/2026/i1409545369.jpg
