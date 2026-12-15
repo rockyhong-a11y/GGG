@@ -14,11 +14,11 @@
     "pipeline": [
       {
         "name": "Inven",
-        "added": 1351
+        "added": 1356
       },
       {
         "name": "RuliwebNews",
-        "added": 104
+        "error": "https://bbs.ruliweb.com/news=0,https://bbs.ruliweb.com/news?page=2=0,https://bbs.ruliweb.com/news?page=3=0,https://bbs.ruliweb.com/news/board/1001=0,https://bbs.ruliweb.com/news/board/1001?page=2=0"
       },
       {
         "name": "GameDetails",
@@ -26,9 +26,9 @@
       }
     ],
     "counts": {
-      "total": 1310,
+      "total": 1314,
       "curated": 32,
-      "collected": 1351,
+      "collected": 1356,
       "news": 100
     }
   },
@@ -38582,6 +38582,54 @@
       ]
     },
     {
+      "id": "inven-14411",
+      "title": "Delve Survivors: A Dungeon Roguelike",
+      "titleKr": "델브 서바이버즈: 던전 로그라이크",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "Switch"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-21",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#d98324",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1640805563.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14411",
+      "trailer": "https://www.youtube.com/results?search_query=Delve%20Survivors%3A%20A%20Dungeon%20Roguelike%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "그리드 기반 턴제 던전 탐험에 서바이버 액션을 결합한 작품으로, 플레이어는 이동 경로와 위치를 직접 정해 절차적으로 생성되는 던전을 탐험한다. 적과 싸워 전리품을 모으고 레벨이 오르면 범위 공격, 상태 이상, 소환 능력 등을 조합해 자신만의 빌드를 구성한다."
+        },
+        {
+          "t": "p",
+          "v": "전투에서는 턴마다 스킬이 자동으로 발동하며, 적의 공격 속도에 맞춰 전투를 이어 가는 방식이다. 희귀·전설 등급의 무기, 방어구, 장신구를 활용해 전투 구성을 다듬을 수 있고, 탐험 사이에는 마을에서 장비를 강화하며 직업별 능력치를 높여 다음 도전을 준비한다."
+        },
+        {
+          "t": "p",
+          "v": "모험 무대는 거미가 들끓는 동굴, 저주받은 묘지, 얼어붙은 동굴 등 9개 던전과 총 100층 규모의 심연 던전으로 나뉜다. 게임 모드는 사망 시 유지되는 요소에 따라 Casual Mode, Casual Rogue, HardCore로 구분되며, 각각 전리품과 진행 상황의 보존 여부가 다르다."
+        },
+        {
+          "t": "img",
+          "v": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1640805563.jpg"
+        }
+      ]
+    },
+    {
       "id": "inven-13747",
       "title": "Arizona Sunshine",
       "titleKr": "애리조나 선샤인",
@@ -42618,6 +42666,150 @@
         {
           "t": "yt",
           "v": "WXcEW1nVO1k"
+        }
+      ]
+    },
+    {
+      "id": "inven-14414",
+      "title": "드래곤 플라이트 키우기(가칭)",
+      "titleKr": "드래곤 플라이트 키우기(가칭)",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "Mobile"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#f0c419",
+      "image": null,
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14414",
+      "trailer": "https://www.youtube.com/results?search_query=%EB%93%9C%EB%9E%98%EA%B3%A4%20%ED%94%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%ED%82%A4%EC%9A%B0%EA%B8%B0(%EA%B0%80%EC%B9%AD)%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "드래곤 플라이트를 바탕으로 한 방치형 수집 모바일 게임이다. 원작의 세계관과 친숙한 분위기를 이어받되, 새로운 이야기로 다시 풀어낸다."
+        },
+        {
+          "t": "p",
+          "v": "플레이어는 드래곤을 성장시키고 속성에 맞게 덱을 구성해 전투를 준비한다. 방치형 장르의 접근성에 전략적인 육성 요소를 더한 것이 특징이다."
+        },
+        {
+          "t": "p",
+          "v": "속도감 있는 필드 액션이 더해져 성장과 전투의 흐름을 함께 즐길 수 있다. 주인공 써니와 엘리자베스를 중심으로 원작과 다른 전개가 이어진다."
+        }
+      ]
+    },
+    {
+      "id": "inven-14413",
+      "title": "Wonderdeck",
+      "titleKr": "원더덱",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#00a8cc",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1227486223.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14413",
+      "trailer": "https://youtu.be/M8_IdDscA8E",
+      "content": [
+        {
+          "t": "p",
+          "v": "원더덱은 이상한 나라의 앨리스를 모티브로 한 싱글 플레이 PC 게임으로, 잃어버린 부모를 찾아 나서는 앨리스의 모험을 따라간다. 플레이어는 스테이지를 돌파하면서 메모리 카드를 회수하고, 왜곡된 기억의 진실과 여러 갈래의 이야기를 확인하게 된다."
+        },
+        {
+          "t": "p",
+          "v": "전투는 포커 족보와 탄막 슈팅 로그라이크를 결합한 방식이다. 전투 보상으로 얻은 카드를 무기 ‘덱로더’의 칸에 나란히 끼우면 숫자와 무늬에 따라 족보가 정해지고, 그 결과에 맞춰 탄환의 발사 방식과 공격 패턴이 바뀐다. 트럼프·타로·화투 카드를 조합해 같은 무기로 사방에 탄을 퍼뜨리거나 적 무리 한가운데 큰 탄을 떨어뜨리는 식으로, 새 카드를 얻을 때마다 기존 공격을 유지할지 다른 조합을 시도할지 결정하게 된다."
+        },
+        {
+          "t": "p",
+          "v": "전투 밖에서는 보상과 위험이 놓인 테이블형 맵을 따라 경로를 선택하며 진행한다. 어떤 길을 택하느냐에 따라 다음 전투의 준비 방식과 자원 운영이 달라지고, 원하는 빌드를 완성할 수 있는 방향으로 모험을 설계하게 된다."
+        },
+        {
+          "t": "p",
+          "v": "추가된 주민 구출 이야기는 마을의 방을 여는 진행과 연결된다. 1스테이지 감옥에서 겨울잠쥐를 구출하면 ‘카드 상자 방’이 열리고, 2스테이지 후추 창고 지하실에 갇힌 공작부인을 구하면 ‘옷장 방’이 열린다. 관람객은 스테이지 곳곳에 숨겨진 단서를 따라 두 주민을 찾아볼 수 있다."
+        },
+        {
+          "t": "yt",
+          "v": "M8_IdDscA8E"
+        }
+      ]
+    },
+    {
+      "id": "inven-14410",
+      "title": "HollowCity:EscapeFromSeoul",
+      "titleKr": "할로우 시티",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "TBD",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#7b5cff",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1459526728.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14410",
+      "trailer": "https://www.youtube.com/results?search_query=HollowCity%3AEscapeFromSeoul%20%20official%20trailer",
+      "content": [
+        {
+          "t": "p",
+          "v": "폐허가 된 서울을 배경으로, 플레이어는 이유도 모른 채 도시에 고립된 생존자가 되어 한강, 여의도, 종로 같은 구역을 탐색합니다. 혼자 또는 최대 4명이 온라인 협동으로 참여해 전리품과 생존 물자를 챙기고, 목표는 안전하게 탈출하는 것입니다."
+        },
+        {
+          "t": "p",
+          "v": "필드에서는 아이템을 모으러 나온 적대 세력과 좀비를 상대해야 하며, 도시 곳곳의 쓰레기통을 뒤지거나 필요하면 직접 빼앗아 자원을 확보할 수도 있습니다. 죽으면 아이템을 잃을 수 있는 로그라이트 요소가 있어, 전투와 수집의 결과가 다음 생존 준비에 그대로 영향을 줍니다."
+        },
+        {
+          "t": "p",
+          "v": "거점에서는 NPC가 주는 의뢰를 수행하고, 제작과 요리, 장비 수리를 하며 다음 출격을 준비합니다. 총기 커스터마이징도 지원해 탐색과 전투에서 얻은 자원을 바탕으로 무기와 장비를 정비할 수 있습니다."
+        },
+        {
+          "t": "img",
+          "v": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1459526728.jpg"
         }
       ]
     },
