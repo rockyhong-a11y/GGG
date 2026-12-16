@@ -29,7 +29,7 @@
       "total": 1314,
       "curated": 32,
       "collected": 1356,
-      "news": 103
+      "news": 102
     }
   },
   "games": [
@@ -59548,19 +59548,711 @@
   ],
   "news": [
     {
+      "id": "ruliweb-233448",
+      "title": "㈜엔씨 리듬게임 '러브비트', 오리지널 음원 10곡 발매",
+      "url": "https://bbs.ruliweb.com/news/read/233448",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "13:06:46",
+      "views": 10,
+      "comments": 0,
+      "summary": "엔씨의 리듬액션 게임 '러브비트'가 대학생 아티스트들과 협업한 오리지널 음원 10곡을 16일 발매했습니다. 서울예대와 백제예대 학생 10팀이 참여한 '러브비트 o...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27d079aab_spxomc.webp",
+      "author": "이명규 기자"
+    },
+    {
+      "id": "ruliweb-233447",
+      "title": "SOOP, 프로게임단 ‘DN SOOPers’ LoL팀 2027 시즌 출정...",
+      "url": "https://bbs.ruliweb.com/news/read/233447",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "13:00:22",
+      "views": 37,
+      "comments": 0,
+      "summary": "soop은 오는 1월 9일 오후 2시 서울 잠실 dn 콜로세움에서 프로게임단 ‘dn soopers’ lol팀의 2027 시즌 출정식을 개최한다. 이번 행사는 새롭...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27ce44c58_qxjwra.webp",
+      "author": "이명규 기자"
+    },
+    {
+      "id": "ruliweb-233446",
+      "title": "IMC게임즈 ‘트리 오브 세이비어’, 지난 15일(화) 클라이언트 최적화...",
+      "url": "https://bbs.ruliweb.com/news/read/233446",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "13:00:20",
+      "views": 40,
+      "comments": 0,
+      "summary": "imc게임즈의 mmorpg 트리 오브 세이비어가 서비스 11주년을 맞아 대규모 클라이언트 최적화와 감사 이벤트를 진행한다. 이번 업데이트로 directx 12 전...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27ce81d40_bvifqu.webp",
+      "author": "이명규 기자"
+    },
+    {
+      "id": "ruliweb-2368545",
+      "title": "[붕괴: 스타레일] 은하탐구생활「엘렌: 상어 하우스키핑의 끝내주는 마법」",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368545?",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://img.youtube.com/vi/hBfgXaQKzQw/hqdefault.jpg",
+      "summary": "은하탐구생활 방영 후 시청자들은 엘렌 씨에게 큰 관심을 보였고 스타피스 엔터테인먼트 기자도 즉시 엘렌 씨에게 연락해 단독 인터뷰를 진행했습니다 엘렌 씨 안녕하세요 저희 방송 인터뷰에 응해 주셔서 감사합니다 엘렌 zzZ 엘렌 씨의 고향은 어디인가요 엘렌 zzZ 저기 엘렌 씨 혹시 잠드셨나",
+      "time": "13:00",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "yt",
+          "v": "hBfgXaQKzQw"
+        },
+        {
+          "t": "p",
+          "v": "은하탐구생활 방영 후, 시청자들은 엘렌 씨에게 큰 관심을 보였고, 스타피스 엔터테인먼트 기자도 즉시 엘렌 씨에게 연락해 단독 인터뷰를 진행했습니다."
+        },
+        {
+          "t": "p",
+          "v": "「엘렌 씨, 안녕하세요! 저희 방송 인터뷰에 응해 주셔서 감사합니다!」"
+        },
+        {
+          "t": "p",
+          "v": "엘렌: zzZ."
+        },
+        {
+          "t": "p",
+          "v": "「엘렌 씨의 고향은 어디인가요?」"
+        },
+        {
+          "t": "p",
+          "v": "엘렌: zzZ."
+        },
+        {
+          "t": "p",
+          "v": "「저기, 엘렌 씨 혹시 잠드셨나요?」"
+        },
+        {
+          "t": "p",
+          "v": "엘렌: zzZ…"
+        },
+        {
+          "t": "p",
+          "v": "※ 전투 시연의 구체적인 수치는 참고용입니다. 출시 버전을 기준으로 해주세요."
+        },
+        {
+          "t": "p",
+          "v": "한국어 CV:"
+        },
+        {
+          "t": "p",
+          "v": "빼미——강호철"
+        },
+        {
+          "t": "p",
+          "v": "에바네시아——문유정"
+        },
+        {
+          "t": "yt",
+          "v": "9i6UxLoAbDE"
+        },
+        {
+          "t": "yt",
+          "v": "ucaMYZbgKTM"
+        }
+      ],
+      "comments": 0
+    },
+    {
+      "id": "ruliweb-233445",
+      "title": "프래그마타, 전 세계 판매량 300만 장 돌파",
+      "url": "https://bbs.ruliweb.com/news/read/233445",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "12:30:00",
+      "views": 367,
+      "comments": 3,
+      "summary": "캡콤의 신규 ip sf 액션 어드벤처 게임 '프래그마타'가 전 세계 누적 판매량 300만 장을 돌파하며 흥행 기록을 갱신했습니다. 지난 5월 200만 장을 기록한...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cd6d555_rytiko.webp",
+      "author": "이장원 기자",
+      "topComments": [
+        {
+          "nick": "로메오카이",
+          "text": "한국어 더빙 감사드립니다",
+          "like": 1
+        },
+        {
+          "nick": "소나노",
+          "text": "캬 최고입니다",
+          "like": 0
+        },
+        {
+          "nick": "아트레이 no.7",
+          "text": "나이스~~~",
+          "like": 0
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-2368544",
+      "title": "스트리트 파이터 6 × 명탐정 프리큐어! 콜라보 이벤트 개최 트레일러",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368544?",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://img.youtube.com/vi/rXbl4pvhqhE/hqdefault.jpg",
+      "summary": "스트리트 파이터 6 명탐정 프리큐어 대인기 애니메이션 명탐정 프리큐어 와의 콜라보를 기념해 특별 풀보이스 스토리를 12 17 목 부터 배포 명탐정 프리큐어 와 스트리트 파이터 6 의 캐릭터가 힘을 합쳐 사건을 해결하면서 범인을 추리하거나 콜라보만의 배틀을 즐길 수 있습니다 스토리는 모두",
+      "time": "12:08",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "yt",
+          "v": "rXbl4pvhqhE"
+        },
+        {
+          "t": "p",
+          "v": "『스트리트 파이터 6』 × 『명탐정 프리큐어!』"
+        },
+        {
+          "t": "p",
+          "v": "대인기 애니메이션 「명탐정 프리큐어!」와의 콜라보를 기념해, 특별 풀보이스 스토리를 12/17(목)부터 배포!"
+        },
+        {
+          "t": "p",
+          "v": "「명탐정 프리큐어!」와 「스트리트 파이터 6」의 캐릭터가 힘을 합쳐 사건을 해결하면서, 범인을 추리하거나 콜라보만의 배틀을 즐길 수 있습니다."
+        },
+        {
+          "t": "p",
+          "v": "스토리는 모두 4화이며, 배포 기간 중 1화씩 공개됩니다. 각 스토리를 클리어하면 「잉그리드」, 「야스민」, 「마농」, 「캐미」의 콜라보 컬러를 얻을 수 있으니, 배틀 허브의 이터니티에게 말을 걸어 스토리를 즐겨 보세요!"
+        },
+        {
+          "t": "p",
+          "v": "또한 콜라보 기간 중 로그인한 플레이어 전원에게 특별 콜라보 아이템을 선물하며, 배틀 허브가 전용 인테리어로 바뀝니다! 배틀 허브에서 콜라보 아이템을 사용해 다 함께 콜라보를 즐겨 보세요!"
+        }
+      ],
+      "comments": 6,
+      "topComments": [
+        {
+          "nick": "BlancFe91",
+          "text": "큐어 아르카나 마리사 나왔나요?",
+          "like": 1
+        },
+        {
+          "nick": "협기[俠氣]",
+          "text": "캡콤 세계관의 킹오파가 되어가나 싶더니 외부 콜라보 많이 하네",
+          "like": 0
+        },
+        {
+          "nick": "babobyb",
+          "text": "좋아하는 사람... 있을지도...",
+          "like": 1
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-2368543",
+      "title": "귀무자 WS 개발자해설 No.1: 검극의 기본",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368543?",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://img.youtube.com/vi/gl4dmaTI1LY/hqdefault.jpg",
+      "summary": "귀무자WS개발자해설 귀무자 Way of the Sword 에서는 귀신의 힘을 얻은 미야모토 무사시 앞을 수많은 강적들이 가로막습니다 No 1 검극의 기본 에서는 숙적 사사키 간류 를 예로 전투의 기본을 전해드립니다 해설 디렉터 니헤이",
+      "time": "12:01",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "yt",
+          "v": "gl4dmaTI1LY"
+        },
+        {
+          "t": "p",
+          "v": "#귀무자WS개발자해설"
+        },
+        {
+          "t": "p",
+          "v": "「귀무자 Way of the Sword」에서는 귀신의 힘을 얻은 미야모토 무사시 앞을 수많은 강적들이 가로막습니다."
+        },
+        {
+          "t": "p",
+          "v": "'No.1 :검극의 기본'에서는 숙적 '사사키 간류'를 예로 전투의 기본을 전해드립니다."
+        },
+        {
+          "t": "p",
+          "v": "(해설: 디렉터 니헤이)"
+        }
+      ],
+      "comments": 5,
+      "topComments": [
+        {
+          "nick": "루리웹-0202659184",
+          "text": "스위치한글화좀",
+          "like": 1
+        },
+        {
+          "nick": "에그머니99",
+          "text": "귀무자 간만에 플래 까지 딴 액션 게임",
+          "like": 0
+        },
+        {
+          "nick": "아트레이 no.7",
+          "text": "차기작은 의미있는 서브퀘와 귀신무기 타격감과 연출, 데미지가 더 화끈하게 나오길~",
+          "like": 0
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-2368542",
+      "title": "[붕괴: 스타레일] 캐릭터 프리뷰 | 엘렌",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368542?",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://i3.ruliweb.com/ori/26/12/16/1a27cccd6c1137dbd.webp",
+      "summary": "붕괴 스타레일 캐릭터 프리뷰 엘렌",
+      "time": "12:00",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27ccc84ac137dbd.webp"
+        },
+        {
+          "t": "yt",
+          "v": "rE0sntJ15Tw"
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27ccc8752137dbd.webp"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/img/26/12/16/1a27ccc8bf6137dbd.webp"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/ori/26/12/16/1a27ccc9134137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/ori/26/12/16/1a27ccc9481137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/ori/26/12/16/1a27ccc99d1137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/ori/26/12/16/1a27ccc9ef5137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/ori/26/12/16/1a27ccca2ba137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/ori/26/12/16/1a27ccca6e0137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/ori/26/12/16/1a27cccacba137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/ori/26/12/16/1a27cccb0ae137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/ori/26/12/16/1a27cccb209137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/ori/26/12/16/1a27cccb8a9137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/ori/26/12/16/1a27cccbd6e137dbd.gif"
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27cccbf6f137dbd.webp"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/img/26/12/16/1a27cccc911137dbd.webp"
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27ccccce0137dbd.webp"
+        },
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/img/26/12/16/1a27cccd6c1137dbd.webp"
+        }
+      ],
+      "comments": 1,
+      "topComments": [
+        {
+          "nick": "밀착포용",
+          "text": "파멸이라..",
+          "like": 0
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-233444",
+      "title": "스마일게이트 ‘로드나인’, ‘별을 품은 소드마스터’ IP 협업 및 대규모...",
+      "url": "https://bbs.ruliweb.com/news/read/233444",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:54:10",
+      "views": 264,
+      "comments": 0,
+      "summary": "스마일게이트는 mmorpg '로드나인'에 인기 웹툰 '별을 품은 소드마스터'와의 ip 협업 및 대규모 업데이트를 실시했습니다. 이번 업데이트를 통해 한정 스킨과 ...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cc581c9_eifunr.webp",
+      "author": "안민균 기자"
+    },
+    {
+      "id": "ruliweb-233443",
+      "title": "‘블러드스테인드: 스칼렛 인게이지먼트’ 개발 다이어리 영상 시리즈 ‘Ar...",
+      "url": "https://bbs.ruliweb.com/news/read/233443",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:48:41",
+      "views": 311,
+      "comments": 0,
+      "summary": "505게임즈와 아트플레이는 고딕 액션 rpg '블러드스테인드: 스칼렛 인게이지먼트'의 개발 다이어리 영상 시리즈 'artplay presents'를 공개했다. 이...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cc06f22_hpackl.webp",
+      "author": "김영훈 기자"
+    },
+    {
+      "id": "ruliweb-233442",
+      "title": "스즈치나 게임즈, 단편 루프 공포 ‘Suzuchina Aquarium’ ...",
+      "url": "https://bbs.ruliweb.com/news/read/233442",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:38:12",
+      "views": 119,
+      "comments": 0,
+      "summary": "일본의 1인 개발사 스즈치나 게임즈는 신작 인디 게임 'suzuchina aquarium'을 2027년 1월 11일 스팀에 출시한다고 발표했습니다. 이 게임은 일...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cb68a4b_qdfjko.webp",
+      "author": "이명규 기자"
+    },
+    {
+      "id": "ruliweb-233438",
+      "title": "스트리트 파이터 6×명탐정 프리큐어! ‘춘리 & 큐어 앤서’ 영상",
+      "url": "https://bbs.ruliweb.com/news/read/233438",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:30:00",
+      "views": 672,
+      "comments": 5,
+      "summary": "게임 '스트리트 파이터 6'와 애니메이션 '명탐정 프리큐어!'의 콜라보를 기념해 큐어 앤서와 춘리가 함께 춤을 추는 엔딩 댄스 영상이 공개되었습니다. 이번 영상은...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27ca4f537_hjvefw.webp",
+      "author": "이장원 기자",
+      "topComments": [
+        {
+          "nick": "이스타트",
+          "text": "아니 춘리아줌마 진짜 주책이네",
+          "like": 2
+        },
+        {
+          "nick": "Series-9",
+          "text": "앤서가 여기서 왜 나와 ㅋㅋㅋ",
+          "like": 0
+        },
+        {
+          "nick": "하이곡그",
+          "text": "아....",
+          "like": 0
+        },
+        {
+          "nick": "소나노",
+          "text": "스파에 프리큐어 그림체를 옮겨주마 ㅋㅋ",
+          "like": 0
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-2368541",
+      "title": "NS2 스텔라 블레이드 그래픽 모드 소개",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368541",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://i2.ruliweb.com/ori/26/12/16/1a27cafcb6c137dbd.webp",
+      "summary": "Nintendo Switch 2판 스텔라 블레이드에 새로운 그래픽 모드가 추가되어 가장 중요하게 생각하는 요소를 우선할 수 있게 되었습니다 이제 성능 우선 기본 해상도 우선 중에서 고를 수 있습니다 각 모드의 특징을 확인해 보세요 성능 우선45 FPS 이상 목표프레임 레이트를 우선하기 ",
+      "time": "11:30",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27cafcb6c137dbd.webp"
+        },
+        {
+          "t": "p",
+          "v": "Nintendo Switch 2판 스텔라 블레이드에 새로운 그래픽 모드가 추가되어, 가장 중요하게 생각하는 요소를 우선할 수 있게 되었습니다!"
+        },
+        {
+          "t": "p",
+          "v": "이제 성능 우선, 기본, 해상도 우선 중에서 고를 수 있습니다."
+        },
+        {
+          "t": "p",
+          "v": "각 모드의 특징을 확인해 보세요!"
+        },
+        {
+          "t": "p",
+          "v": "⚡️ 성능 우선"
+        },
+        {
+          "t": "p",
+          "v": "45 FPS 이상 목표"
+        },
+        {
+          "t": "p",
+          "v": "프레임 레이트를 우선하기 위해 일부 그래픽 효과(그림자 거리, 블룸, 렌즈 플레어 등)를 낮춤"
+        },
+        {
+          "t": "p",
+          "v": "프레임 생성과 모션 블러 사용 불가"
+        },
+        {
+          "t": "p",
+          "v": "⚖️ 기본"
+        },
+        {
+          "t": "p",
+          "v": "이전과 같은 화면 표현 유지"
+        },
+        {
+          "t": "p",
+          "v": "프레임 생성 사용 가능"
+        },
+        {
+          "t": "p",
+          "v": "🖼️ 해상도 우선"
+        },
+        {
+          "t": "p",
+          "v": "최대 1440p 출력"
+        },
+        {
+          "t": "p",
+          "v": "30 FPS 고정"
+        },
+        {
+          "t": "p",
+          "v": "TV 모드에서만 사용 가능하며, 프레임 생성 사용 불가"
+        },
+        {
+          "t": "p",
+          "v": "새 옵션은 설정 → 디스플레이에서 찾을 수 있습니다. TV 모드와 휴대 모드를 따로 설정할 수도 있습니다!"
+        }
+      ],
+      "comments": 3,
+      "topComments": [
+        {
+          "nick": "0M0)",
+          "text": "빨리 공개하지&hellip;",
+          "like": 0
+        },
+        {
+          "nick": "인생1회차 진행중",
+          "text": "요즘 몬헌하고있는대 다시 달려볼까~",
+          "like": 0
+        },
+        {
+          "nick": "카요디HG",
+          "text": "오 이번주 도착하는데 때마침+_+",
+          "like": 0
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-233441",
+      "title": "(사)한국모바일게임협회, 한국애니메이션산업협회· 힉스필드와 K-콘텐츠 제...",
+      "url": "https://bbs.ruliweb.com/news/read/233441",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:27:45",
+      "views": 119,
+      "comments": 0,
+      "summary": "한국모바일게임협회와 한국애니메이션산업협회, 글로벌 ai 기업 힉스필드는 k-콘텐츠 제작 혁신 및 글로벌 경쟁력 강화를 위한 3자 업무협약을 체결했다. 3사는 생성...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cad4a92_dkjfli.webp",
+      "author": "안민균 기자"
+    },
+    {
+      "id": "ruliweb-233440",
+      "title": "㈜카카오게임즈 ‘아키에이지 워’ 유니버스 던전 ‘징조의 틈’ 업데이트 오...",
+      "url": "https://bbs.ruliweb.com/news/read/233440",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:25:27",
+      "views": 130,
+      "comments": 0,
+      "summary": "카카오게임즈는 mmorpg ‘아키에이지 워’에 유니버스 던전 ‘징조의 틈’과 최초 태초 등급 장신구 ‘바아드란의 목걸이’를 추가하는 12월 업데이트를 실시했습니다...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27cab0aca_mkobez.webp",
+      "author": "안민균 기자"
+    },
+    {
+      "id": "ruliweb-233439",
+      "title": "러쉬에잇(RUSHEIGHT), 붐힐마을 IP 활용 신작 ‘크레이지 파크’...",
+      "url": "https://bbs.ruliweb.com/news/read/233439",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:21:59",
+      "views": 170,
+      "comments": 0,
+      "summary": "러쉬에잇은 넥슨 리플레이를 통해 붐힐마을 ip를 활용한 신작 캐주얼 게임 ‘크레이지 파크’의 티저 사이트를 공개했다. 이 게임은 크레이지아케이드의 물풍선 대전을 ...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27ca6fd63_mqbgke.webp",
+      "author": "안민균 기자"
+    },
+    {
+      "id": "ruliweb-233437",
+      "title": "데브시스터즈㈜ ‘쿠키런: 킹덤’, ‘새벽을 기다리는 성’ 업데이트 오늘(...",
+      "url": "https://bbs.ruliweb.com/news/read/233437",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:17:36",
+      "views": 159,
+      "comments": 0,
+      "summary": "데브시스터즈의 모바일 rpg '쿠키런: 킹덤'이 '새벽을 기다리는 성' 업데이트를 진행했다. 이번 업데이트에서는 신규 에피소드 '꿈꾸는 성의 아이들'과 함께 레전...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27ca3904d_aqojyz.webp",
+      "author": "안민균 기자"
+    },
+    {
+      "id": "ruliweb-233436",
+      "title": "㈜아이티블루, 지난 14일(월)부터 ‘RAZER 바이퍼 V3 PRO’ G...",
+      "url": "https://bbs.ruliweb.com/news/read/233436",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "time": "11:11:59",
+      "views": 145,
+      "comments": 0,
+      "summary": "레이저 공식 판매처 아이티블루는 12월 31일까지 g마켓 연말감사대전에서 프리미엄 무선 게이밍 마우스 '레이저 바이퍼 v3 pro' 단독 특가 프로모션을 진행한다...",
+      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c9ee383_ftecup.webp",
+      "author": "이명규 기자"
+    },
+    {
+      "id": "ruliweb-2368539",
+      "title": "프래그마타 전세계 누적 판매량 300만장 돌파 기념 일러스트",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368539",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://i3.ruliweb.com/img/26/12/16/1a27c9efbb3137dbd.webp",
+      "summary": "프래그마타 전 세계 판매량 300만 장 돌파 응원해 주신 여러분 정말 감사합니다 조 디렉터가 그린 축하 일러스트를 전해 드립니다 다이애나 지구의 모두가 우리를 응원해 주고 있어 정말 기뻐 조용희 디렉터https x com SADOUKUJIRA status 21330359042354504",
+      "time": "11:11",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "img",
+          "v": "https://i3.ruliweb.com/img/26/12/16/1a27c9efbb3137dbd.webp"
+        },
+        {
+          "t": "p",
+          "v": "🎊 『프래그마타』 전 세계 판매량 300만 장 돌파 🎊"
+        },
+        {
+          "t": "p",
+          "v": "응원해 주신 여러분, 정말 감사합니다!"
+        },
+        {
+          "t": "p",
+          "v": "조 디렉터가 그린 축하 일러스트를 전해 드립니다🌙"
+        },
+        {
+          "t": "p",
+          "v": "다이애나「지구의 모두가 우리를 응원해 주고 있어! 정말 기뻐」"
+        },
+        {
+          "t": "p",
+          "v": "조용희 디렉터"
+        },
+        {
+          "t": "p",
+          "seg": [
+            {
+              "t": "a",
+              "v": "https://x.com/SADOUKUJIRA/status/2133035904235450410",
+              "l": "https://x.com/SADOUKUJIRA/status/2133035904235450410"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "v": "프래그마타"
+        },
+        {
+          "t": "p",
+          "v": "300만장 달성했습니다!"
+        },
+        {
+          "t": "p",
+          "v": "전 세계 팬 여러분!"
+        },
+        {
+          "t": "p",
+          "v": "정말 감사합니다😊"
+        }
+      ],
+      "comments": 10,
+      "topComments": [
+        {
+          "nick": "루리웹-5467642800",
+          "text": "",
+          "like": 5,
+          "best": true,
+          "imgs": [
+            "https://i2.ruliweb.com/cmt/26/12/16/1a27cb1e1324cf850.jpg"
+          ]
+        },
+        {
+          "nick": "㈜有我獨存™",
+          "text": "아",
+          "like": 0
+        },
+        {
+          "nick": "루리웹-5467642800",
+          "text": "",
+          "like": 5,
+          "imgs": [
+            "https://i2.ruliweb.com/cmt/26/12/16/1a27cb1e1324cf850.jpg"
+          ]
+        },
+        {
+          "nick": "루리웹-5586048412",
+          "text": "icon Link",
+          "like": 2,
+          "imgs": [
+            "https://i1.ruliweb.com/img/26/06/07/19ea0302ea22c2307.webp"
+          ]
+        },
+        {
+          "nick": "KOR-HERMES",
+          "text": "신규겜치곤 엄청 잘팔렷네 돈콤이라 그런가",
+          "like": 1
+        },
+        {
+          "nick": "Muramasa666",
+          "text": "28년에 후속작 부탁드립니다",
+          "like": 0
+        },
+        {
+          "nick": "Touya",
+          "text": "나만의 고티......",
+          "like": 0
+        },
+        {
+          "nick": "로메오카이",
+          "text": "한국어 더빙 감사합니다",
+          "like": 1
+        }
+      ]
+    },
+    {
       "id": "ruliweb-2368538",
       "title": "2027년 1월에 출시될 PS5 8개 게임타이틀",
       "url": "https://bbs.ruliweb.com/news/board/1001/read/2368538?",
       "source": "루리웹",
       "date": "2026.12.16",
-      "image": "https://i1.ruliweb.com/ori/26/12/16/1a27c9841bc4ae9cc.webp",
+      "image": "https://i2.ruliweb.com/ori/26/12/16/1a27ca86c554ae9cc.webp",
       "summary": "1 스트레인저 댄 헤븐 한국어지원 출시일 2027년 1월 15일판매가 79 800원 https store playstation com ko kr product JP0177 PPSA34972 00 MAINGAME00000000 2 무한대 ANANTA 한국어지원 출시일 2027년 1월 15",
       "time": "11:05",
       "author": "킹덤컴고티",
       "content": [
         {
           "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/16/1a27c9841bc4ae9cc.webp"
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27ca86c554ae9cc.webp"
         },
         {
           "t": "yt",
@@ -59771,7 +60463,49 @@
           ]
         }
       ],
-      "comments": 0
+      "comments": 10,
+      "topComments": [
+        {
+          "nick": "MinTe",
+          "text": "정품게이머",
+          "like": 1
+        },
+        {
+          "nick": "은하수다방에서",
+          "text": "타이탄 퀘스트 2 기대중이긴한데 재미있을라나",
+          "like": 2
+        },
+        {
+          "nick": "재미없는게임은없다",
+          "text": "은하수다방에서",
+          "like": 0
+        },
+        {
+          "nick": "거상과완다",
+          "text": "시간이 부족할뿐 할게임은 매달 쏟아져 나옴.",
+          "like": 1
+        },
+        {
+          "nick": "루리웹-0596842338",
+          "text": "무한대 14.900원 나오네요",
+          "like": 0
+        },
+        {
+          "nick": "조나단크레인",
+          "text": "언틸던2가 나오네",
+          "like": 1
+        },
+        {
+          "nick": "후카다쿄코",
+          "text": "조나단크레인",
+          "like": 0
+        },
+        {
+          "nick": "Ibecamerich",
+          "text": "저는 게임보다는 1월에 스파6에 티파가 기대되내요",
+          "like": 1
+        }
+      ]
     },
     {
       "id": "ruliweb-2368537",
@@ -59813,7 +60547,46 @@
           "v": "당사는 앞으로도 뛰어난 게임 개발력을 마음껏 발휘해, 신규 IP를 만들고 키우는 것은 물론 기존 IP를 활용한 다양한 타이틀을 선보이며 유저 여러분의 기대에 부응하겠습니다."
         }
       ],
-      "comments": 0
+      "comments": 5,
+      "topComments": [
+        {
+          "nick": "루리웹-9901542145",
+          "text": "",
+          "like": 6,
+          "best": true,
+          "imgs": [
+            "https://i2.ruliweb.com/cmt/26/12/16/1a27c9e2f8f56da95.png"
+          ]
+        },
+        {
+          "nick": "웰치제로좋아",
+          "text": "이런 작품이 천만장 팔리고 고티 받아야 했는데. 진짜 엔딩 후에 즐길만한 추가 dlc나 후속 작품 발표가 없는게 아쉽다.",
+          "like": 2
+        },
+        {
+          "nick": "루리웹-9901542145",
+          "text": "",
+          "like": 6,
+          "imgs": [
+            "https://i2.ruliweb.com/cmt/26/12/16/1a27c9e2f8f56da95.png"
+          ]
+        },
+        {
+          "nick": "거상과완다",
+          "text": "마이클잭슨이 부릅니다. Dirty Diana~~~No~",
+          "like": 0
+        },
+        {
+          "nick": "아구몬학습",
+          "text": "휴다이애나휴다이애나휴다이애나휴다이애나",
+          "like": 2
+        },
+        {
+          "nick": "㈜有我獨存™",
+          "text": "아",
+          "like": 0
+        }
+      ]
     },
     {
       "id": "ruliweb-233435",
@@ -59822,66 +60595,16 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "11:02:16",
-      "views": 13,
+      "views": 130,
       "comments": 0,
       "summary": "일본 개발사 board game forest는 1인용 바둑 게임 'let's go cheating!'을 12월 23일 steam에서 앞서 해보기로 출시합니다. 이...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c954274_oftrdv.webp",
       "author": "이명규 기자"
     },
     {
-      "id": "ruliweb-2368535",
-      "title": "[명조] 신 연방, 만남의 순간까지 Ⅵ",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368535?",
-      "source": "루리웹",
-      "date": "2026.12.16",
-      "image": "https://i1.ruliweb.com/ori/26/12/16/1a27c95647e137dbd.webp",
-      "summary": "신 연방 만남의 순간까지 Ⅵ ³ 명조 워더링 웨이브 영원을 밝힐 불씨 연간 대형 스토리 카운트다운 D 6 12월 22일 꺼지지 않는 불씨 욕망의 길당신의 카드를 보여 주세요 권력과 규칙으로 쌓아 올린 이 계단 위에서",
-      "time": "11:01",
-      "author": "이토 시즈카",
-      "content": [
-        {
-          "t": "yt",
-          "v": "qIQiLTurAVA"
-        },
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/16/1a27c95647e137dbd.webp"
-        },
-        {
-          "t": "p",
-          "v": "신 연방, 만남의 순간까지 Ⅵ"
-        },
-        {
-          "t": "p",
-          "v": "(˙³˙)*⁾⁾⁾⁾⁾⁾"
-        },
-        {
-          "t": "p",
-          "v": "✦ 『명조:워더링 웨이브 · 영원을 밝힐 불씨』 연간 대형 스토리 카운트다운 D-6 ✦"
-        },
-        {
-          "t": "p",
-          "v": "12월 22일, 꺼지지 않는 불씨."
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/16/1a27c97702c137dbd.webp"
-        },
-        {
-          "t": "p",
-          "v": "욕망의 길"
-        },
-        {
-          "t": "p",
-          "v": "당신의 카드를 보여 주세요, 권력과 규칙으로 쌓아 올린 이 계단 위에서."
-        }
-      ],
-      "comments": 0
-    },
-    {
       "id": "ruliweb-2368534",
       "title": "스텔라 블레이드 NS2판 패치노트 1.0.4",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368534?",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368534",
       "source": "루리웹",
       "date": "2026.12.16",
       "image": "https://i2.ruliweb.com/ori/26/12/16/1a27c94ba05137dbd.webp",
@@ -59986,7 +60709,71 @@
           "v": "🔸 일부 텍스트 표시 오류를 수정했습니다."
         }
       ],
-      "comments": 0
+      "comments": 1,
+      "topComments": [
+        {
+          "nick": "만성피로냥",
+          "text": "드디어 최적화패치구나 좀 필요하긴 했음..",
+          "like": 1
+        }
+      ]
+    },
+    {
+      "id": "ruliweb-2368535",
+      "title": "[명조] 신 연방, 만남의 순간까지 Ⅵ",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368535?",
+      "source": "루리웹",
+      "date": "2026.12.16",
+      "image": "https://i1.ruliweb.com/ori/26/12/16/1a27c95647e137dbd.webp",
+      "summary": "신 연방 만남의 순간까지 Ⅵ ³ 명조 워더링 웨이브 영원을 밝힐 불씨 연간 대형 스토리 카운트다운 D 6 12월 22일 꺼지지 않는 불씨 욕망의 길당신의 카드를 보여 주세요 권력과 규칙으로 쌓아 올린 이 계단 위에서",
+      "time": "11:01",
+      "author": "이토 시즈카",
+      "content": [
+        {
+          "t": "yt",
+          "v": "qIQiLTurAVA"
+        },
+        {
+          "t": "img",
+          "v": "https://i1.ruliweb.com/img/26/12/16/1a27c95647e137dbd.webp"
+        },
+        {
+          "t": "p",
+          "v": "신 연방, 만남의 순간까지 Ⅵ"
+        },
+        {
+          "t": "p",
+          "v": "(˙³˙)*⁾⁾⁾⁾⁾⁾"
+        },
+        {
+          "t": "p",
+          "v": "✦ 『명조:워더링 웨이브 · 영원을 밝힐 불씨』 연간 대형 스토리 카운트다운 D-6 ✦"
+        },
+        {
+          "t": "p",
+          "v": "12월 22일, 꺼지지 않는 불씨."
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/16/1a27c97702c137dbd.webp"
+        },
+        {
+          "t": "p",
+          "v": "욕망의 길"
+        },
+        {
+          "t": "p",
+          "v": "당신의 카드를 보여 주세요, 권력과 규칙으로 쌓아 올린 이 계단 위에서."
+        }
+      ],
+      "comments": 1,
+      "topComments": [
+        {
+          "nick": "ZeroM",
+          "text": "당신의 지갑을 보여주세요.",
+          "like": 0
+        }
+      ]
     },
     {
       "id": "ruliweb-2368533",
@@ -60012,7 +60799,19 @@
           "v": "「통제력, 자제력... 절대 같은 실수를 반복하지 않을 겁니다.」"
         }
       ],
-      "comments": 0
+      "comments": 2,
+      "topComments": [
+        {
+          "nick": "ZeroM",
+          "text": "통제력, 자제력... 절대 같은 결재를 반복하지 않을 겁니다.",
+          "like": 0
+        },
+        {
+          "nick": "치즈X3",
+          "text": "ZeroM",
+          "like": 0
+        }
+      ]
     },
     {
       "id": "ruliweb-233434",
@@ -60021,11 +60820,23 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:58:45",
-      "views": 61,
-      "comments": 0,
+      "views": 419,
+      "comments": 2,
       "summary": "그라비티는 16일부터 mmorpg 신작 ‘라그나로크 온라인 plus+’의 국내 사전 예약을 시작했습니다. 이번 신작은 원작의 2d 도트 그래픽과 클래식한 재미를 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c933716_jopiez.webp",
-      "author": "안민균 기자"
+      "author": "안민균 기자",
+      "topComments": [
+        {
+          "nick": "물키벨",
+          "text": "대체 IP하나로 몇개째냐!",
+          "like": 0
+        },
+        {
+          "nick": "몰루?",
+          "text": "처음으로 라그나로크 온라인 분위기 만들어낸작품",
+          "like": 1
+        }
+      ]
     },
     {
       "id": "ruliweb-233433",
@@ -60034,11 +60845,18 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:47:47",
-      "views": 110,
-      "comments": 0,
+      "views": 475,
+      "comments": 1,
       "summary": "젠틀매니악은 모바일 srpg '호라이즌 워커'에 오는 17일 신규 캐릭터 '클라라'와 '샤를로테'를 출시하고 겨울 이벤트 '다시 만난 세계'를 공개한다. 황실 메...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c88985b_izajwe.webp",
-      "author": "안민균 기자"
+      "author": "안민균 기자",
+      "topComments": [
+        {
+          "nick": "기무라타코야키",
+          "text": "가슴이랑 빵댕이 크기가 머리보다 크냐 무슨 ㅋㅋ",
+          "like": 0
+        }
+      ]
     },
     {
       "id": "ruliweb-233432",
@@ -60047,7 +60865,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:43:19",
-      "views": 105,
+      "views": 427,
       "comments": 0,
       "summary": "펄어비스는 12월 16일 신규 클래스 '각성 에이전트'를 글로벌 pc에 출시하고 24일 콘솔 업데이트를 진행한다. 이번 업데이트는 하이퍼 부스트 성장 지원 개선과...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c858d90_wyadvg.webp",
@@ -60060,7 +60878,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:33:02",
-      "views": 69,
+      "views": 134,
       "comments": 0,
       "summary": "인디 스튜디오 otter outlaw는 1~4인 협동 하이스트 게임 '윅닉'의 스팀 무료 체험판에 신규 구역 '식은 화덕'을 추가했다고 밝혔습니다. 2d 횡스크롤...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c7aaeab_owulvg.webp",
@@ -60073,7 +60891,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:27:46",
-      "views": 55,
+      "views": 83,
       "comments": 0,
       "summary": "nhn링크 왕문주 대표가 암표 방지 공로를 인정받아 15일 정부서울청사에서 열린 민생침해범죄 대응 유공자 포상 수여식에서 대통령 표창을 수상했다. nhn링크는 부...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c76634f_owciev.webp",
@@ -60086,11 +60904,18 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:22:42",
-      "views": 106,
-      "comments": 0,
+      "views": 219,
+      "comments": 1,
       "summary": "쿠카게임즈는 모바일 전략 게임 ‘삼국지 전략판’에서 새해맞이 대규모 프로젝트 ‘s기획’을 전개한다고 16일 밝혔다. 이번 기획은 s0 시즌 최초 도입과 1,300...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c71bf26_zsorla.webp",
-      "author": "안민균 기자"
+      "author": "안민균 기자",
+      "topComments": [
+        {
+          "nick": "몰루?",
+          "text": "ㅋㅋ",
+          "like": 0
+        }
+      ]
     },
     {
       "id": "ruliweb-233428",
@@ -60099,7 +60924,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:15:59",
-      "views": 160,
+      "views": 347,
       "comments": 0,
       "summary": "카카오게임즈는 2.5d mmorpg '도깨비의세계'에 연말 맞이 대규모 업데이트를 실시했습니다. 이번 업데이트로 이용자 소통 콘텐츠인 '도깨비 총회'를 신설하고,...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c6acc03_mkvpit.webp",
@@ -60112,7 +60937,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:12:17",
-      "views": 121,
+      "views": 220,
       "comments": 0,
       "summary": "엔씨소프트는 pc mmorpg 아이온에서 2027년 1월 13일까지 연말 이벤트 '데바 동문회'와 '동문 활동 보고서'를 진행한다. 이번 이벤트는 계정 생성 연도...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c683e39_kjxbrw.webp",
@@ -60125,7 +60950,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:07:46",
-      "views": 106,
+      "views": 180,
       "comments": 0,
       "summary": "크래프톤의 국제 e스포츠 대회 ‘펍지 유나이티드 2026’이 이스탄불에서 성료하며 사상 최대 관중 기록을 세웠습니다. pc 부문은 트위스티드 마인즈가, 모바일 부...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c62f0cd_dykslv.webp",
@@ -60156,7 +60981,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "10:00:09",
-      "views": 148,
+      "views": 230,
       "comments": 0,
       "summary": "컴투스는 mmorpg ‘제우스: 오만의 신’에 크리스마스 특별 던전 ‘얼어붙은 성탄의 정원’을 추가하고 다양한 이벤트를 진행한다. 이용자들은 몬스터 사냥으로 획득...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c5d2037_ijfotp.webp",
@@ -60206,11 +61031,16 @@
           "v": "2hNtodHk7jk"
         }
       ],
-      "comments": 1,
+      "comments": 2,
       "topComments": [
         {
           "nick": "✈️HIGHWIND",
           "text": "내일 23시 뭔가 발표한다던데 데모 나오겠지? 기대된다",
+          "like": 0
+        },
+        {
+          "nick": "루리웹-3537881394",
+          "text": "이거 데모좀 주세여 진짜 예구는 했는데",
           "like": 0
         }
       ]
@@ -60723,19 +61553,9 @@
           "like": 0
         },
         {
-          "nick": "배고픈하마",
-          "text": "이번껀 얼마나 갈려나",
-          "like": 1
-        },
-        {
           "nick": "디카프리4",
           "text": "감히 레포데의 정신적 후속작을 자처해? 그 퀄리티로?",
-          "like": 1
-        },
-        {
-          "nick": "ShiningFlare",
-          "text": "차라리 무료로 풀고 스킨 장사 하는 방향이면 유저 유입에 좋을거 같은데 1편의 트라우마때매 살 사람이 많을지 모르겠음",
-          "like": 2
+          "like": 3
         }
       ]
     },
@@ -60746,7 +61566,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:37:49",
-      "views": 710,
+      "views": 1062,
       "comments": 1,
       "summary": "글로벌 게임 퍼블리셔 cfk가 스팀과 닌텐도 스위치 플랫폼을 대상으로 최대 80% 할인 규모의 겨울 프로모션을 진행한다. 이번 행사에는 '정령의 기사단', '비포...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c48ab8f_lmwfbc.webp",
@@ -60766,7 +61586,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:32:45",
-      "views": 120,
+      "views": 152,
       "comments": 0,
       "summary": "컴퓨터 부품 유통 전문 기업 서린씨앤아이가 agi의 데스크톱 메모리 신제품 ddr5-5600 cl46 ud238 8gb와 64gb 모델을 국내 출시했습니다. 이번...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c43f928_zryjhm.webp",
@@ -60779,7 +61599,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:29:59",
-      "views": 164,
+      "views": 199,
       "comments": 0,
       "summary": "인디 게임 개발사 3division이 극사실적 사진 시뮬레이션 신작 ‘photosim: top models’를 공개했다. 2027년 2분기 pc 얼리 액세스 출시...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c50e46b_pfksrc.webp",
@@ -60792,7 +61612,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:23:25",
-      "views": 203,
+      "views": 254,
       "comments": 0,
       "summary": "로블록스가 연례 트렌드 리포트 ‘2026 로블록스 리플레이’를 공개하며 플랫폼의 성장을 분석했다. 분석 결과 성인 사용자층이 급증하고 k-팝 등 글로벌 문화 트렌...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c38775a_rmizhk.webp",
@@ -60805,7 +61625,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:16:52",
-      "views": 192,
+      "views": 256,
       "comments": 0,
       "summary": "넵튠이 퍼블리싱하는 모바일 방치형 슈팅 rpg '총잡이 고양이'가 서비스 6개월 만에 누적 매출 350억 원과 글로벌 다운로드 800만 회를 돌파했다. ai 기술...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c35766d_qcudly.webp",
@@ -60818,7 +61638,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:14:23",
-      "views": 76,
+      "views": 89,
       "comments": 0,
       "summary": "벤처캐피탈 크릿벤처스가 ai 기반 수학 교육 스타트업 올마이티캠퍼스에 시리즈a 투자를 집행했다. 유튜브 채널 '서울대쌍둥이'를 운영하는 공동대표가 설립한 이 기업...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c33370a_ubcwtg.webp",
@@ -60827,7 +61647,7 @@
     {
       "id": "ruliweb-2368529",
       "title": "두근두근 문예부 플러스! 게임패스 추가",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368529?",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368529",
       "source": "루리웹",
       "date": "2026.12.16",
       "image": "https://i1.ruliweb.com/ori/26/12/16/1a27c32fc285807af.webp",
@@ -60840,7 +61660,7 @@
           "v": "https://i1.ruliweb.com/img/26/12/16/1a27c32fc285807af.webp"
         }
       ],
-      "comments": 11,
+      "comments": 16,
       "topComments": [
         {
           "nick": "맑은기운",
@@ -60848,13 +61668,23 @@
           "like": 0
         },
         {
-          "nick": "GBT군",
-          "text": "오즈™",
-          "like": 2
-        },
-        {
           "nick": "카일로123",
           "text": "GBT군",
+          "like": 1
+        },
+        {
+          "nick": "디카프리4",
+          "text": "오즈™",
+          "like": 3
+        },
+        {
+          "nick": "ℝ𝕦𝕡𝕒",
+          "text": "오직 모니카만",
+          "like": 4
+        },
+        {
+          "nick": "루리웹-4190978970",
+          "text": "ℝ𝕦𝕡𝕒",
           "like": 1
         },
         {
@@ -60866,6 +61696,16 @@
           "nick": "루리웹-4233959322",
           "text": "고티",
           "like": 1
+        },
+        {
+          "nick": "멸콩",
+          "text": "플래티넘 꼭 따야하는 수작",
+          "like": 0
+        },
+        {
+          "nick": "5848591472",
+          "text": "절.대.속.지.마.",
+          "like": 0
         }
       ]
     },
@@ -60876,7 +61716,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:12:48",
-      "views": 110,
+      "views": 125,
       "comments": 0,
       "summary": "게이밍 기기 전문기업 한미마이크로닉스는 굿네이버스와 협력해 11년째 이어온 사회공헌 활동의 일환으로 국내 아동권리보호사업 협약식을 진행했다. 마이크로닉스는 '필쏘...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c30f006_blypur.webp",
@@ -61098,12 +61938,21 @@
           "v": "각종 호화판에 포함된 『페르소나4 리바이벌: 군청색 의상 세트』로 벨벳 룸의 주민으로 변신…!?"
         }
       ],
-      "comments": 17,
+      "comments": 25,
       "topComments": [
         {
           "nick": "페닭스 맥그로",
           "text": "",
-          "like": 3,
+          "like": 10,
+          "best": true,
+          "imgs": [
+            "https://i1.ruliweb.com/cmt/26/12/16/1a27c78acbc155.jpg"
+          ]
+        },
+        {
+          "nick": "페닭스 맥그로",
+          "text": "",
+          "like": 4,
           "best": true,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c725339155.jpg"
@@ -61112,24 +61961,15 @@
         {
           "nick": "페닭스 맥그로",
           "text": "",
-          "like": 3,
-          "best": true,
+          "like": 10,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c78acbc155.jpg"
           ]
         },
         {
-          "nick": "부공실사",
-          "text": "페4 커뮤는 진짜로 사람 냄새 나서 좋았음 맨날 친구 등에 칼 꽂는 스토리만 만들던 사람들이 만들었다는게 안 믿길 정도로 근데 그런 놈들이 5에서 개심을",
-          "like": 6
-        },
-        {
-          "nick": "페닭스 맥그로",
-          "text": "",
-          "like": 3,
-          "imgs": [
-            "https://i1.ruliweb.com/cmt/26/12/16/1a27c78acbc155.jpg"
-          ]
+          "nick": "와일드바디",
+          "text": "페닭스 맥그로",
+          "like": 3
         },
         {
           "nick": "시인지드",
@@ -61139,7 +61979,7 @@
         {
           "nick": "라플렌시아",
           "text": "시인지드",
-          "like": 0
+          "like": 2
         },
         {
           "nick": "라하루님",
@@ -61159,7 +61999,7 @@
         {
           "nick": "번개대갈",
           "text": "아 퀘스트좀 바꿔주지 꼬라지 보니 그대로 가나...",
-          "like": 0
+          "like": 1
         },
         {
           "nick": "대박의 꿈",
@@ -61174,7 +62014,7 @@
         {
           "nick": "페닭스 맥그로",
           "text": "",
-          "like": 3,
+          "like": 4,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c725339155.jpg"
           ]
@@ -61187,6 +62027,26 @@
         {
           "nick": "생사집혼",
           "text": "제일 학창느낌나는건 4 스토리 밸붕 있어서 그렇지 진짜 재밌게 했던건 5 이후 6 기대 중 .",
+          "like": 2
+        },
+        {
+          "nick": "짱돌푸들",
+          "text": "기대된다 이것만 기다리고 있다",
+          "like": 0
+        },
+        {
+          "nick": "모루모름",
+          "text": "클릭하자마자 할머니 보여서 당황",
+          "like": 1
+        },
+        {
+          "nick": "인디_InDee",
+          "text": "이번판에도 코옵 MAX 1순위 예정인 여우",
+          "like": 0
+        },
+        {
+          "nick": "코로나조심하세요",
+          "text": "PS2로도 하고 비타로도 하고 이번엔 PC로 해야겠군요 ㅋㅋ",
           "like": 0
         }
       ]
@@ -61198,7 +62058,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:09:46",
-      "views": 134,
+      "views": 152,
       "comments": 0,
       "summary": "한미마이크로닉스는 연말 감사 이벤트 'thank you 2026'을 통해 12월 31일까지 컴퓨존에서 'classic ii 풀체인지 실버' 시리즈 구매 고객 1,...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c2e2d62_zmifdh.webp",
@@ -61224,12 +62084,12 @@
           "v": "https://i3.ruliweb.com/img/26/12/16/1a27c290c5ba4882.webp"
         }
       ],
-      "comments": 20,
+      "comments": 28,
       "topComments": [
         {
           "nick": "작성자",
           "text": "",
-          "like": 8,
+          "like": 15,
           "best": true,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c452709a4882.jpg"
@@ -61238,7 +62098,7 @@
         {
           "nick": "니디티",
           "text": "풀의 시험은 어린 남자애들만 가능한단 설정 아녔나요? 성인여자가 받아도 되나?",
-          "like": 0
+          "like": 1
         },
         {
           "nick": "루리웹-0146012932",
@@ -61248,15 +62108,30 @@
         {
           "nick": "루리웹-0146012932",
           "text": "아마존슨",
-          "like": 1
+          "like": 2
         },
         {
           "nick": "작성자",
           "text": "",
-          "like": 8,
+          "like": 15,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c452709a4882.jpg"
           ]
+        },
+        {
+          "nick": "루리웹-0451967625",
+          "text": "쿰칸",
+          "like": 3
+        },
+        {
+          "nick": "은빛주먹 켈레브림보르",
+          "text": "바키라",
+          "like": 0
+        },
+        {
+          "nick": "Lunamoon",
+          "text": "애초에 3편에서 시리는 위쳐들보다 뛰어난 능력이 있어서 굳이 변이를 할 필요가 없었는데 3편 마지막 그 사건 때문에 능력을 잃어버린 건가",
+          "like": 6
         },
         {
           "nick": "Lerow",
@@ -61271,7 +62146,7 @@
         {
           "nick": "악튜러스",
           "text": "soldier118",
-          "like": 1
+          "like": 7
         },
         {
           "nick": "루리웹-4233959322",
@@ -61281,6 +62156,21 @@
         {
           "nick": "인어의눈물",
           "text": "최대 기대작이네요~",
+          "like": 0
+        },
+        {
+          "nick": "BusanOdaeng",
+          "text": "근데 시리는 원래 노화가 엘프처럼 느린가요 아니면 인간하고 수명이 비슷한가요?",
+          "like": 0
+        },
+        {
+          "nick": "은빛주먹 켈레브림보르",
+          "text": "BusanOdaeng",
+          "like": 2
+        },
+        {
+          "nick": "마늘맛우유",
+          "text": "이제 아이를 가질수없는 몸이되버렷~",
           "like": 0
         }
       ]
@@ -61292,7 +62182,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:06:57",
-      "views": 157,
+      "views": 179,
       "comments": 0,
       "summary": "웹젠은 방치형 rpg '뮤: 포켓 나이츠'에 자동 전투로 캐릭터를 육성하는 신규 방치형 콘텐츠 '훈련소'를 업데이트한다. 훈련소는 시즌제로 운영되며 훈련 포인트로...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c2c686e_tedzps.webp",
@@ -61305,7 +62195,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "09:04:02",
-      "views": 75,
+      "views": 86,
       "comments": 0,
       "summary": "아동복지전문기관 초록우산과 엠지씨글로벌이 취약계층 아동 및 가정을 위한 지속가능한 나눔 파트너십을 구축하기로 했습니다. 양측은 사회공헌 업무협약을 체결하고 5억 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c29bc01_gijwsf.webp",
@@ -61347,7 +62237,7 @@
           "v": "이벤트 기간 중에 페스타 포인트를 모아 특별한 아이템을 획득하자!"
         }
       ],
-      "comments": 4,
+      "comments": 5,
       "topComments": [
         {
           "nick": "개인과개인이개입된게임",
@@ -61367,6 +62257,11 @@
         {
           "nick": "メ한조ξ",
           "text": "간만에 달릴때가 왔구나",
+          "like": 0
+        },
+        {
+          "nick": "꽃숙자",
+          "text": "나중에 합본판 나왔음 좋겠다",
           "like": 0
         }
       ]
@@ -61407,7 +62302,7 @@
           "v": "nK4wbpeWh9s"
         }
       ],
-      "comments": 2,
+      "comments": 4,
       "topComments": [
         {
           "nick": "클라크 켄트",
@@ -61417,6 +62312,16 @@
         {
           "nick": "시인지드",
           "text": "메타포도 이렇게 만들지 그래픽 좋네",
+          "like": 1
+        },
+        {
+          "nick": "㈜有我獨存™",
+          "text": "아",
+          "like": 0
+        },
+        {
+          "nick": "[피젯트레이닝] 토범태영",
+          "text": "역시 치에는 저 노란 쫄쫄이 유키코는 전통복이 어울리지 ㅎㅎ",
           "like": 0
         }
       ]
@@ -62498,7 +63403,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:57:07",
-      "views": 84,
+      "views": 99,
       "comments": 0,
       "summary": "알바몬이 가수 최예나, 래퍼 스윙스와 함께한 겨울 캠페인 두 번째 에피소드 '알바가 시급해' 편을 공개했다. 이번 영상은 수많은 공고 속에서 ai 매칭을 통해 개...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c2368dc_xvjsap.webp",
@@ -62511,7 +63416,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:54:14",
-      "views": 152,
+      "views": 173,
       "comments": 0,
       "summary": "아이엠아이가 운영하는 게임 아이템 거래 플랫폼 아이템매니아가 이용자 편의성 강화를 위해 거래 사이트를 전면 개편했습니다. 이번 개편으로 상품 검색 및 등록 절차가...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c4ed941_cdewsm.webp",
@@ -62524,7 +63429,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:52:19",
-      "views": 79,
+      "views": 89,
       "comments": 0,
       "summary": "한국후지필름비즈니스이노베이션은 오는 23일 에쓰핀테크놀로지와 공동으로 직장인 대상 마이크로소프트 365 코파일럿 실무 활용 무료 웨비나를 개최한다. 이번 행사는 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c1f060d_uzcndl.webp",
@@ -62537,7 +63442,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:50:16",
-      "views": 114,
+      "views": 128,
       "comments": 0,
       "summary": "경기콘텐츠진흥원 지원을 받는 경기도 연고팀 '경기 이네이트' 소속 윤영진 선수가 이터널 리턴 주요 대회 3회 우승 등 탁월한 성과를 인정받아 e스포츠 명예의 전당...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c1d1c4b_glyvsd.webp",
@@ -62550,7 +63455,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:46:48",
-      "views": 67,
+      "views": 76,
       "comments": 0,
       "summary": "정보보안 기업 잉카인터넷은 첨부파일 악성코드 대응 솔루션인 '타키온 cdr 2.0'이 한국정보통신기술협회로부터 소프트웨어 품질 인증인 gs인증 1등급을 획득했다고...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c19ed17_peayvu.webp",
@@ -62563,7 +63468,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:43:45",
-      "views": 116,
+      "views": 122,
       "comments": 0,
       "summary": "인디 개발사 미니큐브게임즈가 애니메이션풍 매치3 퍼즐 카드 배틀 게임 '배틀하렘'을 스팀에 정식 출시했습니다. 이 게임은 78명의 히로인을 수집해 보석을 맞추며 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c124d8b_jkurlf.webp",
@@ -62576,7 +63481,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:34:58",
-      "views": 135,
+      "views": 140,
       "comments": 0,
       "summary": "laymoth games가 1인칭 정리 게임 'for god's sake, tidy up!'의 플레이 영상과 스팀 상점 페이지를 공개했습니다. 이 게임은 신이 되...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c0f176d_anfmot.webp",
@@ -62589,7 +63494,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:25:43",
-      "views": 145,
+      "views": 153,
       "comments": 0,
       "summary": "evll 게임즈와 폴든 퍼블리싱은 인크리멘털 게임 '벽을 부수는 게임'의 무료 데모를 12월 16일 steam에 공개했습니다. 플레이어는 망치와 드릴 등 다양한 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c04d4f1_vexouf.webp",
@@ -62639,12 +63544,17 @@
           "v": "※ 큐어 앤서는 플레이어블 캐릭터로 등장하지 않습니다."
         }
       ],
-      "comments": 1,
+      "comments": 2,
       "topComments": [
         {
           "nick": "리프모니카",
           "text": "춘리 일판 성우분이 스위트 프리큐어 - 큐어 리듬 이었으니 관계가 있......나 하고 어거지로 생각해봅니다. 킴벌리가 큐어 아르카나와 같이 나오는 상상을 감히 해 봤습니다.",
           "like": 1
+        },
+        {
+          "nick": "비라--",
+          "text": "주책이야 아줌마",
+          "like": 0
         }
       ]
     },
@@ -62655,7 +63565,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:18:39",
-      "views": 143,
+      "views": 161,
       "comments": 0,
       "summary": "튀르키예 인디 개발사 팀 마키아벨리는 주점 경영과 몬스터 사냥이 결합된 액션 rpg 'monster cuisine'의 2차 비공개 플레이테스트를 12월 22일까지...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27c000be5_sgreyv.webp",
@@ -62785,7 +63695,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "08:10:14",
-      "views": 137,
+      "views": 149,
       "comments": 0,
       "summary": "kanotype은 지뢰찾기 방식을 변주해 몬스터를 찾아 쓰러뜨리는 로그라이크 게임 '던전의 정석'의 steam 무료 체험판을 공개했습니다. 해당 게임은 12월 2...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27bf530b4_wxanbv.webp",
@@ -62815,12 +63725,17 @@
           "v": "AVAILABLE NOW"
         }
       ],
-      "comments": 1,
+      "comments": 2,
       "topComments": [
         {
           "nick": "콥마이티",
           "text": "첫번째 dlc는 너무 짧았는데 과연..",
           "like": 1
+        },
+        {
+          "nick": "앙증곰탱",
+          "text": "오옷~ 저녁에 해봐야겠네요...!",
+          "like": 0
         }
       ]
     },
@@ -62888,17 +63803,22 @@
           "v": "참여해 박빙이 될 것으로 보여집니다."
         }
       ],
-      "comments": 3,
+      "comments": 4,
       "topComments": [
         {
           "nick": "카일로123",
           "text": "우주닌자",
-          "like": 1
+          "like": 2
         },
         {
           "nick": "갓시그마(Σ)",
           "text": "와... 솔직히 칠순잔치때도 제끼고 대회에 참가해서 우승할거 같다..",
-          "like": 1
+          "like": 2
+        },
+        {
+          "nick": "천괴성108",
+          "text": "아직 무릎이야?",
+          "like": 0
         }
       ]
     },
@@ -62932,7 +63852,7 @@
         {
           "nick": "0M0)",
           "text": "인천상륙작전",
-          "like": 0
+          "like": 1
         },
         {
           "nick": "인천상륙작전",
@@ -62963,7 +63883,7 @@
     },
     {
       "id": "ruliweb-2368517",
-      "title": "PS 스튜디오, 캡콤, 붉은사막등 각 스튜디오 2026 홀리데이 축전 모...",
+      "title": "PS 스튜디오, 캡콤, 붉은사막등 각 스튜디오 2026 홀리데이 축전 모음",
       "url": "https://bbs.ruliweb.com/news/board/1001/read/2368517",
       "source": "루리웹",
       "date": "2026.12.16",
@@ -63846,7 +64766,7 @@
         {
           "nick": "게임불감증환자24",
           "text": "",
-          "like": 0,
+          "like": 1,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27c847a654bcbbd.webp"
           ]
@@ -63893,19 +64813,24 @@
           "like": 4
         },
         {
+          "nick": "Flying Spur",
+          "text": "스위치1 위쳐3만큼 돌아가게만 만들어줘도 크로스 세이브 이용해서 재밌게 즐길듯",
+          "like": 6
+        },
+        {
           "nick": "루리웹-2164078909",
           "text": "스파6도 배경 다 쳐내고 캐릭들만 나오는 수준인데 이게 될까? 그렇게라도 즐기고 싶나",
-          "like": 8
+          "like": 10
         },
         {
           "nick": "루리웹-8655666907",
           "text": "뿌옇게나올꺼면 걍나오지마러라 아님반가격만 받던",
-          "like": 3
+          "like": 4
         },
         {
           "nick": "회사밥이 쵝오",
           "text": "ㅋㅋㅋ 그냥 패스해라 저사양기기에서 애쓰지말고",
-          "like": 2
+          "like": 3
         },
         {
           "nick": "루리웹-6304124013",
@@ -63920,17 +64845,17 @@
         {
           "nick": "lovebest",
           "text": "위쳐3 스위치 버전 같은 느낌으로 이식될 가능성이 크겠죠. 돌아는 가는구나 느낌으로~ 근데 그래도 잘 팔릴 겁니다. 위쳐3 스위치 버전도 그랬거든요 일본 시장의 경우 스위치2로 안 나오면 답이 없는 수준이니, 무리해서라도 이식할 겁니다. 다만 많이 늦어질 수는 있겠네요.",
-          "like": 1
+          "like": 2
         },
         {
           "nick": "종태원",
           "text": "워쳐3 나온거면 나오긴 할거임. 패치도 엄청 할테구",
-          "like": 2
+          "like": 3
         },
         {
           "nick": "카빅",
           "text": "지금 스위치2로 나오는 게임들 보면 못나올것도 없지않나",
-          "like": 0
+          "like": 1
         }
       ]
     },
@@ -63974,7 +64899,7 @@
           "v": "하지만 이러한 발언은 커뮤니티의 반발을 샀습니다. 보겔의 주장은 AI 도구를 활용하면 아티스트, 프로그래머, 그리고 게임 제작에 참여하는 모든 이들이 그 어느 때보다 높은 수준에서 결과물을 완성할 수 있게 될 것이라는 것이었지만, 다른 이들은 기업 환경에서는 이런 일이 거의 현실화되지 않는다고 지적했습니다. 오히려 기업들은 같은 시간 내에 더 많은 자산을 쏟아내도록 강요할 수 있으며, 이는 완성도가 떨어지는 ‘AI 엉망진창’ 게임으로 이어질 수 있다는 것입니다. 또 다른 댓글 작성자는 창의적인 결과물을 이끌어내는 것은 ‘비전’이 아니라 무언가를 수작업으로 다듬어 나가는 과정이라고 말했습니다. 하지만 보겔의 의견에 동의하는 사람들도 몇 명 있었는데, 그들은 아스트라 6.3의 스토리보드 기능이 놀라울 정도라고 말하며, 주당 100시간씩 모델링과 포인트 이동 작업에 매달리던 시절에 드디어 작별을 고할 수 있게 되어 안도감을 느낀다고 했습니다."
         }
       ],
-      "comments": 25,
+      "comments": 28,
       "topComments": [
         {
           "nick": "드림매냐",
@@ -64062,7 +64987,7 @@
         {
           "nick": "bearface",
           "text": "wyverntoe",
-          "like": 0
+          "like": 1
         },
         {
           "nick": "루리웹-2584749669",
@@ -64078,6 +65003,21 @@
           "nick": "니나가라군대",
           "text": "저말 하고 싶은 핵심이 뭐냐? AI 딸각으로 20조 따리 게임 만들수 있다 주장하고 싶은건가? 별 ㅁㅊ소리를 하고 싶은건지",
           "like": 0
+        },
+        {
+          "nick": "마킬이",
+          "text": "만약에 그런 AI가 나오면 정말 비싸도 바로 구독할 의향있다 ㅋㅋ 지금은 그정도는 절대 아님 ㅋ",
+          "like": 0
+        },
+        {
+          "nick": "도로명주소확인",
+          "text": "가능은 하겠지만 적어도 지금은 안될텐데 10년 안에는 무조건 될거라 생각함 토큰 비용은 어마무시하겠지만",
+          "like": 0
+        },
+        {
+          "nick": "지나가던중년아저씨",
+          "text": "일년에 하나씩 좀 뽑아봐 제발",
+          "like": 0
         }
       ]
     },
@@ -64088,7 +65028,7 @@
       "source": "루리웹",
       "date": "2026.12.16",
       "time": "01:00:00",
-      "views": 1403,
+      "views": 1694,
       "comments": 3,
       "summary": "기어세컨드는 12월 16일 업데이트를 통해 '프린세스 메이커: 예언의 아이들'에 한국어 및 일본어 음성을 추가하고 50개 이상의 신규 이벤트와 인연 엔딩 3종을 ...",
       "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27a5712a6_dqlucf.webp",
@@ -64289,7 +65229,7 @@
         {
           "nick": "bakemono-R",
           "text": "",
-          "like": 7,
+          "like": 11,
           "best": true,
           "imgs": [
             "https://i2.ruliweb.com/cmt/26/12/16/1a27ad523e6410a6.jpg"
@@ -64298,7 +65238,7 @@
         {
           "nick": "bakemono-R",
           "text": "",
-          "like": 7,
+          "like": 11,
           "imgs": [
             "https://i2.ruliweb.com/cmt/26/12/16/1a27ad523e6410a6.jpg"
           ]
@@ -64326,22 +65266,9 @@
       ]
     },
     {
-      "id": "ruliweb-233404",
-      "title": "McHunter Studio, 1인칭 협동 액션 ‘Kill Bugs Wi...",
-      "url": "https://bbs.ruliweb.com/news/read/233404",
-      "source": "루리웹",
-      "date": "2026.12.16",
-      "time": "00:36:09",
-      "views": 289,
-      "comments": 0,
-      "summary": "mchunter studio는 집을 점령한 바퀴벌레를 소탕하는 1~4인용 1인칭 협동 액션 게임 ‘kill bugs with friends’를 2027년 1분기 ...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/16/1a27a5b6722_ubghks.webp",
-      "author": "이명규 기자"
-    },
-    {
       "id": "ruliweb-2368512",
       "title": "실버 팰리스 출시 기념 일러스트",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368512",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368512?page=2",
       "source": "루리웹",
       "date": "2026.12.16",
       "image": "https://i3.ruliweb.com/ori/26/12/16/1a27a38a4d2137dbd.webp",
@@ -64388,7 +65315,7 @@
           ]
         }
       ],
-      "comments": 4,
+      "comments": 6,
       "topComments": [
         {
           "nick": "千夜妹",
@@ -64399,13 +65326,18 @@
           "nick": "파극폭마장",
           "text": "다른부분은 유저 취향으로 퉁칠 수는 있는데 유저 적대적 운영은 취향으로 넘길 문제는 아니지",
           "like": 0
+        },
+        {
+          "nick": "루리웹-3537881394",
+          "text": "게임은 재미는있는데 와 캐릭터 뽑기 이거 확률이 너무안좋은데..캐릭이 너무안나와",
+          "like": 0
         }
       ]
     },
     {
       "id": "ruliweb-2368511",
       "title": "코지마 프로덕션 11주년",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368511",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368511?page=2",
       "source": "루리웹",
       "date": "2026.12.16",
       "image": "https://i3.ruliweb.com/ori/26/12/16/1a27a37fc88137dbd.webp",
@@ -64434,12 +65366,12 @@
           "v": "앞으로도 잘 부탁드립니다👍"
         }
       ],
-      "comments": 12,
+      "comments": 13,
       "topComments": [
         {
           "nick": "디카프리4",
           "text": "",
-          "like": 16,
+          "like": 17,
           "best": true,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27a4af88d5a9970.png"
@@ -64453,7 +65385,7 @@
         {
           "nick": "디카프리4",
           "text": "",
-          "like": 16,
+          "like": 17,
           "imgs": [
             "https://i1.ruliweb.com/cmt/26/12/16/1a27a4af88d5a9970.png"
           ]
@@ -64595,7 +65527,7 @@
         {
           "nick": "R.R.RicoTyrell",
           "text": "sinab",
-          "like": 1
+          "like": 2
         },
         {
           "nick": "fighting☆Yuri",
@@ -64605,7 +65537,7 @@
         {
           "nick": "디카프리4",
           "text": "감성 지리네요 근데 노한글이라니",
-          "like": 2
+          "like": 3
         },
         {
           "nick": "듀라니",
@@ -64626,16 +65558,6 @@
           "nick": "난다무다",
           "text": "갓겜인건 인정. 지금이 리메이크 적기같은데 왜 안했지?",
           "like": 0
-        },
-        {
-          "nick": "루리웹-4795184391",
-          "text": "리마스터라도 했어야지 노양심 쓰레기회사",
-          "like": 2
-        },
-        {
-          "nick": "센터콩",
-          "text": "진짜 한글화만 해줬어도 참고 구매하는데... 어휴..",
-          "like": 2
         },
         {
           "nick": "루리웹-7471600661",
@@ -64732,7 +65654,7 @@
     {
       "id": "ruliweb-2368508",
       "title": "유럽 닌텐도 메트로이드 래버너스 다이렉트 홍보문구",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368508",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368508?page=2",
       "source": "루리웹",
       "date": "2026.12.15",
       "image": "https://i3.ruliweb.com/ori/26/12/15/1a27a193023e4ed6.webp",
@@ -64759,301 +65681,6 @@
           "nick": "모란",
           "text": "한달도 안남았다",
           "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368506",
-      "title": "'언틸 던 2', PS5와 PS5 Pro에서 30fps로만 구동",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368506",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://i2.ruliweb.com/ori/26/12/15/1a27a12595d490c12.webp",
-      "summary": "언틸 던 2 기본형 PS5와 PS5 Pro에서 30fps로만 구동다음 달 출시 예정인 기대작 PS5 호러 게임 언틸 던 2 가 PS5 Pro를 사용하더라도 초당 30프레임 30fps 으로만 구동된다는 사실이 밝혀졌습니다 플레이스테이션 공식 웹사이트의 게임 페이지에서는 PSSR과 고급 레",
-      "time": "23:21",
-      "author": "게이밍포럼",
-      "content": [
-        {
-          "t": "p",
-          "v": "'언틸 던 2', 기본형 PS5와 PS5 Pro에서 30fps로만 구동"
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/15/1a27a12595d490c12.webp"
-        },
-        {
-          "t": "p",
-          "v": "다음 달 출시 예정인 기대작 PS5 호러 게임 ‘언틸 던 2’가 PS5 Pro를 사용하더라도 초당 30프레임(30fps)으로만 구동된다는 사실이 밝혀졌습니다."
-        },
-        {
-          "t": "p",
-          "v": "플레이스테이션 공식 웹사이트의 게임 페이지에서는 PSSR과 “고급 레이 트레이싱”을 언급하며 이 신작 속편의 기술적 특징을 강조하고 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "그러나 이어서 “그래픽 모드 옵션은 없으며”, “모든 PS5 콘솔의 목표 프레임 속도는 초당 30프레임”이라고 명확히 밝히고 있습니다. 또한 다운로드 용량이 66GB라고 명시되어 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "이는 PS5 Pro에서 게임을 플레이하더라도 30fps로 플레이하는 것 외에는 다른 선택지가 없다는 것을 의미합니다. 퀄리티 모드와 퍼포먼스 모드 사이를 전환할 수 있는 기능은 제공되지 않습니다."
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/15/1a27a135129490c12.webp"
-        },
-        {
-          "t": "p",
-          "v": "PS5 세대에 접어들며 콘솔 유저들이 프레임 레이트에 점점 더 많은 관심을 기울이고 있는 만큼, 이는 일부 유저들에게는 구매를 망설이게 하는 결정적인 요인이 될 수 있습니다. 하지만 ‘언틸 던 2’가 어떤 종류의 게임인지 기억하는 것이 중요합니다. ‘파이어스프라이트’의 후속작인 이 게임은 전형적인 비디오 게임에서 요구되는 게임플레이 상호작용이 거의 없는, 극도로 영화적인 게임입니다."
-        },
-        {
-          "t": "p",
-          "v": "30fps로 실행되어도 무방한 게임이 있다면, 바로 ‘언틸 던 2’일 것입니다."
-        },
-        {
-          "t": "p",
-          "v": "PS5로 출시된 《언틸 던》 리메이크판 역시 30fps로만 플레이할 수 있었습니다. 출시 후 업데이트를 통해 더 높은 프레임 속도를 지원하는 ‘퍼포먼스 모드’가 추가되긴 했지만, 속편이 PS5 하드웨어에 더 많은 부하를 줄 것으로 예상되는 만큼 이번에도 같은 조치가 취해질지는 의문입니다."
-        },
-        {
-          "t": "p",
-          "v": "그럼에도 『언틸 던 2』는 2027년 1월 28일 PS5 출시를 앞두고 순조롭게 준비되고 있습니다. 지난주 공개된 긴 발표 영상에서는 더 많은 게임플레이 장면이 공개되었으며, 이를 통해 이 게임이 우리가 10년 넘게 기다려온 1편의 진정한 후속작이 될 것임을 보여주었습니다."
-        },
-        {
-          "t": "p",
-          "v": "이번 경우, 30fps 제한이 신경 쓰이시나요? 아래 댓글로 의견을 남겨주세요."
-        }
-      ],
-      "comments": 58,
-      "topComments": [
-        {
-          "nick": "디카프리4",
-          "text": "이거 1편 플스4용도 30프레임 아니었나요?ㄷㄷ",
-          "like": 7
-        },
-        {
-          "nick": "차주 성깔있음",
-          "text": "영화같은 게 컨셉이니까 영화 같은 프레임으로 ㅋㅋㅋ",
-          "like": 14
-        },
-        {
-          "nick": "디카프리4",
-          "text": "차주 성깔있음",
-          "like": 9
-        },
-        {
-          "nick": "𝓝𝓸𝓮𝓵",
-          "text": "디카프리4",
-          "like": 6
-        },
-        {
-          "nick": "오덕살맨",
-          "text": "",
-          "like": 17,
-          "imgs": [
-            "https://i3.ruliweb.com/cmt/26/12/15/1a27a19e7ba3d7de9.jpg"
-          ]
-        },
-        {
-          "nick": "루리웹-6317208818",
-          "text": "독점만이 플스 충신들 계속 엿먹일 수 있는 유일한 방법이긴 하지 ㅋㅋㅋ 계속 독점 좋아해라 ㅎ",
-          "like": 13
-        },
-        {
-          "nick": "루리웹-7841204824",
-          "text": "어쌔신크리드코리아",
-          "like": 21
-        },
-        {
-          "nick": "천추천벌",
-          "text": "어차피 안 살 거였지만 더욱 안 하겠군",
-          "like": 3
-        },
-        {
-          "nick": "Plague doctor",
-          "text": "얘네들 오픈월드도 아닌데도 30프레임 정당화하려면 dlss5 적용한 수준으로 인물 텍스쳐 깎아야 할텐데",
-          "like": 10
-        },
-        {
-          "nick": "슈퍼짱",
-          "text": "Plague doctor",
-          "like": 3
-        },
-        {
-          "nick": "꿀항아리",
-          "text": "영화같은 30프레임",
-          "like": 5
-        },
-        {
-          "nick": "울동네지킴이",
-          "text": "언틸던 같은 겜은 유툽으로 보는게 더 잼남ㅋㅋㅋ",
-          "like": 4
-        },
-        {
-          "nick": "어쌔신크리드코리아",
-          "text": "전작도 30프레임이면 첨부터 30프레임만 보고 만드나봄 저러면 유저평도 평이지만 리뷰도 좋게 받긴 힘든데 자신있나 아니면 또 까이고 60프레임 업데이트 해주나",
-          "like": 4
-        },
-        {
-          "nick": "루리웹-6632178466",
-          "text": "ㅈ됐다 이제 언틸던세도 걷겠네 ㅋㅋㅋㅋㅋ 언틸던세 라우페이세 우주빡빡이세 ㅋㅋㅋㅋㅋ 딱 기다려 ㅋㅋㅋ",
-          "like": 25
-        },
-        {
-          "nick": "FlyK",
-          "text": "이젠 뭐 30프레임이 당연하듯이 나오네",
-          "like": 9
-        },
-        {
-          "nick": "슈퍼다지",
-          "text": "소니가 60프레임 장사에 너무 재미를 붙였네 블본부터 GTA6 언틴던까지 프로 산 사람들 여러번 맥이네",
-          "like": 10
-        },
-        {
-          "nick": "평화가뭔가요",
-          "text": "응 캡쳐보드 쓰면 그만이야~~",
-          "like": 6
-        },
-        {
-          "nick": "사악한곰",
-          "text": "30프레임 도 고정 안되면 웃음벨 일듯",
-          "like": 15
-        },
-        {
-          "nick": "루리웹-8715033347",
-          "text": "고정 안적어놓은거보면 동적 30프렘인거 같은데",
-          "like": 10
-        },
-        {
-          "nick": "루리웹-7841204824",
-          "text": "격투나 fps, 레이싱 정도가 아니면 60프레임 없다고 못 해 먹을 정도는 아님 굳이 GTA6까지 안 가더라도, 사람들 다들 30프레임도 안 나오는 젤다 BotW나 TotK 스위치1으로 잘만함 언틸던 같은 인터렉티브 무비들은 30도 아니고 24프레임 이상만 나와 주면 충분",
-          "like": 22
-        },
-        {
-          "nick": "루리웹-912735355120",
-          "text": "얘도 캡쳐보드 물려줘야겟넹..",
-          "like": 3
-        },
-        {
-          "nick": "-운하영웅전설-",
-          "text": "언틸던은 장르 특성상 애초에 60 프레임에 집착할 필요가 없죠. 사실상 인터랙티브 무비 게임인데.",
-          "like": 5
-        },
-        {
-          "nick": "Chauchat",
-          "text": "-운하영웅전설-",
-          "like": 5
-        },
-        {
-          "nick": "칙쇼 밴드",
-          "text": "대선냥이드럼통",
-          "like": 10,
-          "imgs": [
-            "https://i1.ruliweb.com/cmt/26/12/16/1a27a90545e2008b.webp"
-          ]
-        },
-        {
-          "nick": "Eclair__",
-          "text": "조금 아쉬운 부분",
-          "like": 1
-        },
-        {
-          "nick": "동방제과",
-          "text": "많이 아쉽네요",
-          "like": 2
-        },
-        {
-          "nick": "쓰리세븐",
-          "text": "그타니까 ㅈ같아도 참고 30프레임하는거지 니들 뭐돼??ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 절대 안함 ㅅㄱㅋㅋㅋㅋㅋㅋㅋ",
-          "like": 6
-        },
-        {
-          "nick": "루리웹-9512102543",
-          "text": "60프레임으로 다음세대 리마스터는 확정이구만",
-          "like": 9
-        },
-        {
-          "nick": "콧물쟁이",
-          "text": "넌이미 망해있다",
-          "like": 8
-        },
-        {
-          "nick": "태권도3단 투포환_선수",
-          "text": "콧물쟁이",
-          "like": 2
-        },
-        {
-          "nick": "콧물쟁이",
-          "text": "태권도3단 투포환_선수",
-          "like": 2
-        },
-        {
-          "nick": "러로디",
-          "text": "이제 기준이 세워졌음 30프레임할려면 gta6급 그래픽이랑 규모여야한다 ㅋㅋ",
-          "like": 3
-        },
-        {
-          "nick": "Younha-Loveholic",
-          "text": "성능모드 60프레임 같은것도 없나보네 ㅋㅋㅋㅋ",
-          "like": 4
-        },
-        {
-          "nick": "라오어로 골프배움",
-          "text": "월간게임에서보자",
-          "like": 2
-        },
-        {
-          "nick": "태권도3단 투포환_선수",
-          "text": "라오어로 골프배움",
-          "like": 0
-        },
-        {
-          "nick": "재미깨 즐~",
-          "text": "요번꺼 한글 더빙 인가요? 몇칠전에 예고편 더빙으로 나오던데요",
-          "like": 1
-        },
-        {
-          "nick": "kjejtevz",
-          "text": "ㅆㅂ, 느그 게임이 30프렘을 정당화 할수 있을 정도의 그래픽이냐...;;;;;;; 그렇다고 복잡한 오픈월드인것도 아닌데, 대체 무슨 이유로 30프렘을 강제하는거?",
-          "like": 2
-        },
-        {
-          "nick": "통밀초코",
-          "text": "이그래픽에 60못하면 최적화 안했다고 봐야될듯",
-          "like": 4
-        },
-        {
-          "nick": "태권도3단 투포환_선수",
-          "text": "언틸떡2야 플스6으로 60후레임 패치 버전으로 월간 무료때 보자",
-          "like": 0
-        },
-        {
-          "nick": "Logosa",
-          "text": "우왕 ㅋ그래도 사야겠다",
-          "like": 0
-        },
-        {
-          "nick": "틸로볼프",
-          "text": "언틸던 최초의 오픈월드 게임?",
-          "like": 0
-        },
-        {
-          "nick": "달릴까말까",
-          "text": "팔기 싫구나? ㅋㅋㅋ 그타정도는 되야 30프레임이지 너넨 뭔 깡이냐",
-          "like": 3
-        },
-        {
-          "nick": "루리웹-2584749669",
-          "text": "원작도 마이너해서 그렇게 많이 팔리는 타이틀은 아닌데 또 사지도 않을놈들이 옘병떨어대는군 ㅋㅋㅋㅋ",
-          "like": 1
-        },
-        {
-          "nick": "사이비들때려잡자",
-          "text": "어디 똥겜주제에",
-          "like": 2
-        },
-        {
-          "nick": "대한제국군",
-          "text": "뭐야 이 똥겜은",
-          "like": 2
         }
       ]
     },
@@ -65207,6 +65834,306 @@
       ]
     },
     {
+      "id": "ruliweb-2368506",
+      "title": "'언틸 던 2', PS5와 PS5 Pro에서 30fps로만 구동",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368506?page=2",
+      "source": "루리웹",
+      "date": "2026.12.15",
+      "image": "https://i2.ruliweb.com/ori/26/12/15/1a27a12595d490c12.webp",
+      "summary": "언틸 던 2 기본형 PS5와 PS5 Pro에서 30fps로만 구동다음 달 출시 예정인 기대작 PS5 호러 게임 언틸 던 2 가 PS5 Pro를 사용하더라도 초당 30프레임 30fps 으로만 구동된다는 사실이 밝혀졌습니다 플레이스테이션 공식 웹사이트의 게임 페이지에서는 PSSR과 고급 레",
+      "time": "23:21",
+      "author": "게이밍포럼",
+      "content": [
+        {
+          "t": "p",
+          "v": "'언틸 던 2', 기본형 PS5와 PS5 Pro에서 30fps로만 구동"
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/15/1a27a12595d490c12.webp"
+        },
+        {
+          "t": "p",
+          "v": "다음 달 출시 예정인 기대작 PS5 호러 게임 ‘언틸 던 2’가 PS5 Pro를 사용하더라도 초당 30프레임(30fps)으로만 구동된다는 사실이 밝혀졌습니다."
+        },
+        {
+          "t": "p",
+          "v": "플레이스테이션 공식 웹사이트의 게임 페이지에서는 PSSR과 “고급 레이 트레이싱”을 언급하며 이 신작 속편의 기술적 특징을 강조하고 있습니다."
+        },
+        {
+          "t": "p",
+          "v": "그러나 이어서 “그래픽 모드 옵션은 없으며”, “모든 PS5 콘솔의 목표 프레임 속도는 초당 30프레임”이라고 명확히 밝히고 있습니다. 또한 다운로드 용량이 66GB라고 명시되어 있습니다."
+        },
+        {
+          "t": "p",
+          "v": "이는 PS5 Pro에서 게임을 플레이하더라도 30fps로 플레이하는 것 외에는 다른 선택지가 없다는 것을 의미합니다. 퀄리티 모드와 퍼포먼스 모드 사이를 전환할 수 있는 기능은 제공되지 않습니다."
+        },
+        {
+          "t": "img",
+          "v": "https://i2.ruliweb.com/img/26/12/15/1a27a135129490c12.webp"
+        },
+        {
+          "t": "p",
+          "v": "PS5 세대에 접어들며 콘솔 유저들이 프레임 레이트에 점점 더 많은 관심을 기울이고 있는 만큼, 이는 일부 유저들에게는 구매를 망설이게 하는 결정적인 요인이 될 수 있습니다. 하지만 ‘언틸 던 2’가 어떤 종류의 게임인지 기억하는 것이 중요합니다. ‘파이어스프라이트’의 후속작인 이 게임은 전형적인 비디오 게임에서 요구되는 게임플레이 상호작용이 거의 없는, 극도로 영화적인 게임입니다."
+        },
+        {
+          "t": "p",
+          "v": "30fps로 실행되어도 무방한 게임이 있다면, 바로 ‘언틸 던 2’일 것입니다."
+        },
+        {
+          "t": "p",
+          "v": "PS5로 출시된 《언틸 던》 리메이크판 역시 30fps로만 플레이할 수 있었습니다. 출시 후 업데이트를 통해 더 높은 프레임 속도를 지원하는 ‘퍼포먼스 모드’가 추가되긴 했지만, 속편이 PS5 하드웨어에 더 많은 부하를 줄 것으로 예상되는 만큼 이번에도 같은 조치가 취해질지는 의문입니다."
+        },
+        {
+          "t": "p",
+          "v": "그럼에도 『언틸 던 2』는 2027년 1월 28일 PS5 출시를 앞두고 순조롭게 준비되고 있습니다. 지난주 공개된 긴 발표 영상에서는 더 많은 게임플레이 장면이 공개되었으며, 이를 통해 이 게임이 우리가 10년 넘게 기다려온 1편의 진정한 후속작이 될 것임을 보여주었습니다."
+        },
+        {
+          "t": "p",
+          "v": "이번 경우, 30fps 제한이 신경 쓰이시나요? 아래 댓글로 의견을 남겨주세요."
+        }
+      ],
+      "comments": 59,
+      "topComments": [
+        {
+          "nick": "디카프리4",
+          "text": "이거 1편 플스4용도 30프레임 아니었나요?ㄷㄷ",
+          "like": 7
+        },
+        {
+          "nick": "차주 성깔있음",
+          "text": "영화같은 게 컨셉이니까 영화 같은 프레임으로 ㅋㅋㅋ",
+          "like": 14
+        },
+        {
+          "nick": "디카프리4",
+          "text": "차주 성깔있음",
+          "like": 9
+        },
+        {
+          "nick": "𝓝𝓸𝓮𝓵",
+          "text": "디카프리4",
+          "like": 6
+        },
+        {
+          "nick": "오덕살맨",
+          "text": "",
+          "like": 17,
+          "imgs": [
+            "https://i3.ruliweb.com/cmt/26/12/15/1a27a19e7ba3d7de9.jpg"
+          ]
+        },
+        {
+          "nick": "루리웹-6317208818",
+          "text": "독점만이 플스 충신들 계속 엿먹일 수 있는 유일한 방법이긴 하지 ㅋㅋㅋ 계속 독점 좋아해라 ㅎ",
+          "like": 13
+        },
+        {
+          "nick": "루리웹-7841204824",
+          "text": "어쌔신크리드코리아",
+          "like": 22
+        },
+        {
+          "nick": "천추천벌",
+          "text": "어차피 안 살 거였지만 더욱 안 하겠군",
+          "like": 3
+        },
+        {
+          "nick": "Plague doctor",
+          "text": "얘네들 오픈월드도 아닌데도 30프레임 정당화하려면 dlss5 적용한 수준으로 인물 텍스쳐 깎아야 할텐데",
+          "like": 10
+        },
+        {
+          "nick": "슈퍼짱",
+          "text": "Plague doctor",
+          "like": 3
+        },
+        {
+          "nick": "꿀항아리",
+          "text": "영화같은 30프레임",
+          "like": 5
+        },
+        {
+          "nick": "울동네지킴이",
+          "text": "언틸던 같은 겜은 유툽으로 보는게 더 잼남ㅋㅋㅋ",
+          "like": 4
+        },
+        {
+          "nick": "어쌔신크리드코리아",
+          "text": "전작도 30프레임이면 첨부터 30프레임만 보고 만드나봄 저러면 유저평도 평이지만 리뷰도 좋게 받긴 힘든데 자신있나 아니면 또 까이고 60프레임 업데이트 해주나",
+          "like": 5
+        },
+        {
+          "nick": "루리웹-6632178466",
+          "text": "ㅈ됐다 이제 언틸던세도 걷겠네 ㅋㅋㅋㅋㅋ 언틸던세 라우페이세 우주빡빡이세 ㅋㅋㅋㅋㅋ 딱 기다려 ㅋㅋㅋ",
+          "like": 25
+        },
+        {
+          "nick": "FlyK",
+          "text": "이젠 뭐 30프레임이 당연하듯이 나오네",
+          "like": 9
+        },
+        {
+          "nick": "슈퍼다지",
+          "text": "소니가 60프레임 장사에 너무 재미를 붙였네 블본부터 GTA6 언틴던까지 프로 산 사람들 여러번 맥이네",
+          "like": 10
+        },
+        {
+          "nick": "평화가뭔가요",
+          "text": "응 캡쳐보드 쓰면 그만이야~~",
+          "like": 6
+        },
+        {
+          "nick": "사악한곰",
+          "text": "30프레임 도 고정 안되면 웃음벨 일듯",
+          "like": 15
+        },
+        {
+          "nick": "루리웹-8715033347",
+          "text": "고정 안적어놓은거보면 동적 30프렘인거 같은데",
+          "like": 10
+        },
+        {
+          "nick": "루리웹-7841204824",
+          "text": "격투나 fps, 레이싱 정도가 아니면 60프레임 없다고 못 해 먹을 정도는 아님 굳이 GTA6까지 안 가더라도, 사람들 다들 30프레임도 안 나오는 젤다 BotW나 TotK 스위치1으로 잘만함 언틸던 같은 인터렉티브 무비들은 30도 아니고 24프레임 이상만 나와 주면 충분",
+          "like": 22
+        },
+        {
+          "nick": "루리웹-912735355120",
+          "text": "얘도 캡쳐보드 물려줘야겟넹..",
+          "like": 3
+        },
+        {
+          "nick": "-운하영웅전설-",
+          "text": "언틸던은 장르 특성상 애초에 60 프레임에 집착할 필요가 없죠. 사실상 인터랙티브 무비 게임인데.",
+          "like": 6
+        },
+        {
+          "nick": "Chauchat",
+          "text": "-운하영웅전설-",
+          "like": 5
+        },
+        {
+          "nick": "칙쇼 밴드",
+          "text": "대선냥이드럼통",
+          "like": 10,
+          "imgs": [
+            "https://i1.ruliweb.com/cmt/26/12/16/1a27a90545e2008b.webp"
+          ]
+        },
+        {
+          "nick": "Eclair__",
+          "text": "조금 아쉬운 부분",
+          "like": 1
+        },
+        {
+          "nick": "동방제과",
+          "text": "많이 아쉽네요",
+          "like": 2
+        },
+        {
+          "nick": "쓰리세븐",
+          "text": "그타니까 ㅈ같아도 참고 30프레임하는거지 니들 뭐돼??ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 절대 안함 ㅅㄱㅋㅋㅋㅋㅋㅋㅋ",
+          "like": 6
+        },
+        {
+          "nick": "루리웹-9512102543",
+          "text": "60프레임으로 다음세대 리마스터는 확정이구만",
+          "like": 9
+        },
+        {
+          "nick": "콧물쟁이",
+          "text": "넌이미 망해있다",
+          "like": 8
+        },
+        {
+          "nick": "태권도3단 투포환_선수",
+          "text": "콧물쟁이",
+          "like": 2
+        },
+        {
+          "nick": "콧물쟁이",
+          "text": "태권도3단 투포환_선수",
+          "like": 2
+        },
+        {
+          "nick": "러로디",
+          "text": "이제 기준이 세워졌음 30프레임할려면 gta6급 그래픽이랑 규모여야한다 ㅋㅋ",
+          "like": 3
+        },
+        {
+          "nick": "Younha-Loveholic",
+          "text": "성능모드 60프레임 같은것도 없나보네 ㅋㅋㅋㅋ",
+          "like": 4
+        },
+        {
+          "nick": "라오어로 골프배움",
+          "text": "월간게임에서보자",
+          "like": 2
+        },
+        {
+          "nick": "태권도3단 투포환_선수",
+          "text": "라오어로 골프배움",
+          "like": 0
+        },
+        {
+          "nick": "재미깨 즐~",
+          "text": "요번꺼 한글 더빙 인가요? 몇칠전에 예고편 더빙으로 나오던데요",
+          "like": 1
+        },
+        {
+          "nick": "IHL_디오라마",
+          "text": "재미깨 즐~",
+          "like": 0
+        },
+        {
+          "nick": "kjejtevz",
+          "text": "ㅆㅂ, 느그 게임이 30프렘을 정당화 할수 있을 정도의 그래픽이냐...;;;;;;; 그렇다고 복잡한 오픈월드인것도 아닌데, 대체 무슨 이유로 30프렘을 강제하는거?",
+          "like": 2
+        },
+        {
+          "nick": "통밀초코",
+          "text": "이그래픽에 60못하면 최적화 안했다고 봐야될듯",
+          "like": 4
+        },
+        {
+          "nick": "태권도3단 투포환_선수",
+          "text": "언틸떡2야 플스6으로 60후레임 패치 버전으로 월간 무료때 보자",
+          "like": 0
+        },
+        {
+          "nick": "Logosa",
+          "text": "우왕 ㅋ그래도 사야겠다",
+          "like": 1
+        },
+        {
+          "nick": "틸로볼프",
+          "text": "언틸던 최초의 오픈월드 게임?",
+          "like": 0
+        },
+        {
+          "nick": "달릴까말까",
+          "text": "팔기 싫구나? ㅋㅋㅋ 그타정도는 되야 30프레임이지 너넨 뭔 깡이냐",
+          "like": 3
+        },
+        {
+          "nick": "루리웹-2584749669",
+          "text": "원작도 마이너해서 그렇게 많이 팔리는 타이틀은 아닌데 또 사지도 않을놈들이 옘병떨어대는군 ㅋㅋㅋㅋ",
+          "like": 4
+        },
+        {
+          "nick": "사이비들때려잡자",
+          "text": "어디 똥겜주제에",
+          "like": 2
+        },
+        {
+          "nick": "대한제국군",
+          "text": "뭐야 이 똥겜은",
+          "like": 2
+        }
+      ]
+    },
+    {
       "id": "ruliweb-2368504",
       "title": "리애니멀 - 레드 플래그 DLC 출시 트레일러",
       "url": "https://bbs.ruliweb.com/news/board/1001/read/2368504?page=2",
@@ -65289,8 +66216,8 @@
     },
     {
       "id": "ruliweb-2368502",
-      "title": "블러드스테인드: 스칼렛 인게이지먼트 스토리 & 캐릭터 소개 영상 공개 예고",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368502",
+      "title": "블러드스테인드: 스칼렛 인게이지먼트 스토리 & 캐릭터 소개 영상 공개 예...",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368502?page=2",
       "source": "루리웹",
       "date": "2026.12.15",
       "image": "https://img.youtube.com/vi/1fdSk6uOTVw/hqdefault.jpg",
@@ -65311,7 +66238,7 @@
           "v": "블러드스테인드: 스칼렛 인게이지먼트 스토리 & 캐릭터 소개 영상 공개"
         }
       ],
-      "comments": 9,
+      "comments": 10,
       "topComments": [
         {
           "nick": "서태지9",
@@ -65348,7 +66275,7 @@
     {
       "id": "ruliweb-2368501",
       "title": "한국닌텐도, 메트로이드 래버너스 다이렉트 방송 결정",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368501",
+      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368501?page=2",
       "source": "루리웹",
       "date": "2026.12.15",
       "image": "https://i2.ruliweb.com/ori/26/12/15/1a27a048757137dbd.webp",
@@ -65516,41 +66443,6 @@
       "comments": 0
     },
     {
-      "id": "ruliweb-233402",
-      "title": "‘디지몬’ TV 애니 첫 청춘 학원물, 디지몬 푸른 증표",
-      "url": "https://bbs.ruliweb.com/news/read/233402",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "23:00:00",
-      "views": 2025,
-      "comments": 5,
-      "summary": "2027년 30주년을 맞는 '디지몬' 시리즈의 제11탄 '디지몬 푸른 증표'가 4월 4일 일본에서 방영됩니다. 이번 작품은 시리즈 최초로 학원 배경의 청춘물을 선...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a279e950b2_ndxjkl.webp",
-      "author": "이장원 기자",
-      "topComments": [
-        {
-          "nick": "낭만클럽.",
-          "text": "재밋겟구먼",
-          "like": 2
-        },
-        {
-          "nick": "비켜봐라",
-          "text": "이번 파트너는 파충류가 아니네",
-          "like": 0
-        },
-        {
-          "nick": "루리웹-7037737364",
-          "text": "파트너 디지몬 사오정인줄 ㅋㅋㅋㅋㅋㅋ",
-          "like": 3
-        },
-        {
-          "nick": "루리웹-6374399044",
-          "text": "주인공 디지몬 뭔가 디지몬 같지 않고, 요괴워치에 나올 디자인 같음",
-          "like": 2
-        }
-      ]
-    },
-    {
       "id": "ruliweb-2368497",
       "title": "테일즈 오브 디 어비스 리프라이즈 개발 스토리 #1",
       "url": "https://bbs.ruliweb.com/news/board/1001/read/2368497?page=2",
@@ -65673,27 +66565,14 @@
         {
           "nick": "륵키나",
           "text": "오 확실히 프라임4때랑은 다르게 홍보를 적극적으로 하네요. 닌텐도 내부에서도 만족한 퀄리티인듯",
-          "like": 2
+          "like": 3
         },
         {
           "nick": "가면남작",
           "text": "오 메트로이드가 단독 다이렉트까지 하다니.. 감격이네요 겸사겸사 드레드 4K 지원도 해주면 좋겠네요",
-          "like": 0
+          "like": 1
         }
       ]
-    },
-    {
-      "id": "ruliweb-233401",
-      "title": "Prismaiden, 방치형 미소녀 수집 게임 ‘Starlit Archi...",
-      "url": "https://bbs.ruliweb.com/news/read/233401",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "21:55:15",
-      "views": 424,
-      "comments": 0,
-      "summary": "게임 개발사 prismaiden은 12월 22일 pc 플랫폼 스팀에서 방치형 수집 게임 ‘starlit archive: idle collector’를 출시한다고 ...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a279c74403_mpyiat.webp",
-      "author": "이명규 기자"
     },
     {
       "id": "ruliweb-2368494",
@@ -65758,19 +66637,6 @@
       "comments": 0
     },
     {
-      "id": "ruliweb-233400",
-      "title": "Dad & Son Games, 슈팅 로그라이트 ‘Geometry Rift...",
-      "url": "https://bbs.ruliweb.com/news/read/233400",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "21:35:52",
-      "views": 290,
-      "comments": 0,
-      "summary": "스페인 인디 스튜디오 dad & son games가 트윈스틱 슈팅 로그라이트 신작 ‘geometry rift: apocalypse’의 한국어 무료 체험판을 스팀에...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a279b4779b_jtfnyz.webp",
-      "author": "이명규 기자"
-    },
-    {
       "id": "ruliweb-2368493",
       "title": "슈퍼 봄버맨 사운드트랙 CD 발매 결정!",
       "url": "https://bbs.ruliweb.com/news/board/1001/read/2368493?page=2",
@@ -65805,26 +66671,6 @@
         }
       ],
       "comments": 0
-    },
-    {
-      "id": "ruliweb-233399",
-      "title": "3gram, ‘아이폰 듀오’의 경첩을 포신처럼 쓰는 포병 사격 게임 ‘F...",
-      "url": "https://bbs.ruliweb.com/news/read/233399",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "21:21:58",
-      "views": 1122,
-      "comments": 1,
-      "summary": "1인 개발사 3gram은 12월 15일 iphone duo의 경첩을 포신처럼 활용하는 포병 사격 게임 'fire direction center'를 출시했습니다. ...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a279a68c92_aiqeup.webp",
-      "author": "안민균 기자",
-      "topComments": [
-        {
-          "nick": "실버페렛",
-          "text": "아이폰 듀오 경첩으로 하면 일주일도 못 할텐데?",
-          "like": 0
-        }
-      ]
     },
     {
       "id": "ruliweb-2368492",
@@ -65874,7 +66720,7 @@
         {
           "nick": "슬리핑캣",
           "text": "원작부터 남주랑 여주 스크립트차이났으니",
-          "like": 1
+          "like": 2
         },
         {
           "nick": "루리웹-3149161325",
@@ -65936,12 +66782,12 @@
           "v": "2006년 11월 11일에 출시된 PS3는 특히 경쟁이 치열했던 하드웨어 사이클 동안 8,740만 대가 판매되었으며, Xbox 360은 8,400만 대, 닌텐도의 Wii는 1억 163만 대가 판매되었습니다."
         }
       ],
-      "comments": 42,
+      "comments": 45,
       "topComments": [
         {
           "nick": "춘리",
           "text": "",
-          "like": 47,
+          "like": 49,
           "best": true,
           "imgs": [
             "https://i2.ruliweb.com/cmt/26/12/15/1a279aa957c19c9b.webp"
@@ -65951,6 +66797,11 @@
           "nick": "빠세호",
           "text": "아직도 화이트 80G 참치를 가지고 있지",
           "like": 3
+        },
+        {
+          "nick": "마킬이",
+          "text": "一]鬼武者[閃",
+          "like": 0
         },
         {
           "nick": "여기에서제일똑똑함",
@@ -65965,7 +66816,7 @@
         {
           "nick": "춘리",
           "text": "",
-          "like": 47,
+          "like": 49,
           "imgs": [
             "https://i2.ruliweb.com/cmt/26/12/15/1a279aa957c19c9b.webp"
           ]
@@ -65986,6 +66837,11 @@
           "like": 0
         },
         {
+          "nick": "468434675435",
+          "text": "희동구86",
+          "like": 0
+        },
+        {
           "nick": "꼬소하이쳐즤기네",
           "text": "참치 디자인 이뻣음",
           "like": 2
@@ -65999,11 +66855,6 @@
           "nick": "희동구86",
           "text": "메기솔4, 언차티드, 킬존, 레지스탕스 등등 참 재밌게 했었는데 이게 다 20년전 게임이라니",
           "like": 6
-        },
-        {
-          "nick": "NSXBPS",
-          "text": "희동구86",
-          "like": 1
         },
         {
           "nick": "CanadianMaple",
@@ -66033,12 +66884,12 @@
         {
           "nick": "하야야하",
           "text": "GODHAND",
-          "like": 6
+          "like": 7
         },
         {
           "nick": "하야야하",
           "text": "일본 레트로 게임숍에 ps3들어가기 시작한지 좀 됐다",
-          "like": 0
+          "like": 1
         },
         {
           "nick": "★超巨星★",
@@ -66058,7 +66909,7 @@
         {
           "nick": "죄수번호 75347734864",
           "text": "근데 게임은 레트로가 아니지. 게임 스타일 자체가 요즘 게임이랑 별차이없음. PS2는 게임들이 레트로 느낌 나는데 PS3 게임들은 그래픽, 해상도 딸리는거 말고는",
-          "like": 5
+          "like": 6
         },
         {
           "nick": "irwin",
@@ -66414,724 +67265,6 @@
           "nick": "작성자",
           "text": "흐안구리",
           "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-233397",
-      "title": "Yanako RPGs, 몬스터 수집 로그라이크 ‘도키몬 프론티어(Doki...",
-      "url": "https://bbs.ruliweb.com/news/read/233397",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "20:09:23",
-      "views": 361,
-      "comments": 0,
-      "summary": "인디 게임 개발사 yanako rpgs가 신작 '도키몬 프론티어'를 스팀에 무료로 출시하며 출시일을 사흘 앞당겼습니다. 한국어를 지원하는 이번 신작은 소액결제 없...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a2796168a0_tkregx.webp",
-      "author": "이명규 기자"
-    },
-    {
-      "id": "ruliweb-2368486",
-      "title": "페이트 엑스트라 레코드 배틀 시스템 PV - 아처 편",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368486?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://img.youtube.com/vi/RQoZdcPXpEo/hqdefault.jpg",
-      "summary": "페이트 엑스트라 레코드 배틀 시스템 PV 아처 편",
-      "time": "20:01",
-      "author": "이토 시즈카",
-      "content": [
-        {
-          "t": "yt",
-          "v": "RQoZdcPXpEo"
-        }
-      ],
-      "comments": 1,
-      "topComments": [
-        {
-          "nick": "-MadHatter",
-          "text": "원래 발매가 올해 봄이였던거 생각하면 스타레일 콜라보는 미리 엑스트라 배틀 시스템 공유받아서 만들었나보네ㅋㅋㅋ",
-          "like": 1
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368485",
-      "title": "니폰이치 정보 방송 UNTITLED// Lite, 17일 공개",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368485?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://img.youtube.com/vi/qVqamnlapAI/hqdefault.jpg",
-      "summary": "12월 17일 19 55 니폰이치 소프트웨어의 발표된 타이틀 후속 소식을 소개합니다",
-      "time": "20:00",
-      "author": "이토 시즈카",
-      "content": [
-        {
-          "t": "yt",
-          "v": "qVqamnlapAI"
-        },
-        {
-          "t": "p",
-          "v": "12월 17일 19:55~"
-        },
-        {
-          "t": "p",
-          "v": "니폰이치 소프트웨어의 발표된 타이틀 후속 소식을 소개합니다!"
-        }
-      ],
-      "comments": 3,
-      "topComments": [
-        {
-          "nick": "썹다신",
-          "text": "디스가이아 신작 나올때가 됬는데",
-          "like": 0
-        },
-        {
-          "nick": "말없는주인공",
-          "text": "도트디스가이아가 하고싶다.",
-          "like": 0
-        },
-        {
-          "nick": "elvis78",
-          "text": "니폰이치 힘 좀 내라",
-          "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368484",
-      "title": "과거 바하 클레어 성우가 현재 클레어 성우를 비꼬는 듯한 트윗을 올려 논...",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368484?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://i3.ruliweb.com/ori/26/12/15/1a279545a9fa4882.webp",
-      "summary": "Alyson Court는 수년간 TV와 비디오 게임 속 수많은 상징적인 캐릭터들의 목소리를 연기해 왔지만 그중에서도 가장 잘 알려진 배역은 바이오하자드 시리즈의 클레어 레드필드입니다 Court는 1998년 바이오하자드 2 에서 레드필드 남매의 여동생이 처음 등장한 순간부터 2012년 오",
-      "time": "19:59",
-      "author": "아마존슨",
-      "content": [
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a279545a9fa4882.webp"
-        },
-        {
-          "t": "p",
-          "v": "Alyson Court는 수년간 TV와 비디오 게임 속 수많은 상징적인 캐릭터들의 목소리를 연기해 왔지만, 그중에서도 가장 잘 알려진 배역은 《바이오하자드》 시리즈의 클레어 레드필드입니다. Court는 1998년 《바이오하자드 2》에서 레드필드 남매의 여동생이 처음 등장한 순간부터 2012년 《오퍼레이션 라쿤 시티》에 이르기까지 그녀의 목소리를 담당했습니다. 그 이후로는 2019년 《바이오하자드 RE:2》를 기점으로 배역을 물려받은 Stephanie Panisello가 클레어를 연기해 오고 있습니다. 캡콤이 《베로니카 리메이크》에 Panisello가 참여한다는 사실을 공식적으로 확인해 준 것은 아니지만, 팬들은 2027년 가을에 그녀가 이 역할로 복귀할 것이라 거의 확신하고 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "The Game Awards트레일러가 공개된 지 사흘 뒤인 12월 13일 일요일에 올린 신랄한 트윗으로 미루어 볼 때, Court가 Panisello의 클레어 연기—혹은 《베로니카》에서 그 캐릭터의 목소리를 맡은 성우가 누구든 간에 그 연기—를 그다지 탐탁지 않게 여긴다는 것은 분명해 보입니다."
-        },
-        {
-          "t": "p",
-          "v": "그녀는 “더 겁에 질렸으면서도, 어째서인지 더 멍청해졌네.”라며, “당돌함도 없고, 개성도 없어. 그래, 나도 화가 나.”라고 적었습니다."
-        },
-        {
-          "t": "p",
-          "v": "말할 것도 없이 Court의 이 게시물은 《바이오하자드》 팬들 사이에서 거센 역풍을 불러일으켰고, 팬들은 클레어의 새 성우를 향해 다짜고짜 날을 세운 듯한 그녀의 태도를 즉각 비판하고 나섰습니다."
-        },
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a279564c13a4882.webp"
-        },
-        {
-          "t": "p",
-          "v": "한 유저는 “이건 Panisello 그녀가 현대판 클레어에 쏟아부은 노력에 대해 유치할 뿐만 아니라 엄청나게 무례한 짓이다”라며, “명심해라. 원작 《코드 베로니카》의 결말에서 당신이 연기한 클레어는 방에 틀어박혀 남자애 때문에 울다가 결국 웨스커에게 납치당한다”라고 말했습니다."
-        },
-        {
-          "t": "p",
-          "v": "또 다른 유저는 “수십 년 전에 자신이 연기했던 캐릭터에 대한 다른 사람의 연기를 깎아내려선 안 된다고 생각한다. 그저 앙심을 품은 사람처럼 보일 뿐이고 매우 프로답지 못하다”라고 적었습니다."
-        },
-        {
-          "t": "p",
-          "v": "또 다른 이는 “게임 스튜디오에 의해 교체된 사실을 견디지 못하는 전직 성우가 과거 자신이 목소리를 맡았던 캐릭터를 비판하며 시간을 보낸다는 사실이 정말 기괴하다”라고 말했습니다."
-        },
-        {
-          "t": "p",
-          "v": "지금까지 Court는 자신의 게시물이 소셜 미디어에서 불러일으킨 논란에 대해 공개적으로 입장을 밝히지 않았습니다. 반면 Panisello는 The Game Awards 당일, 캡콤의 간판 호러 프랜차이즈가 다수 부문에 후보로 오른 것을 축하하는 재치 있는 영상을 올리며 2027년이 이 시리즈에 “엄청난 해”가 될 것이라고 말했습니다. 게다가 그녀가 영상 속에서 빨간색 재킷을 입고 있다는 점을 눈치챈 팬들은 앞뒤 정황을 맞춰보며, 올해 말 게임 출시를 앞두고 추가 정보가 조금씩 공개됨에 따라 그녀가 클레어 역으로 복귀한다는 사실을 공식 확인해 주기를 기대하고 있습니다."
-        }
-      ],
-      "comments": 25,
-      "topComments": [
-        {
-          "nick": "라플렌시아",
-          "text": "밥 그릇 싸움인가",
-          "like": 6
-        },
-        {
-          "nick": "PoP Star",
-          "text": "라플렌시아",
-          "like": 3
-        },
-        {
-          "nick": "에이다웡",
-          "text": "하늘의경계",
-          "like": 20
-        },
-        {
-          "nick": "Flying Spur",
-          "text": "에이다웡",
-          "like": 0
-        },
-        {
-          "nick": "에이다웡",
-          "text": "Flying Spur",
-          "like": 13
-        },
-        {
-          "nick": "루리웹-9144580688",
-          "text": "걍 쫌생이",
-          "like": 4
-        },
-        {
-          "nick": "시무라",
-          "text": "손오공 처럼 평생 같은 성우가 할 순 없어",
-          "like": 10
-        },
-        {
-          "nick": "세가소닉",
-          "text": "시무라",
-          "like": 6
-        },
-        {
-          "nick": "루리웹-6632178466",
-          "text": "시리 성우도 바뀐게 아쉬움.. 위쳐3 시리 성우가 더 좋았는데",
-          "like": 5
-        },
-        {
-          "nick": "사쿠라기 야요이",
-          "text": "일본에는 성우를 계속 요지가 되지만 해외는 아니더라",
-          "like": 3
-        },
-        {
-          "nick": "Rin린",
-          "text": "왜그래 사이좋게 지내면 되지",
-          "like": 0
-        },
-        {
-          "nick": "NKH88",
-          "text": "일본의 좋은점 캐릭터 유지를 위해 성우진을 쉽사리 바꾸지 않는거예요 그래서 세월이 얼마나 흐르던 리메이크가 되던 다른 미디어 믹스로 나오던간에 내가 알고있는 그 목소리 그 느낌 그대로죠 서양권이 이런 부분이 좀 아쉽더라구요",
-          "like": 11
-        },
-        {
-          "nick": "골든딜리셔스보로트펀치",
-          "text": "알렉시아 성우는 너무 웃겼었음... b급 웃음소리 하나만으로 분위기가",
-          "like": 0
-        },
-        {
-          "nick": "루리웹-4795184391",
-          "text": "추하다..지 캐스팅 안해줬다고 열등감느끼네",
-          "like": 1
-        },
-        {
-          "nick": "Sophia Monard",
-          "text": "여적여",
-          "like": 1
-        },
-        {
-          "nick": "디카프리4",
-          "text": "오리지널 클레어를 지지합니다",
-          "like": 0
-        },
-        {
-          "nick": "루리웹-1451125040",
-          "text": "sns 많이 하는 사람은 정말 피해야 함. 멘헤라 아님 관종 둘중 하나더라. 적당히 하는 사람도 있겠지만 작금같은 시대에 sns에 목숨건다? 높은 확률로 등신임.",
-          "like": 1
-        },
-        {
-          "nick": "아덴시아",
-          "text": "이건 딱히 이상하지않은데, 애초에 리메이크로 성우를 바쿤거니까, re2와 re4 에이다 성우가 다른건.좀 이해가 안되더라",
-          "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368483",
-      "title": "[프리스타일 풋볼 2] 손흥민, 프리스타일 풋볼 2에 합류!",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368483?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://img.youtube.com/vi/iwV8XgwfMbI/hqdefault.jpg",
-      "summary": "12 17 17 00 20 00 점검 후 출시 월드 클래스 4 선수 패스 MLS 콜라보 가격 39 000원구성 손흥민을 포함한 월드 클래스 선수 4명 스토어 노출 시점은 플랫폼에 따라 다를 수 있습니다 손흥민 선수 단독 상품가격 15 000원구성 손흥민 선수 1명출시 예정일 Steam ",
-      "time": "19:56",
-      "author": "마나말리스",
-      "content": [
-        {
-          "t": "yt",
-          "v": "iwV8XgwfMbI"
-        },
-        {
-          "t": "p",
-          "v": "12/17 17:00~20:00 점검 후 출시!"
-        },
-        {
-          "t": "p",
-          "v": "월드 클래스 4-선수 패스(MLS 콜라보)"
-        },
-        {
-          "t": "p",
-          "v": "가격: 39,000원"
-        },
-        {
-          "t": "p",
-          "v": "구성: 손흥민을 포함한 월드 클래스 선수 4명"
-        },
-        {
-          "t": "p",
-          "v": "※ 스토어 노출 시점은 플랫폼에 따라 다를 수 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "손흥민 선수 단독 상품"
-        },
-        {
-          "t": "p",
-          "v": "가격: 15,000원"
-        },
-        {
-          "t": "p",
-          "v": "구성: 손흥민 선수 1명"
-        },
-        {
-          "t": "p",
-          "v": "출시 예정일· Steam, Xbox: 12월 23일(수)· PlayStation: 1월 중 출시 목표"
-        },
-        {
-          "t": "p",
-          "v": "※ 각 플랫폼의 사정에 따라 출시일은 변경될 수 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "**■ 자주 묻는 질문**"
-        },
-        {
-          "t": "p",
-          "v": "Q. 12월 17일에 손흥민만 따로 살 수 있나요?"
-        },
-        {
-          "t": "p",
-          "v": "A. 아니요. 12월 17일에는 패스만 구매할 수 있으며, 단독 상품은 12월 23일(수)부터 순차 출시됩니다."
-        },
-        {
-          "t": "p",
-          "v": "Q. 패스를 사면 선수 4명을 바로 받나요?"
-        },
-        {
-          "t": "p",
-          "v": "A. 손흥민은 바로 획득하고, 나머지 3명은 각 선수의 출시 시점에 획득합니다."
-        },
-        {
-          "t": "p",
-          "v": "Q. 패스와 단독 상품을 둘 다 사야 하나요?"
-        },
-        {
-          "t": "p",
-          "v": "A. 아니요. 패스에 손흥민이 포함되어 있습니다. 두 상품을 모두 구매하면 손흥민이 중복되니 주의해 주세요."
-        },
-        {
-          "t": "p",
-          "v": "**■ 패스 구매 혜택**"
-        },
-        {
-          "t": "p",
-          "v": "- 월드 클래스 선수 4종을 단독 상품으로 개별 구매하는 것보다 약 35% 저렴한 가격으로 만나 보실 수 있습니다."
-        },
-        {
-          "t": "p",
-          "v": "- 단독 상품 출시보다 먼저 신규 선수를 플레이하실 수 있습니다."
-        }
-      ],
-      "comments": 16,
-      "topComments": [
-        {
-          "nick": "캬루Ai",
-          "text": "캐릭 성능이 있음?",
-          "like": 0
-        },
-        {
-          "nick": "계왕권",
-          "text": "캬루Ai",
-          "like": 0
-        },
-        {
-          "nick": "까망돼즤",
-          "text": "뽑기 아닌게 어디임",
-          "like": 1
-        },
-        {
-          "nick": "짱구네강아지",
-          "text": "이거 재미있음?",
-          "like": 0
-        },
-        {
-          "nick": "게임멀티유저",
-          "text": "짱구네강아지",
-          "like": 0
-        },
-        {
-          "nick": "진주마이춘리",
-          "text": "얜 은퇴안함?",
-          "like": 1
-        },
-        {
-          "nick": "미사엘v",
-          "text": "이빨도사",
-          "like": 0
-        },
-        {
-          "nick": "양승찬",
-          "text": "3on3프리스타일 서버관리를",
-          "like": 0
-        },
-        {
-          "nick": "작성자",
-          "text": "대전격투게임 캐릭터 패스라고 생각하면 P2W라고 보기는 좀 그렇지 않나요? MLS 콜라보 라서 1년 기간 한정 판매라 그런감. 콜라보가 너무 빨리 나오기는 하네요. 자체 캐릭터 16~18명 정도는 쌓이고 나왔으면 더 좋았을깜",
-          "like": 3
-        },
-        {
-          "nick": "무지컬",
-          "text": "39000원 짜리를 사야 먼저 할 수 있네 ㅋㅋㅋㅋㅋ 대단하다 진짜",
-          "like": 1
-        },
-        {
-          "nick": "적법사",
-          "text": "무료게임으로 나왔으면 해봤을텐데",
-          "like": 0
-        },
-        {
-          "nick": "디카프리4",
-          "text": "박지성 화이팅",
-          "like": 0
-        },
-        {
-          "nick": "게임불감증환자24",
-          "text": "지워야지&hellip;",
-          "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368482",
-      "title": "할로우 나이트: 실크송 DLC 오픈크리틱 등재",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368482?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://i3.ruliweb.com/ori/26/12/15/1a27930b97f2af81.webp",
-      "summary": "오픈크리틱 88점 리뷰 5개 비평가 추천 100 Nintendo Life 9 10Hobby Consolas 89 100Game8 86 100Everyeye it 8 5 10NookGaming 8 10",
-      "time": "19:22",
-      "author": "Winter Love",
-      "content": [
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a27930b97f2af81.webp"
-        },
-        {
-          "t": "p",
-          "v": "오픈크리틱 88점 (리뷰 5개), 비평가 추천 100%"
-        },
-        {
-          "t": "p",
-          "v": "Nintendo Life 9 / 10"
-        },
-        {
-          "t": "p",
-          "v": "Hobby Consolas 89 / 100"
-        },
-        {
-          "t": "p",
-          "v": "Game8 86 / 100"
-        },
-        {
-          "t": "p",
-          "v": "Everyeye.it 8.5 / 10"
-        },
-        {
-          "t": "p",
-          "v": "NookGaming 8 / 10"
-        }
-      ],
-      "comments": 7,
-      "topComments": [
-        {
-          "nick": "0M0)",
-          "text": "아 무료 DLC였구나",
-          "like": 0
-        },
-        {
-          "nick": "크런키민트초코",
-          "text": "돈도 안받는 무료인데 그저 갓체리",
-          "like": 0
-        },
-        {
-          "nick": "버서커 버서커",
-          "text": "무료 DLC구나... 짱 어렵겠지... 본편도 3장까지 깨는데 욕나오는 난이도였는데",
-          "like": 0
-        },
-        {
-          "nick": "루시퍼 모닝스타",
-          "text": "버서커 버서커",
-          "like": 1
-        },
-        {
-          "nick": "제이어",
-          "text": "루시퍼 모닝스타",
-          "like": 0
-        },
-        {
-          "nick": "하만칸",
-          "text": "제이어",
-          "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368481",
-      "title": "[명조] 신규 탑승 장비 소개 | 스트라이더 메카슈트",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368481?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://i1.ruliweb.com/ori/26/12/15/1a27925bcd2137dbd.gif",
-      "summary": "신 연방에서의 모험 속에서 방랑자님은 신규 탑승 장비 스트라이더 메카슈트 를 획득하게 됩니다 함께 스트라이더 메카슈트의 기능과 특징을 알아보세요",
-      "time": "19:01",
-      "author": "이토 시즈카",
-      "content": [
-        {
-          "t": "p",
-          "v": "신 연방에서의 모험 속에서, 방랑자님은 신규 탑승 장비 「스트라이더 메카슈트」를 획득하게 됩니다. 함께 스트라이더 메카슈트의 기능과 특징을 알아보세요!"
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/15/1a27925aadd137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/15/1a27925ace0137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a27925aec2137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/15/1a27925b0bf137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/ori/26/12/15/1a27925b2f5137dbd.gif"
-        },
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a27925b4ac137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/15/1a27925b6ad137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a27925b88c137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i3.ruliweb.com/img/26/12/15/1a27925ba82137dbd.webp"
-        },
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/ori/26/12/15/1a27925bcd2137dbd.gif"
-        }
-      ],
-      "comments": 5,
-      "topComments": [
-        {
-          "nick": "밤하늘의별빛",
-          "text": "늘 날아다녔지만 이번엔 개쩔게 날아다니는구나",
-          "like": 2
-        },
-        {
-          "nick": "A.R.K",
-          "text": "당장 다음주인데 즐길 수가 없네 ..",
-          "like": 0
-        },
-        {
-          "nick": "별의 신탁",
-          "text": "멋있어서 진득하게 쓰고 싶은데 꾸준히 강화 시켜줬으면 좋겠음",
-          "like": 0
-        },
-        {
-          "nick": "redcoin83",
-          "text": "애네는 도데체 뭘 만들고 있는거야...",
-          "like": 0
-        }
-      ]
-    },
-    {
-      "id": "ruliweb-2368480",
-      "title": "닌텐도 드림 2027년 2월호 부록 정보",
-      "url": "https://bbs.ruliweb.com/news/board/1001/read/2368480?page=2",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "image": "https://i1.ruliweb.com/ori/26/12/15/1a278f7f049242da.webp",
-      "summary": "닌텐도 드림 Nintendo DREAM 2027년 2월호출간일 2026년 12월 21일가격 1 280엔 세금포함 12월 21일 발매되는 닌텐도 드림 Nintendo DREAM 2월호는연말연시에 한층 더 빛나는 Nintendo Switch 2에 주목하는 특집이 가득합니다 젤다의 전설 시간",
-      "time": "18:16",
-      "author": "nokcha",
-      "content": [
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/15/1a278f7e2e7242da.webp"
-        },
-        {
-          "t": "p",
-          "v": "닌텐도 드림 (Nintendo DREAM) 2027년 2월호"
-        },
-        {
-          "t": "p",
-          "v": "출간일: 2026년 12월 21일"
-        },
-        {
-          "t": "p",
-          "v": "가격: 1,280엔 (세금포함)"
-        },
-        {
-          "t": "p",
-          "v": "12월 21일 발매되는 닌텐도 드림(Nintendo DREAM) 2월호는"
-        },
-        {
-          "t": "p",
-          "v": "연말연시에 한층 더 빛나는 Nintendo Switch 2에 주목하는 특집이 가득합니다!"
-        },
-        {
-          "t": "p",
-          "v": "『젤다의 전설 시간의 오카리나』의 새로운 매력을 발견할 수 있는 특집과"
-        },
-        {
-          "t": "p",
-          "v": "A5 사이즈 클리어 파일 부록."
-        },
-        {
-          "t": "p",
-          "v": "화제의 『파이어 엠블렘 만자천홍』, 『별의 커비 월드 비욘드』,"
-        },
-        {
-          "t": "p",
-          "v": "『메트로이드 래버너스』 등도 빠짐없이 게재."
-        },
-        {
-          "t": "p",
-          "v": "이 시기 연례행사인 캘린더 부록은 『동방홍마향: New Classic』 입니다."
-        },
-        {
-          "t": "img",
-          "v": "https://i2.ruliweb.com/img/26/12/15/1a278f7ee7b242da.webp"
-        },
-        {
-          "t": "p",
-          "v": "특별 부록 1. 『동방홍마향: New Classic』2027년 캘린더"
-        },
-        {
-          "t": "img",
-          "v": "https://i1.ruliweb.com/img/26/12/15/1a278f7f049242da.webp"
-        },
-        {
-          "t": "p",
-          "v": "특별 부록 2. 젤다의 전설 시간의 오카리나 A5 사이즈 클리어 화일"
-        }
-      ],
-      "comments": 0
-    },
-    {
-      "id": "ruliweb-233396",
-      "title": "엔터더게임 스튜디오, 인크리멘탈 슈팅 ‘Push To Fire’, 스팀 ...",
-      "url": "https://bbs.ruliweb.com/news/read/233396",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "18:05:18",
-      "views": 377,
-      "comments": 0,
-      "summary": "엔터더게임 스튜디오가 퍼블리싱하는 blueberry studio의 신작 'push to fire'가 15일 스팀 상점 페이지와 게임플레이 트레일러를 공개했습니다....",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a278f2d1aa_iptlwb.webp",
-      "author": "이명규 기자"
-    },
-    {
-      "id": "ruliweb-233395",
-      "title": "DaddySquashy, 3인칭 증분 게임 ‘Killing Frost’ ...",
-      "url": "https://bbs.ruliweb.com/news/read/233395",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "17:55:13",
-      "views": 306,
-      "comments": 0,
-      "summary": "1인 인디 개발자 daddysquashy의 신작 3인칭 증분 게임 ‘킬링 프로스트’가 12월 23일 steam에 출시됩니다. 한국어를 포함한 31개 언어를 지원하...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a278e9b85f_rxhdlq.webp",
-      "author": "이명규 기자"
-    },
-    {
-      "id": "ruliweb-233394",
-      "title": "㈜셀시스 ‘CLIP STUDIO PAINT’ 로그인 보너스 캠페인 오늘(...",
-      "url": "https://bbs.ruliweb.com/news/read/233394",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "17:19:15",
-      "views": 294,
-      "comments": 0,
-      "summary": "셀시스는 일러스트 및 만화 제작 앱 ‘clip studio paint’ 이용자를 대상으로 12월 15일부터 로그인 보너스 캠페인을 개최합니다. 캠페인 기간 내 계...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a278c8c65b_plgkzb.webp",
-      "author": "이장원 기자"
-    },
-    {
-      "id": "ruliweb-233393",
-      "title": "비센앤페름, 중세 장원 경영 게임 ‘홀무트(Hallmoot: Manage...",
-      "url": "https://bbs.ruliweb.com/news/read/233393",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "17:10:49",
-      "views": 351,
-      "comments": 0,
-      "summary": "1인 개발사 비센앤페름은 중세 장원 경영 시뮬레이션 '홀무트'의 무료 데모를 steam에 공개했다. 이 게임은 영주가 직접 건물을 짓는 대신 주민의 요청을 허락하...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a278c0e336_qgukfe.webp",
-      "author": "이명규 기자"
-    },
-    {
-      "id": "ruliweb-233392",
-      "title": "넷마블문화재단, 지난주 11일(금) 남양주시장애인복지관에 ‘넷마블게임문화...",
-      "url": "https://bbs.ruliweb.com/news/read/233392",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "16:15:59",
-      "views": 489,
-      "comments": 0,
-      "summary": "넷마블문화재단은 지난 11일 경기도 남양주시 남양주시장애인복지관에 제41호 ‘넷마블게임문화체험관’을 개관했다고 밝혔다. 이번 체험관은 한국장애인복지관협회 공모를 ...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a2788eb655_yqukwf.webp",
-      "author": "이명규 기자"
-    },
-    {
-      "id": "ruliweb-233391",
-      "title": "㈜엠브이아이(MVI), 오늘(15일) 마포시니어클럽과 디지털 접근성 향상...",
-      "url": "https://bbs.ruliweb.com/news/read/233391",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "16:04:24",
-      "views": 175,
-      "comments": 0,
-      "summary": "엠브이아이와 마포시니어클럽은 고령층의 디지털 접근성 향상을 위해 업무협약을 체결했다. 양측은 ai 스마트 단말기 '엠블루'의 현장 테스트를 통해 시니어 사용자의 ...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a2788442a1_kgpird.webp",
-      "author": "이장원 기자"
-    },
-    {
-      "id": "ruliweb-233390",
-      "title": "‘포켓몬 유나이트(Pokémon UNITE) Aeos Crown 2027...",
-      "url": "https://bbs.ruliweb.com/news/read/233390",
-      "source": "루리웹",
-      "date": "2026.12.15",
-      "time": "15:53:42",
-      "views": 1437,
-      "comments": 3,
-      "summary": "포켓몬 유나이트는 서비스 종료를 앞두고 마지막 국제 경쟁 무대인 ‘aeos crown 2027’ 한국 예선을 개최합니다. 12월 18일까지 참가 신청을 받는 이번...",
-      "image": "https://img.ruliweb.com/data/news/tn/26/12/15/1a2787c22ca_dferxo.webp",
-      "author": "안민균 기자",
-      "topComments": [
-        {
-          "nick": "우주의길잡이",
-          "text": "업데이트도 꾸준히 했고, 대회도 열고 있는데 섭종을 하는 기이한 게임...",
-          "like": 2
         }
       ]
     },
