@@ -14,11 +14,11 @@
     "pipeline": [
       {
         "name": "Inven",
-        "added": 1357
+        "added": 1356
       },
       {
         "name": "RuliwebNews",
-        "added": 106
+        "error": "https://bbs.ruliweb.com/news=0,https://bbs.ruliweb.com/news?page=2=0,https://bbs.ruliweb.com/news?page=3=0,https://bbs.ruliweb.com/news/board/1001=0,https://bbs.ruliweb.com/news/board/1001?page=2=0"
       },
       {
         "name": "GameDetails",
@@ -26,9 +26,9 @@
       }
     ],
     "counts": {
-      "total": 1315,
+      "total": 1314,
       "curated": 32,
-      "collected": 1357,
+      "collected": 1356,
       "news": 101
     }
   },
@@ -37463,55 +37463,6 @@
         {
           "t": "yt",
           "v": "t1A-USQr7aY"
-        }
-      ]
-    },
-    {
-      "id": "inven-12745",
-      "title": "Silver Palace",
-      "titleKr": "실버 팰리스",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC",
-        "Mobile"
-      ],
-      "genres": [],
-      "releaseDate": "2026-12-14",
-      "eventType": "release",
-      "status": "released",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#4a90d9",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1751083839.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/12745",
-      "trailer": "https://youtu.be/ZLnvdBf3kPg",
-      "content": [
-        {
-          "t": "p",
-          "v": "'실버 팰리스'는 엘리멘타가 개발하고 유통하는 오픈월드 추리 액션 RPG다. 빅토리아 시대의 건축과 복식을 떠올리게 하는 산업 도시 실버니아를 무대로 한다. 이곳의 번영을 이끈 것은 기술과 생활을 크게 바꾼 물질 실버리움이다. 일자리를 찾는 이들과 새로운 산업을 일으키려는 세력이 몰려들면서 실버니아는 빠르게 성장했고, 그 과정에서 실버리움을 둘러싼 권력 다툼도 커졌다. 플레이어는 도시의 범죄 사건을 맡은 탐정이 되어 겉보기에는 무관해 보이는 범죄와 인물들의 이야기를 따라가며, 도시의 성장 뒤에 어떤 이해관계가 놓여 있는지 살피게 된다."
-        },
-        {
-          "t": "p",
-          "v": "왕실과 관계된 세력, 산업을 장악하려는 기업, 뒷골목의 범죄 조직과 신비주의 집단이 각기 다른 이유로 같은 자원을 원한다. 탐정은 그 사이에서 사건이 벌어진 장소를 둘러보고, 관련자들의 이야기와 현장에 남은 증거를 모은다. 현장 단서와 관계자의 이야기를 살피고, 앞서 확인한 정보와 대조하면서 사건을 재구성한다. 조사 중 합류하는 동료들은 수사와 전투에 참여하는 한편 실버니아의 서로 다른 구역이나 집단을 보여 주는 인물이기도 하다. 동료들 역시 개인의 비밀과 사정을 지녀 도시 전체의 갈등이 개별 인물의 이야기로 이어진다."
-        },
-        {
-          "t": "p",
-          "v": "도시 탐험과 범죄 현장 조사가 한 축이라면, 탐정과 동료가 함께 벌이는 실시간 전투가 다른 축이다. 플레이 중 조작 인물을 교대할 수 있으며, 동료의 능력과 속성을 이어 쓰는 장면도 등장한다. 고풍스러운 건물과 산업 설비가 들어선 거리, 사람들 눈을 피해 사건이 벌어지는 공간은 언리얼 엔진 5의 조명과 애니메이션풍 인물 디자인으로 그려졌다. 도시를 돌아다니며 단서를 찾는 시간에는 구역마다 다른 생활과 갈등이 보이고, 적과 맞붙는 순간에는 조작 인물들의 성격이 전투 방식의 차이로 나타난다. 형사물의 단서 추적과 파티 기반 액션을 같은 도시의 사건에 연결한 구성이 작품의 특징이다."
-        },
-        {
-          "t": "yt",
-          "v": "ZLnvdBf3kPg"
         }
       ]
     },
