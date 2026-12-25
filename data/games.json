@@ -14,7 +14,7 @@
     "pipeline": [
       {
         "name": "Inven",
-        "error": "status=0 fetch failed"
+        "added": 1370
       },
       {
         "name": "RuliwebNews",
@@ -28,7 +28,7 @@
     "counts": {
       "total": 1328,
       "curated": 32,
-      "collected": 0,
+      "collected": 1370,
       "news": 103
     }
   },
