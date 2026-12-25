@@ -2,7 +2,7 @@
   "meta": {
     "title": "GNW — Game New Watch",
     "description": "인벤 발매 캘린더 기반 주요 게임 일정",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "version": 10,
     "sources": [
       {
@@ -14,7 +14,7 @@
     "pipeline": [
       {
         "name": "Inven",
-        "error": "status=0 fetch failed"
+        "added": 1370
       },
       {
         "name": "RuliwebNews",
@@ -28,7 +28,7 @@
     "counts": {
       "total": 1328,
       "curated": 32,
-      "collected": 0,
+      "collected": 1370,
       "news": 103
     }
   },
@@ -38157,7 +38157,7 @@
       "genres": [],
       "releaseDate": "2026-12-25",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
