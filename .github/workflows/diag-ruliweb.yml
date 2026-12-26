@@ -24,5 +24,5 @@ jobs:
           console.log("RESULT",JSON.stringify(d.meta.counts),JSON.stringify(d.meta.pipeline));
           console.log("RESULT missing date/summary/image",["date","summary","image"].map(k=>d.news.filter(n=>!n[k]).length));
           console.log("RESULT entities",d.news.filter(n=>/<|&[a-z#]+;/.test(n.title+n.summary)).length);
-          for(const n of [...d.news.slice(0,8),...d.news.slice(-2)]) console.log("RESULT",n.date,n.time,n.url,n.title.slice(0,50));
+          for(const n of [...d.news.slice(0,30),...d.news.slice(-2)]) console.log("RESULT",n.date,n.time,n.url,n.title.slice(0,50));
           console.log("RESULT sample",JSON.stringify(d.news[0]));'
