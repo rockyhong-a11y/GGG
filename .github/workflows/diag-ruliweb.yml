@@ -1,0 +1,30 @@
+name: Diag ruliweb reachability
+
+# 임시 진단: 러너에서 루리웹 접속이 왜 실패하는지 확인(커밋/배포 없음).
+on:
+  push:
+    branches: [claude/diag-ruliweb]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3]
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Probe
+        run: |
+          for h in bbs.ruliweb.com www.inven.co.kr; do
+            echo "## $h"; dig +short A $h; dig +short AAAA $h
+            curl -4 -sS -o /dev/null -m 15 -w "curl443 %{http_code} ip=%{remote_ip} connect=%{time_connect} tls=%{time_appconnect} total=%{time_total}\n" https://$h/news || true
+          done
+          curl -4 -sS -o /dev/null -m 15 -w "curl80 %{http_code} ip=%{remote_ip} connect=%{time_connect}\n" http://bbs.ruliweb.com/news || true
+          node -e 'fetch("https://bbs.ruliweb.com/news").then(r=>console.log("node",r.status)).catch(e=>console.log("node",e.message,e.cause&&e.cause.code,e.cause&&e.cause.message))'
