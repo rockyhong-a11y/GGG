@@ -1,6 +1,6 @@
 name: Diag ruliweb reachability
 
-# 임시 진단: 러너에서 루리웹 접속이 왜 실패하는지 확인(커밋/배포 없음).
+# 임시 진단: 러너에서 닿는 뉴스 소스 확인(커밋/배포 없음).
 on:
   push:
     branches: [claude/diag-ruliweb]
@@ -12,19 +12,16 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 3
-    strategy:
-      fail-fast: false
-      matrix:
-        n: [1, 2, 3]
     steps:
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
       - name: Probe
         run: |
-          for h in bbs.ruliweb.com www.inven.co.kr; do
-            echo "## $h"; dig +short A $h; dig +short AAAA $h
-            curl -4 -sS -o /dev/null -m 15 -w "curl443 %{http_code} ip=%{remote_ip} connect=%{time_connect} tls=%{time_appconnect} total=%{time_total}\n" https://$h/news || true
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+          curl -sS -m 15 https://www.inven.co.kr/robots.txt | head -60
+          for u in https://feed.inven.co.kr/news/ https://www.inven.co.kr/webzine/news/; do
+            echo "## $u"
+            curl -sSL -A "$UA" -m 15 -o o.html -w "http=%{http_code} size=%{size_download} type=%{content_type} final=%{url_effective}\n" "$u" || true
+            echo "items=$(grep -c '<item' o.html) links=$(grep -oE 'news=[0-9]+' o.html | sort -u | wc -l)"
           done
-          curl -4 -sS -o /dev/null -m 15 -w "curl80 %{http_code} ip=%{remote_ip} connect=%{time_connect}\n" http://bbs.ruliweb.com/news || true
-          node -e 'fetch("https://bbs.ruliweb.com/news").then(r=>console.log("node",r.status)).catch(e=>console.log("node",e.message,e.cause&&e.cause.code,e.cause&&e.cause.message))'
+          curl -sSL -A "$UA" -m 15 https://feed.inven.co.kr/news/ | head -c 3500 || true
+          echo; echo "## LIST"
+          tr '\n' ' ' < o.html | grep -oE '.{900}webzine/news/\?news=[0-9]+.{1500}' | head -2 | cut -c1-4800
