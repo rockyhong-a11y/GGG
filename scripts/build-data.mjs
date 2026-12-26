@@ -869,6 +869,32 @@ async function fromRuliwebNews(news) {
   return { name: "RuliwebNews", ...(errs.length ? { error: errs.join(",") } : {}), added };
 }
 
+// 루리웹이 러너에서 전혀 닿지 않는 회차의 대체 뉴스: 인벤 웹진 뉴스 목록(제목·요약·썸네일·시각).
+async function fromInvenNews(news) {
+  let added = 0; const errs = [];
+  for (const page of [1, 2, 3]) {
+    const url = `https://www.inven.co.kr/webzine/news/?page=${page}`;
+    const { html, status, err } = await invenFetch(url);
+    if (!html || status >= 400) { errs.push(`${url}=${status}`); console.log(`[invennews] ${url} status=${status} err=${err}`); continue; }
+    for (const m of html.matchAll(/<a href="[^"]*\/webzine\/news\/\?news=(\d+)[^"]*">([\s\S]*?)<\/a>\s*<span class="info">([\s\S]*?)<\/div>/g)) {
+      const [, id, body, info] = m;
+      const title = rwText((body.match(/class="cols title">([\s\S]*?)<span class="cols summary"/) || [])[1]);
+      const dm = info.match(/(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})/);
+      if (!title || !dm || news.some((n) => n.id === `invennews-${id}`)) continue;
+      news.push({
+        id: `invennews-${id}`, title, url: `https://www.inven.co.kr/webzine/news/?news=${id}`,
+        source: "인벤",
+        date: `${dm[1]}.${dm[2]}.${dm[3]}`,
+        time: dm[4],
+        summary: rwText((body.match(/class="cols summary">([\s\S]*?)<\/span>/) || [])[1]) || null,
+        image: (body.match(/<img class="banner" src="([^"]+)"/) || [])[1] || null,
+      });
+      added++;
+    }
+  }
+  return { name: "InvenNews", ...(errs.length ? { error: errs.join(",") } : {}), added };
+}
+
 async function fromSteam(out) {
   if (process.env.STEAM !== "1") return { name: "Steam", skipped: "STEAM!=1" };
   const res = await fetch("https://store.steampowered.com/api/featuredcategories?l=koreana&cc=kr");
@@ -955,6 +981,10 @@ async function main() {
   }
   try { report.push(await fromRuliwebNews(newsItems)); }
   catch (e) { report.push({ name: "RuliwebNews", error: e.message }); }
+  if (!newsItems.length && report.at(-1).error) {
+    try { report.push(await fromInvenNews(newsItems)); }
+    catch (e) { report.push({ name: "InvenNews", error: e.message }); }
+  }
 
   // 병합: curated 우선. 인벤 수집본은 같은 게임이면 큐레이션을 "보강"하고(직접 상세링크·
   // 썸네일·플랫폼·트레일러), 큐레이션에 없는 새 일정만 추가한다. 매칭은 원제/한글제목 모두로.
