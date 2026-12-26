@@ -1,6 +1,6 @@
 name: Diag ruliweb reachability
 
-# 임시 진단: 러너에서 닿는 뉴스 소스 확인(커밋/배포 없음).
+# 임시 진단: 수정본을 러너에서 실제로 돌려 결과만 출력(커밋/배포 없음).
 on:
   push:
     branches: [claude/diag-ruliweb]
@@ -11,17 +11,18 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Probe
-        run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
-          curl -sS -m 15 https://www.inven.co.kr/robots.txt | head -60
-          for u in https://feed.inven.co.kr/news/ https://www.inven.co.kr/webzine/news/; do
-            echo "## $u"
-            curl -sSL -A "$UA" -m 15 -o o.html -w "http=%{http_code} size=%{size_download} type=%{content_type} final=%{url_effective}\n" "$u" || true
-            echo "items=$(grep -c '<item' o.html) links=$(grep -oE 'news=[0-9]+' o.html | sort -u | wc -l)"
-          done
-          curl -sSL -A "$UA" -m 15 https://feed.inven.co.kr/news/ | head -c 3500 || true
-          echo; echo "## LIST"
-          tr '\n' ' ' < o.html | grep -oE '.{900}webzine/news/\?news=[0-9]+.{1500}' | head -2 | cut -c1-4800
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: INVEN=1 NEWS=1 node scripts/build-data.mjs
+      - run: |
+          node -e '
+          const d=require("./data/games.json");
+          console.log("RESULT",JSON.stringify(d.meta.counts),JSON.stringify(d.meta.pipeline));
+          console.log("RESULT missing date/summary/image",["date","summary","image"].map(k=>d.news.filter(n=>!n[k]).length));
+          console.log("RESULT entities",d.news.filter(n=>/<|&[a-z#]+;/.test(n.title+n.summary)).length);
+          for(const n of [...d.news.slice(0,8),...d.news.slice(-2)]) console.log("RESULT",n.date,n.time,n.url,n.title.slice(0,50));
+          console.log("RESULT sample",JSON.stringify(d.news[0]));'
