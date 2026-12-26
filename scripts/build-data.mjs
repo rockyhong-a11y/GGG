@@ -878,7 +878,7 @@ async function fromInvenNews(news) {
     if (!html || status >= 400) { errs.push(`${url}=${status}`); console.log(`[invennews] ${url} status=${status} err=${err}`); continue; }
     for (const m of html.matchAll(/<a href="[^"]*\/webzine\/news\/\?news=(\d+)[^"]*">([\s\S]*?)<\/a>\s*<span class="info">([\s\S]*?)<\/div>/g)) {
       const [, id, body, info] = m;
-      const title = rwText((body.match(/class="cols title">([\s\S]*?)<span class="cols summary"/) || [])[1]);
+      const title = rwText((body.match(/class="cols title">([\s\S]*?)<span class="cols summary"/) || [])[1]).replace(/\s*\[\d+\]\s*$/, ""); // 끝의 댓글수 [N] 제거
       const dm = info.match(/(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})/);
       if (!title || !dm || news.some((n) => n.id === `invennews-${id}`)) continue;
       news.push({
