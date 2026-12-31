@@ -2,7 +2,7 @@
   "meta": {
     "title": "GNW — Game New Watch",
     "description": "인벤 발매 캘린더 기반 주요 게임 일정",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "version": 10,
     "sources": [
       {
@@ -14,7 +14,7 @@
     "pipeline": [
       {
         "name": "Inven",
-        "added": 1380
+        "added": 1387
       },
       {
         "name": "RuliwebNews",
@@ -26,13 +26,13 @@
       },
       {
         "name": "GameDetails",
-        "added": 0
+        "added": 2
       }
     ],
     "counts": {
-      "total": 1338,
+      "total": 1340,
       "curated": 32,
-      "collected": 1380,
+      "collected": 1387,
       "news": 60
     }
   },
@@ -776,54 +776,6 @@
         {
           "t": "yt",
           "v": "xpqlHLnxHFg"
-        }
-      ]
-    },
-    {
-      "id": "inven-12794",
-      "title": "Nioh 3",
-      "titleKr": "인왕3",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC"
-      ],
-      "genres": [],
-      "releaseDate": "2026-02-06",
-      "eventType": "release",
-      "status": "released",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#7b5cff",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1185124701.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/12794",
-      "trailer": "https://youtu.be/HDMQz-7yMmQ",
-      "content": [
-        {
-          "t": "p",
-          "v": "'인왕3'는 도적이 들끓고 요괴가 발호하는 황폐한 전국시대를 배경으로 한 다크 전국 액션 RPG 시리즈의 최신작이자 대미를 장식하는 작품이다. 이번 작에서는 시리즈 특유의 팽팽한 긴장감을 유지하면서도 탐색의 자유도를 극대화한 '오픈 월드'를 새롭게 도입했다. 플레이어는 수상한 취락과 불길한 지옥이 펼쳐진 광활한 필드를 누비며, 곳곳에 숨어있는 강력한 요괴들에 맞서 자신의 실력을 증명하고 지옥을 정복해 나가는 험난한 여정을 경험하게 된다."
-        },
-        {
-          "t": "p",
-          "v": "전투 시스템의 핵심은 '사무라이'와 '닌자'라는 두 가지 상이한 스타일을 자유롭게 오가는 역동성에 있다. 묵직한 타격감으로 적과 정면 대결을 펼치는 사무라이 스타일과, 빠른 기동성 및 다채로운 인술을 구사하는 닌자 스타일을 상황에 맞춰 실시간으로 전환하며 싸울 수 있다. 이러한 시스템은 단순한 액션을 넘어 적의 패턴과 지형지물에 따른 전략적인 판단을 요구하며, 시리즈 전통의 심도 있는 전투 메커니즘을 한층 더 진화시킨 형태로 선사한다."
-        },
-        {
-          "t": "p",
-          "v": "자극적인 오픈 월드 필드에는 플레이어의 도전 욕구를 자극하는 고난도 시련들이 곳곳에 배치되어 있다. 단순히 길을 찾는 탐색의 재미뿐만 아니라, 보이지 않는 곳에서 습격해 오는 요괴들과의 조우는 한순간도 방심할 수 없는 극한의 몰입감을 제공한다. '인왕' 시리즈의 정수를 집대성한 이번 작품은 사무라이의 기개와 닌자의 기민함을 모두 갖춘 진정한 전사가 되어, 어둠에 잠긴 일본 전국시대를 구원하고 쇼군의 그릇을 증명하는 최고의 액션 카타르시스를 전달할 것이다."
-        },
-        {
-          "t": "yt",
-          "v": "HDMQz-7yMmQ"
         }
       ]
     },
@@ -2313,56 +2265,6 @@
         {
           "t": "yt",
           "v": "GQlMvu4OGtE"
-        }
-      ]
-    },
-    {
-      "id": "inven-13467",
-      "title": "Planet of Lana2",
-      "titleKr": "플래닛 오브 라나2",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC",
-        "Xbox Series",
-        "Switch"
-      ],
-      "genres": [],
-      "releaseDate": "2026-03-05",
-      "eventType": "release",
-      "status": "released",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#d98324",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1851991489.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13467",
-      "trailer": "https://youtu.be/OAHijhQs_o8",
-      "content": [
-        {
-          "t": "p",
-          "v": "Planet of Lana II는 첫 작품 이후 2년이 지난 노보 행성에서 라나와 충성스러운 동반자 무이가 새로운 모험을 펼치는 시네마틱 퍼즐 플랫폼어 게임이다. 부족 간의 탐욕과 권력 투쟁으로 위기에 처한 고향을 구하기 위해 빙하 산맥, 깊은 해양, 고대 숲 등 다양한 생물군계를 탐험한다. 무이와의 협력 메커니즘이 진화해 로봇과 생물을 해킹하거나 조종하며 환경을 변화시키는 퍼즐을 해결한다."
-        },
-        {
-          "t": "p",
-          "v": "라나는 성장하며 벽 점프, 대시, 슬라이딩 등 민첩한 액션을 구사하며, 은신과 플랫폼링을 결합한 도전적인 게임플레이를 경험한다. 고대 미스터리와 새로운 위협이 드러나며, 라나와 무이의 유대가 시험대에 오른다. 손으로 그린 숨막히는 환경과 웅장한 오케스트라 사운드트랙이 서사적 분위기를 더한다."
-        },
-        {
-          "t": "p",
-          "v": "확장된 스토리와 진화한 동반자 시스템으로 원작의 매력을 배가시키며, 플레이어의 선택이 모험의 운명을 좌우한다. 데모 버전을 통해 새로운 영역과 무이 제어를 미리 체험할 수 있으며, 이 여정은 라나의 운명과 행성의 영혼을 지키는 감동적인 클라이맥스로 이끈다."
-        },
-        {
-          "t": "yt",
-          "v": "OAHijhQs_o8"
         }
       ]
     },
@@ -10866,55 +10768,6 @@
         {
           "t": "yt",
           "v": "5BTLPVucq9E"
-        }
-      ]
-    },
-    {
-      "id": "inven-13338",
-      "title": "Forza Horizon6",
-      "titleKr": "포르자 호라이즌6",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC",
-        "Xbox Series"
-      ],
-      "genres": [],
-      "releaseDate": "2026-05-19",
-      "eventType": "release",
-      "status": "released",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#27ae60",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1825141561.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13338",
-      "trailer": "https://youtu.be/lwlw0ChiSR0",
-      "content": [
-        {
-          "t": "p",
-          "v": "Forza Horizon 6는 2026년 5월 19일 출시 예정인 오픈 월드 레이싱 게임으로, Playground Games가 개발한 Horizon 시리즈의 최신작이다. 이번 작품은 일본을 배경으로 하며, 도쿄를 비롯한 도심과 농촌 지역이 어우러진 시리즈 역대 최대 규모의 맵을 자랑한다. 특히 도쿄는 Forza Horizon 시리즈 사상 가장 큰 도시 공간으로 구현되었으며, 다양한 고저차와 바이옴을 갖춘 밀도 높은 지형에서 독특한 드라이빙 경험을 제공한다."
-        },
-        {
-          "t": "p",
-          "v": "게임은 550대 이상의 실제 차량을 제공하며, 일본 자동차 문화를 깊이 있게 담아냈다. 플레이어는 관광객으로 시작해 Horizon Festival의 전설이 되기 위한 여정을 떠나게 되며, Touge Battle에 참가하고 일본 자동차 문화에 뿌리를 둔 스토리를 경험할 수 있다. JDM 클래식 차량들과 특별한 Forza Edition 차량을 수집하고, 최대 540도 회전이 가능한 업데이트된 스티어링 애니메이션과 향상된 엔진 사운드를 통해 더욱 몰입감 있는 주행을 즐길 수 있다."
-        },
-        {
-          "t": "p",
-          "v": "플레이어는 일본 전역의 아름다운 주택을 구매하고 커스터마이징 가능한 차고를 꾸며 자신만의 차량 컬렉션을 전시할 수 있으며, Valley Estate에서 자유롭게 건설 작업을 할 수 있다. 솔로 플레이와 협동 모드를 지원하며, Car Meet, Time Attack Circuit, Drag Meet 등 다양한 멀티플레이어 모드를 통해 친구들과 함께 즐길 수 있다. 업그레이드된 EventLab 도구인 CoLab을 통해 멀티플레이어 지원과 함께 일본 어디서나 커스텀 이벤트를 제작할 수 있어 무한한 창작의 자유를 제공한다."
-        },
-        {
-          "t": "yt",
-          "v": "lwlw0ChiSR0"
         }
       ]
     },
@@ -38487,7 +38340,7 @@
       "genres": [],
       "releaseDate": "2026-12-31",
       "eventType": "release",
-      "status": "upcoming",
+      "status": "released",
       "price": null,
       "hypeScore": null,
       "rating": null,
@@ -38621,56 +38474,6 @@
       ]
     },
     {
-      "id": "inven-14418",
-      "title": "Armatus",
-      "titleKr": "아르마투스",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC",
-        "Xbox Series",
-        "Switch"
-      ],
-      "genres": [],
-      "releaseDate": "2027-01-07",
-      "eventType": "release",
-      "status": "upcoming",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#e84d8a",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1703159512.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14418",
-      "trailer": "https://youtu.be/wHS8FhjKEo0",
-      "content": [
-        {
-          "t": "p",
-          "v": "아르마투스는 악마의 침공을 받아 폐허가 된 파리를 배경으로 한 3인칭 로그라이트 슈팅 게임이다. 플레이어는 고대 결사단의 마지막 초자연적 전사가 되어, 강력한 총기와 놀라운 천상의 힘으로 도시를 누비며 천상으로 향하는 잃어버린 관문인 선리스 게이트를 찾아 나선다. 인류의 시대는 끝났고, 현실은 무너지고 있으며, 한때 생기 넘치던 거리에는 악마들이 활보하고 있다. 신성한 방어막 안에 고립된 마지막 생존자들에게 남은 유일한 희망은 플레이어가 혼돈을 헤치고 길을 개척해 구원을 찾아내는 것이다. 그러나 무너진 파리의 잔해는 갈수록 더 강력하고 기괴한 괴물들이 도사린 악마의 지옥으로 변해 간다."
-        },
-        {
-          "t": "p",
-          "v": "지식은 무기이며, 죽음은 결코 끝이 아니다. 매 도전마다 플레이어는 낫과 직접 고른 총기를 들고 잔혹한 악마들에 맞서며, 강력한 천상의 능력과 지속 강화 효과로 전투 스타일을 진화시켜 악마를 압도한다. 죽더라도 다시 부활해 전투를 이어 가고, 싸우고 죽고 부활하는 도전을 거듭하며 매번 더 멀리 나아가 무기고를 숙달한다. 폐허에 들어선 순간부터 강력한 무기와 능력을 갖추고 있지만, 새로운 힘은 계속 늘어난다. 기관단총과 산탄총부터 신성한 화염과 시간 지연에 이르기까지, 마음에 드는 총기와 능력의 치명적인 조합을 찾아 앞을 가로막는 모든 것을 쓸어버릴 수 있다."
-        },
-        {
-          "t": "p",
-          "v": "아르마투스는 카운터플레이 게임즈(Counterplay Games Inc.)가 개발하고 픽션즈(Fictions)가 유통하는 작품이다. 싱글 플레이어로 진행되며, 윈도우 PC로 스팀에서 2027년 1월 7일 출시될 예정이다. 한국어 인터페이스와 자막을 지원한다."
-        },
-        {
-          "t": "yt",
-          "v": "wHS8FhjKEo0"
-        }
-      ]
-    },
-    {
       "id": "inven-14440",
       "title": "Rune Summoners",
       "titleKr": "룬 서머너즈",
@@ -38720,6 +38523,54 @@
       ]
     },
     {
+      "id": "inven-14418",
+      "title": "Armatus",
+      "titleKr": "아르마투스",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-08",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#e84d8a",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1703159512.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14418",
+      "trailer": "https://youtu.be/wHS8FhjKEo0",
+      "content": [
+        {
+          "t": "p",
+          "v": "아르마투스는 악마의 침공을 받아 폐허가 된 파리를 배경으로 한 3인칭 로그라이트 슈팅 게임이다. 플레이어는 고대 결사단의 마지막 초자연적 전사가 되어, 강력한 총기와 놀라운 천상의 힘으로 도시를 누비며 천상으로 향하는 잃어버린 관문인 선리스 게이트를 찾아 나선다. 인류의 시대는 끝났고, 현실은 무너지고 있으며, 한때 생기 넘치던 거리에는 악마들이 활보하고 있다. 신성한 방어막 안에 고립된 마지막 생존자들에게 남은 유일한 희망은 플레이어가 혼돈을 헤치고 길을 개척해 구원을 찾아내는 것이다. 그러나 무너진 파리의 잔해는 갈수록 더 강력하고 기괴한 괴물들이 도사린 악마의 지옥으로 변해 간다."
+        },
+        {
+          "t": "p",
+          "v": "지식은 무기이며, 죽음은 결코 끝이 아니다. 매 도전마다 플레이어는 낫과 직접 고른 총기를 들고 잔혹한 악마들에 맞서며, 강력한 천상의 능력과 지속 강화 효과로 전투 스타일을 진화시켜 악마를 압도한다. 죽더라도 다시 부활해 전투를 이어 가고, 싸우고 죽고 부활하는 도전을 거듭하며 매번 더 멀리 나아가 무기고를 숙달한다. 폐허에 들어선 순간부터 강력한 무기와 능력을 갖추고 있지만, 새로운 힘은 계속 늘어난다. 기관단총과 산탄총부터 신성한 화염과 시간 지연에 이르기까지, 마음에 드는 총기와 능력의 치명적인 조합을 찾아 앞을 가로막는 모든 것을 쓸어버릴 수 있다."
+        },
+        {
+          "t": "p",
+          "v": "아르마투스는 카운터플레이 게임즈(Counterplay Games Inc.)가 개발하고 픽션즈(Fictions)가 유통하는 작품이다. 싱글 플레이어로 진행되며, 윈도우 PC로 스팀에서 2027년 1월 7일 출시될 예정이다. 한국어 인터페이스와 자막을 지원한다."
+        },
+        {
+          "t": "yt",
+          "v": "wHS8FhjKEo0"
+        }
+      ]
+    },
+    {
       "id": "inven-14117",
       "title": "Emberville",
       "titleKr": "엠버빌",
@@ -38729,7 +38580,7 @@
         "PC"
       ],
       "genres": [],
-      "releaseDate": "2027-01-07",
+      "releaseDate": "2027-01-08",
       "eventType": "release",
       "status": "upcoming",
       "price": null,
@@ -38968,11 +38819,10 @@
       "developer": "미상",
       "publisher": "미상",
       "platforms": [
-        "PC",
-        "Switch"
+        "PC"
       ],
       "genres": [],
-      "releaseDate": "2027-01-14",
+      "releaseDate": "2027-01-15",
       "eventType": "release",
       "status": "upcoming",
       "price": null,
@@ -39302,54 +39152,6 @@
       ]
     },
     {
-      "id": "inven-14267",
-      "title": "키캡 키캡!",
-      "titleKr": "키캡 키캡!",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC"
-      ],
-      "genres": [],
-      "releaseDate": "2027-01-19",
-      "eventType": "release",
-      "status": "upcoming",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "Keycap Keycap!",
-      "update": "",
-      "color": "#2980b9",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1987885765.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14267",
-      "trailer": "https://youtu.be/9zAXYSU3zHw",
-      "content": [
-        {
-          "t": "p",
-          "v": "키캡 키캡!은 키보드를 두드리는 손맛과 소리를 전면에 내세운 인크리멘탈 ASMR 게임이다. 단단한 플라스틱과 나무부터 말랑한 슬라임, 구름, 꿀처럼 실제 키보드에서는 보기 어려운 재질까지 등장하며, 재질마다 타건음과 화면의 반응이 달라진다. 짧은 시간 동안 키를 반복해 누르며 원하는 소리를 찾아가는 가벼운 플레이를 지향한다."
-        },
-        {
-          "t": "p",
-          "v": "키를 눌러 키캡을 타격하고 보상을 모은 뒤, 그 보상으로 새로운 재질을 열거나 스킬을 강화하는 구조이다. 전체 재질은 10종이다. 고유 효과를 지닌 유물 키캡을 수집하고 강화하면 성장 방식이 크게 바뀌기도 하며, 스킬 트리를 따라 작은 클릭이 쌓여 숫자가 빠르게 늘어난다. 인크리멘탈 장르의 성장감을 짧은 세션 안에서 반복하도록 설계됐다."
-        },
-        {
-          "t": "p",
-          "v": "개발과 유통은 한국의 1인 스튜디오 큐유 게임즈가 맡는다. 스팀 정식 출시일은 2027년 1월 19일로 예고되어 있으며, 데모 버전은 스팀과 itch.io에서 공개된 상태이다. 데모에서는 플라스틱, 톡, 나무, 슬라임, 클릭이 등 다섯 가지 키캡을 체험할 수 있다. 한국어를 포함해 다국어를 지원한다. 발표 트레일러는 큐유 게임즈 공식 유튜브 채널에서 확인할 수 있다. PC 전용으로 출시될 예정이다. 데모는 무료이다."
-        },
-        {
-          "t": "yt",
-          "v": "9zAXYSU3zHw"
-        }
-      ]
-    },
-    {
       "id": "inven-13678",
       "title": "VOID DIVER: Escape from the Abyss",
       "titleKr": "보이드 다이버",
@@ -39394,6 +39196,54 @@
         {
           "t": "yt",
           "v": "KqmFZMszjfA"
+        }
+      ]
+    },
+    {
+      "id": "inven-14267",
+      "title": "키캡 키캡!",
+      "titleKr": "키캡 키캡!",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-20",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "Keycap Keycap!",
+      "update": "",
+      "color": "#2980b9",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1987885765.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14267",
+      "trailer": "https://youtu.be/9zAXYSU3zHw",
+      "content": [
+        {
+          "t": "p",
+          "v": "키캡 키캡!은 키보드를 두드리는 손맛과 소리를 전면에 내세운 인크리멘탈 ASMR 게임이다. 단단한 플라스틱과 나무부터 말랑한 슬라임, 구름, 꿀처럼 실제 키보드에서는 보기 어려운 재질까지 등장하며, 재질마다 타건음과 화면의 반응이 달라진다. 짧은 시간 동안 키를 반복해 누르며 원하는 소리를 찾아가는 가벼운 플레이를 지향한다."
+        },
+        {
+          "t": "p",
+          "v": "키를 눌러 키캡을 타격하고 보상을 모은 뒤, 그 보상으로 새로운 재질을 열거나 스킬을 강화하는 구조이다. 전체 재질은 10종이다. 고유 효과를 지닌 유물 키캡을 수집하고 강화하면 성장 방식이 크게 바뀌기도 하며, 스킬 트리를 따라 작은 클릭이 쌓여 숫자가 빠르게 늘어난다. 인크리멘탈 장르의 성장감을 짧은 세션 안에서 반복하도록 설계됐다."
+        },
+        {
+          "t": "p",
+          "v": "개발과 유통은 한국의 1인 스튜디오 큐유 게임즈가 맡는다. 스팀 정식 출시일은 2027년 1월 19일로 예고되어 있으며, 데모 버전은 스팀과 itch.io에서 공개된 상태이다. 데모에서는 플라스틱, 톡, 나무, 슬라임, 클릭이 등 다섯 가지 키캡을 체험할 수 있다. 한국어를 포함해 다국어를 지원한다. 발표 트레일러는 큐유 게임즈 공식 유튜브 채널에서 확인할 수 있다. PC 전용으로 출시될 예정이다. 데모는 무료이다."
+        },
+        {
+          "t": "yt",
+          "v": "9zAXYSU3zHw"
         }
       ]
     },
@@ -39446,9 +39296,9 @@
       ]
     },
     {
-      "id": "inven-14421",
-      "title": "RollerCoaster Tycoon Wonderworks",
-      "titleKr": "롤러코스터 타이쿤 원더웍스",
+      "id": "inven-14441",
+      "title": "Usual June",
+      "titleKr": "유주얼 준",
       "developer": "미상",
       "publisher": "미상",
       "platforms": [
@@ -39466,30 +39316,78 @@
       ],
       "description": "",
       "update": "",
-      "color": "#ff4655",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1769330047.jpg",
+      "color": "#f0c419",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1288832472.jpg",
       "source": {
         "name": "인벤 발매 캘린더",
         "url": "https://www.inven.co.kr/webzine/calendar/"
       },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14421",
-      "trailer": "https://youtu.be/QWsU277r8OM",
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14441",
+      "trailer": "https://youtu.be/RFYF2Talf4A",
       "content": [
         {
           "t": "p",
-          "v": "롤러코스터 타이쿤 원더웍스는 손님들을 만족시키고 다치지 않게 하는 것을 목표로 하는 새로운 롤러코스터 타이쿤 시리즈의 놀이공원 건설 시뮬레이션이다. 경이로운 사업을 현실로 만드는 원더웍스 월드와이드 기업을 배경으로, 스릴 있는 놀이기구와 풍선 가판대, 비현실적으로 긴 줄 같은 검증된 클래식 요소에 새로운 차원의 혼돈과 경이를 더했다. 플레이어는 타이쿤이 되어 놀이기구를 입맛대로 설정하고 관람객을 관리하며, 기상천외한 롤러코스터를 건설해 수익을 늘리고 제국을 확장해 나간다."
+          "v": "'유주얼 준(Usual June)'은 핀지가 개발하고 유통하는 3인칭 액션 어드벤처 게임이다. 작은 대학 도시 펜 하버에서 여름 방학을 맞은 학생 준이 유령과 대화를 나누게 되면서 벌어지는 사건을 다룬다. 준은 학업을 마치기까지 두 학기를 남겨두고 있다. 성적은 자꾸 내려가고 지난여름에 겪은 일도 마음에 남아 있다. 친구들과 앞으로 어디서 살지, 졸업하고 무슨 일을 할지 이야기를 나눌 때면 정들었던 가게들이 하나둘 문을 닫는 동네 풍경이 눈에 들어온다. 빨래를 하고 캠퍼스를 돌아다니며 밀린 일을 처리하려던 준의 일상에 생전 처음 보는 생명체가 끼어든다."
         },
         {
           "t": "p",
-          "v": "앞서 해보기에서는 할로우크릭 놀이공원과 개척지 숲의 두 공원에서 디자인과 사업 전략 능력을 시험한다. 플레이어는 공원을 놀이기구, 직원, 음식 가판대, 장식품으로 채우고 부지를 구매해 공원 면적을 늘리며, 60여 종의 놀이기구와 상점, 150여 종의 장식품을 배치할 수 있다. 새로운 롤러코스터 건설 도구로 커스텀 놀이기구를 세세하게 설계하고, 속도, 가속, 지속시간 같은 매개변수를 조정해 재미도를 최적화한다. 새로운 혼돈의 물리 엔진 때문에 놀이기구가 고장 나면 부서지고 관람객이 하늘로 날아가기도 하며, 청소부, 정비공, 마스코트를 고용하고 구역을 설정해 공원의 평점과 손님 만족도를 유지해야 한다."
+          "v": "사건이 처음으로 모습을 드러내는 곳은 마을의 묘지다. 수정으로 된 괴물들이 이곳을 차지하면서 준에게 말을 걸던 망자들이 하나씩 자취를 감춘다. 마을에 들어온 억만장자와 어수선하게 돌아가는 취업 박람회, 멀리서 다가오는 폭풍까지 여러 사건이 잇따른다. 사라진 유령들이 생전에 겪은 일에는 펜 하버 곳곳에서 지금 벌어지는 현상의 실마리가 담겨 있다. 유령은 예전에 그 자리에 무엇이 있었는지 기억하고, 준과 살아 있는 친구들은 그곳에 남아 있는 물건을 직접 만질 수 있다. 준은 양쪽 친구들의 도움을 받아 마을의 지난 일과 낯선 존재들이 침입한 경위를 조사한다. 유령과 대화할 기회가 점점 줄어드는 가운데 다른 세계에서 온 적들이 일행의 앞길을 막는다."
         },
         {
           "t": "p",
-          "v": "롤러코스터 타이쿤 원더웍스는 스프링로디드(Springloaded)가 개발하고 아타리(Atari)가 유통하는 싱글 플레이어 작품이다. 원조 놀이공원 시뮬레이션의 인기 요소를 보존하면서 새로운 차원의 혼돈과 경이를 더해 재구성했으며, 놀이기구와 경관, 장식, 공원 구조를 입맛대로 꾸며 나만의 특별한 놀이공원을 만드는 재미를 중심에 두었다."
+          "v": "펜 하버를 돌아다니는 동안 사람들과 대화를 나누던 장소가 전투가 벌어지는 무대로 이어진다. 폐쇄된 기차역부터 땅속에 묻힌 터널과 비밀 연구실, 유령이 출몰하는 천문대까지 준이 조사하는 곳마다 마을의 과거와 관련된 이야기가 남아 있다. 적과 맞닥뜨리면 준이 근접 무기를 휘두르고 몸을 날려 공격을 피하는 모습을 등 뒤에서 볼 수 있다. 적의 공격을 흘려낸 순간에는 다음 동작에 쓸 힘을 되찾는다. 준이 경험을 쌓으면서 멀리 있는 괴물을 공격하거나 다른 존재를 불러내는 능력도 생긴다. 게임에는 부적을 바꿔 준의 전투 방식에 변화를 주는 요소가 있으며, 친구들의 사정과 졸업을 앞둔 준의 고민은 마을을 구하는 사건과 함께 이어진다."
         },
         {
           "t": "yt",
-          "v": "QWsU277r8OM"
+          "v": "RFYF2Talf4A"
+        }
+      ]
+    },
+    {
+      "id": "inven-14442",
+      "title": "Broken Sword - The Smoking Mirror: Reforged",
+      "titleKr": "브로큰 소드: 더 스모킹 미러 리포지드",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-22",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#e84d8a",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1761051399.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14442",
+      "trailer": "https://youtu.be/4DqZrrbTAjY",
+      "content": [
+        {
+          "t": "p",
+          "v": "'브로큰 소드: 더 스모킹 미러 리포지드(Broken Sword - The Smoking Mirror: Reforged)'는 영국 레볼루션 소프트웨어가 개발하고 유통하는 포인트 앤 클릭 어드벤처 게임이다. 레볼루션이 1997년 선보인 '브로큰 소드' 시리즈 두 번째 작품의 그림과 음향을 새로 다듬고 원래 대본에서 빠졌던 대사를 복원했다. 1990년대에 활동하는 프랑스인 기자 니코 콜라르와 미국인 조지 스토바트가 고대 마야 문명에 얽힌 사건을 추적한다. 두 사람은 전작에서 만나 함께 사건을 해결한 사이로, 이번에는 정교한 문양이 새겨진 검은 돌의 내력을 좇아 여러 나라를 오간다."
+        },
+        {
+          "t": "p",
+          "v": "이야기는 니코가 마약 조직을 취재하던 중 우연히 흑요석으로 만든 유물을 손에 넣으면서 시작한다. 유물을 둘러싼 의문을 풀려던 일행은 납치 사건에 휘말린다. 취재 중인 기자와 유물의 소유권을 노리는 사람들, 조직의 흔적을 감추려는 이들이 한 사건에 얽히면서 조사 범위가 넓어진다. 두 주인공이 쫓던 흔적은 사라진 보물과 옛사람들이 하늘을 관측한 기록에까지 이른다. 오늘날의 범죄와 오랜 세월 전해진 의식 사이에 어떤 연관이 있는지 밝히는 과정에서 유물에 담긴 힘과 이를 이용하려는 이들의 계획이 드러난다. 한쪽이 위험에 처했을 때 다른 한쪽이 사건을 조사하면서 두 사람이 각자 알아낸 사실이 이어진다."
+        },
+        {
+          "t": "p",
+          "v": "플레이어는 배경을 살펴 물건을 찾아내고 등장인물에게 말을 걸어 단서를 모은다. 대화에서 얻은 정보로 사물의 용도를 짐작하거나 암호를 해독하는 장면도 나온다. 손으로 그린 배경과 캐릭터를 고해상도로 다시 제작해 플레이 도중 같은 장소를 원작 그림과 번갈아 볼 수 있다. 음성으로 연기한 대화와 배링턴 펠룽이 작곡한 음악도 새롭게 손질했다. 원작의 조작 체계를 선택하거나 상호작용할 수 있는 장소가 표시되는 현대식 인터페이스를 사용할 수 있다. 이야기 요약과 대화 기록에는 두 주인공이 어디서 누구를 만났고 어떤 단서를 얻었는지 남는다. 앞서 겪은 사건을 되짚으며 중단했던 지점에서 조사를 이어갈 수 있다."
+        },
+        {
+          "t": "yt",
+          "v": "4DqZrrbTAjY"
         }
       ]
     },
@@ -39542,6 +39440,102 @@
       ]
     },
     {
+      "id": "inven-14421",
+      "title": "RollerCoaster Tycoon Wonderworks",
+      "titleKr": "롤러코스터 타이쿤 원더웍스",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-22",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#ff4655",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1769330047.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/14421",
+      "trailer": "https://youtu.be/QWsU277r8OM",
+      "content": [
+        {
+          "t": "p",
+          "v": "롤러코스터 타이쿤 원더웍스는 손님들을 만족시키고 다치지 않게 하는 것을 목표로 하는 새로운 롤러코스터 타이쿤 시리즈의 놀이공원 건설 시뮬레이션이다. 경이로운 사업을 현실로 만드는 원더웍스 월드와이드 기업을 배경으로, 스릴 있는 놀이기구와 풍선 가판대, 비현실적으로 긴 줄 같은 검증된 클래식 요소에 새로운 차원의 혼돈과 경이를 더했다. 플레이어는 타이쿤이 되어 놀이기구를 입맛대로 설정하고 관람객을 관리하며, 기상천외한 롤러코스터를 건설해 수익을 늘리고 제국을 확장해 나간다."
+        },
+        {
+          "t": "p",
+          "v": "앞서 해보기에서는 할로우크릭 놀이공원과 개척지 숲의 두 공원에서 디자인과 사업 전략 능력을 시험한다. 플레이어는 공원을 놀이기구, 직원, 음식 가판대, 장식품으로 채우고 부지를 구매해 공원 면적을 늘리며, 60여 종의 놀이기구와 상점, 150여 종의 장식품을 배치할 수 있다. 새로운 롤러코스터 건설 도구로 커스텀 놀이기구를 세세하게 설계하고, 속도, 가속, 지속시간 같은 매개변수를 조정해 재미도를 최적화한다. 새로운 혼돈의 물리 엔진 때문에 놀이기구가 고장 나면 부서지고 관람객이 하늘로 날아가기도 하며, 청소부, 정비공, 마스코트를 고용하고 구역을 설정해 공원의 평점과 손님 만족도를 유지해야 한다."
+        },
+        {
+          "t": "p",
+          "v": "롤러코스터 타이쿤 원더웍스는 스프링로디드(Springloaded)가 개발하고 아타리(Atari)가 유통하는 싱글 플레이어 작품이다. 원조 놀이공원 시뮬레이션의 인기 요소를 보존하면서 새로운 차원의 혼돈과 경이를 더해 재구성했으며, 놀이기구와 경관, 장식, 공원 구조를 입맛대로 꾸며 나만의 특별한 놀이공원을 만드는 재미를 중심에 두었다."
+        },
+        {
+          "t": "yt",
+          "v": "QWsU277r8OM"
+        }
+      ]
+    },
+    {
+      "id": "inven-13467",
+      "title": "Planet of Lana2",
+      "titleKr": "플래닛 오브 라나2",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "Mobile"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-26",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#d98324",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1851991489.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13467",
+      "trailer": "https://youtu.be/OAHijhQs_o8",
+      "content": [
+        {
+          "t": "p",
+          "v": "Planet of Lana II는 첫 작품 이후 2년이 지난 노보 행성에서 라나와 충성스러운 동반자 무이가 새로운 모험을 펼치는 시네마틱 퍼즐 플랫폼어 게임이다. 부족 간의 탐욕과 권력 투쟁으로 위기에 처한 고향을 구하기 위해 빙하 산맥, 깊은 해양, 고대 숲 등 다양한 생물군계를 탐험한다. 무이와의 협력 메커니즘이 진화해 로봇과 생물을 해킹하거나 조종하며 환경을 변화시키는 퍼즐을 해결한다."
+        },
+        {
+          "t": "p",
+          "v": "라나는 성장하며 벽 점프, 대시, 슬라이딩 등 민첩한 액션을 구사하며, 은신과 플랫폼링을 결합한 도전적인 게임플레이를 경험한다. 고대 미스터리와 새로운 위협이 드러나며, 라나와 무이의 유대가 시험대에 오른다. 손으로 그린 숨막히는 환경과 웅장한 오케스트라 사운드트랙이 서사적 분위기를 더한다."
+        },
+        {
+          "t": "p",
+          "v": "확장된 스토리와 진화한 동반자 시스템으로 원작의 매력을 배가시키며, 플레이어의 선택이 모험의 운명을 좌우한다. 데모 버전을 통해 새로운 영역과 무이 제어를 미리 체험할 수 있으며, 이 여정은 라나의 운명과 행성의 영혼을 지키는 감동적인 클라이맥스로 이끈다."
+        },
+        {
+          "t": "yt",
+          "v": "OAHijhQs_o8"
+        }
+      ]
+    },
+    {
       "id": "inven-13387",
       "title": "ODIN Q: VALKYRIE'S CALL",
       "titleKr": "오딘Q: 발키리스콜",
@@ -39587,6 +39581,100 @@
         {
           "t": "yt",
           "v": "hEwhwXXEevk"
+        }
+      ]
+    },
+    {
+      "id": "inven-13338",
+      "title": "Forza Horizon6",
+      "titleKr": "포르자 호라이즌6",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [],
+      "genres": [],
+      "releaseDate": "2027-01-27",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#27ae60",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1825141561.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13338",
+      "trailer": "https://youtu.be/lwlw0ChiSR0",
+      "content": [
+        {
+          "t": "p",
+          "v": "Forza Horizon 6는 2026년 5월 19일 출시 예정인 오픈 월드 레이싱 게임으로, Playground Games가 개발한 Horizon 시리즈의 최신작이다. 이번 작품은 일본을 배경으로 하며, 도쿄를 비롯한 도심과 농촌 지역이 어우러진 시리즈 역대 최대 규모의 맵을 자랑한다. 특히 도쿄는 Forza Horizon 시리즈 사상 가장 큰 도시 공간으로 구현되었으며, 다양한 고저차와 바이옴을 갖춘 밀도 높은 지형에서 독특한 드라이빙 경험을 제공한다."
+        },
+        {
+          "t": "p",
+          "v": "게임은 550대 이상의 실제 차량을 제공하며, 일본 자동차 문화를 깊이 있게 담아냈다. 플레이어는 관광객으로 시작해 Horizon Festival의 전설이 되기 위한 여정을 떠나게 되며, Touge Battle에 참가하고 일본 자동차 문화에 뿌리를 둔 스토리를 경험할 수 있다. JDM 클래식 차량들과 특별한 Forza Edition 차량을 수집하고, 최대 540도 회전이 가능한 업데이트된 스티어링 애니메이션과 향상된 엔진 사운드를 통해 더욱 몰입감 있는 주행을 즐길 수 있다."
+        },
+        {
+          "t": "p",
+          "v": "플레이어는 일본 전역의 아름다운 주택을 구매하고 커스터마이징 가능한 차고를 꾸며 자신만의 차량 컬렉션을 전시할 수 있으며, Valley Estate에서 자유롭게 건설 작업을 할 수 있다. 솔로 플레이와 협동 모드를 지원하며, Car Meet, Time Attack Circuit, Drag Meet 등 다양한 멀티플레이어 모드를 통해 친구들과 함께 즐길 수 있다. 업그레이드된 EventLab 도구인 CoLab을 통해 멀티플레이어 지원과 함께 일본 어디서나 커스텀 이벤트를 제작할 수 있어 무한한 창작의 자유를 제공한다."
+        },
+        {
+          "t": "yt",
+          "v": "lwlw0ChiSR0"
+        }
+      ]
+    },
+    {
+      "id": "inven-12794",
+      "title": "Nioh 3",
+      "titleKr": "인왕3",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "Xbox Series"
+      ],
+      "genres": [],
+      "releaseDate": "2027-01-28",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#7b5cff",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1185124701.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/12794",
+      "trailer": "https://youtu.be/HDMQz-7yMmQ",
+      "content": [
+        {
+          "t": "p",
+          "v": "'인왕3'는 도적이 들끓고 요괴가 발호하는 황폐한 전국시대를 배경으로 한 다크 전국 액션 RPG 시리즈의 최신작이자 대미를 장식하는 작품이다. 이번 작에서는 시리즈 특유의 팽팽한 긴장감을 유지하면서도 탐색의 자유도를 극대화한 '오픈 월드'를 새롭게 도입했다. 플레이어는 수상한 취락과 불길한 지옥이 펼쳐진 광활한 필드를 누비며, 곳곳에 숨어있는 강력한 요괴들에 맞서 자신의 실력을 증명하고 지옥을 정복해 나가는 험난한 여정을 경험하게 된다."
+        },
+        {
+          "t": "p",
+          "v": "전투 시스템의 핵심은 '사무라이'와 '닌자'라는 두 가지 상이한 스타일을 자유롭게 오가는 역동성에 있다. 묵직한 타격감으로 적과 정면 대결을 펼치는 사무라이 스타일과, 빠른 기동성 및 다채로운 인술을 구사하는 닌자 스타일을 상황에 맞춰 실시간으로 전환하며 싸울 수 있다. 이러한 시스템은 단순한 액션을 넘어 적의 패턴과 지형지물에 따른 전략적인 판단을 요구하며, 시리즈 전통의 심도 있는 전투 메커니즘을 한층 더 진화시킨 형태로 선사한다."
+        },
+        {
+          "t": "p",
+          "v": "자극적인 오픈 월드 필드에는 플레이어의 도전 욕구를 자극하는 고난도 시련들이 곳곳에 배치되어 있다. 단순히 길을 찾는 탐색의 재미뿐만 아니라, 보이지 않는 곳에서 습격해 오는 요괴들과의 조우는 한순간도 방심할 수 없는 극한의 몰입감을 제공한다. '인왕' 시리즈의 정수를 집대성한 이번 작품은 사무라이의 기개와 닌자의 기민함을 모두 갖춘 진정한 전사가 되어, 어둠에 잠긴 일본 전국시대를 구원하고 쇼군의 그릇을 증명하는 최고의 액션 카타르시스를 전달할 것이다."
+        },
+        {
+          "t": "yt",
+          "v": "HDMQz-7yMmQ"
         }
       ]
     },
@@ -39784,54 +39872,6 @@
       ]
     },
     {
-      "id": "inven-13936",
-      "title": "Estella",
-      "titleKr": "에스텔라",
-      "developer": "미상",
-      "publisher": "미상",
-      "platforms": [
-        "PC"
-      ],
-      "genres": [],
-      "releaseDate": "2027-01-28",
-      "eventType": "release",
-      "status": "upcoming",
-      "price": null,
-      "hypeScore": null,
-      "rating": null,
-      "tags": [
-        "인벤"
-      ],
-      "description": "",
-      "update": "",
-      "color": "#f0c419",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1692633845.jpg",
-      "source": {
-        "name": "인벤 발매 캘린더",
-        "url": "https://www.inven.co.kr/webzine/calendar/"
-      },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13936",
-      "trailer": "https://www.youtube.com/results?search_query=Estella%20%20official%20trailer",
-      "content": [
-        {
-          "t": "p",
-          "v": "'에스텔라'는 우주를 여행하는 황금 혜성을 따라 펼쳐지는 몽환적인 여정을 다룬 PC 전용 3D 건반/마우스 리듬 액션 게임이다. 고대부터 은하계의 행성들을 수호해 온 황금 혜성이 지나갈 때마다 새로운 행성의 이야기가 피어나고, 우주의 질서를 위협하는 검은 그림자에 맞서 혜성이 선택한 각 행성의 주역들이 겪는 운명적인 모험이 음악과 함께 펼쳐진다."
-        },
-        {
-          "t": "p",
-          "v": "조작 체계는 화면 중앙을 둘러싼 8각 트랙 판정 인터페이스를 채택하여 독창적인 손맛을 전달한다. 플레이어는 마우스로 궤적을 조준하고 키보드로 노트를 입력하는 복합적인 컨트롤을 수행해야 한다. 단타, 롱노트, 회피 등 다채로운 형태와 색상의 노트가 쏟아지며, 트랙 바깥뿐만 아니라 상단에서 날아드는 스카이 노트를 통해 입체적이면서도 역동적인 리듬감을 구현했다."
-        },
-        {
-          "t": "p",
-          "v": "스토리 모드는 챕터별로 구성된 행성 탐사 시스템으로 전개된다. 각 행성은 고유한 음악 스타일과 서사 테마를 지니고 있으며, 곡을 완주함에 따라 캐릭터들의 비하인드 스토리와 신규 트랙이 순차적으로 해금된다. 이외에도 멀티플레이어 대전 모드와 독립된 난이도 구간을 제공하는 카오스 플래닛 등 다양한 콘텐츠가 마련되어 있다."
-        },
-        {
-          "t": "img",
-          "v": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1692633845.jpg"
-        }
-      ]
-    },
-    {
       "id": "inven-14307",
       "title": "Taito Milestone5",
       "titleKr": "타이토 마일스톤5",
@@ -39880,16 +39920,16 @@
       ]
     },
     {
-      "id": "inven-13470",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "titleKr": "워해머40,000: 다크 헤레시",
+      "id": "inven-13936",
+      "title": "Estella",
+      "titleKr": "에스텔라",
       "developer": "미상",
       "publisher": "미상",
       "platforms": [
         "PC"
       ],
       "genres": [],
-      "releaseDate": "2027-01-28",
+      "releaseDate": "2027-01-29",
       "eventType": "release",
       "status": "upcoming",
       "price": null,
@@ -39900,30 +39940,30 @@
       ],
       "description": "",
       "update": "",
-      "color": "#b14aed",
-      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1632993399.jpg",
+      "color": "#f0c419",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1692633845.jpg",
       "source": {
         "name": "인벤 발매 캘린더",
         "url": "https://www.inven.co.kr/webzine/calendar/"
       },
-      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13470",
-      "trailer": "https://youtu.be/HS9bCamdNCc",
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13936",
+      "trailer": "https://youtu.be/r64qPnUwHxY",
       "content": [
         {
           "t": "p",
-          "v": "Warhammer 40,000: Dark Heresy는 칼릭시스 섹터에서 황제의 심판관 보좌관으로서 배신과 이단을 파헤치는 grimdark CRPG다. 오울캣 게임즈가 개발하며, Tyrant Star라는 신비로운 위협을 추적하며 부패, 제노스 영향, 악마 감염을 뿌리 뽑는다. 워밴드 동료들의 도덕 갈등과 신앙 대 진실의 딜레마가 서사를 이끈다."
+          "v": "'에스텔라'는 우주를 여행하는 황금 혜성을 따라 펼쳐지는 몽환적인 여정을 다룬 PC 전용 3D 건반/마우스 리듬 액션 게임이다. 고대부터 은하계의 행성들을 수호해 온 황금 혜성이 지나갈 때마다 새로운 행성의 이야기가 피어나고, 우주의 질서를 위협하는 검은 그림자에 맞서 혜성이 선택한 각 행성의 주역들이 겪는 운명적인 모험이 음악과 함께 펼쳐진다."
         },
         {
           "t": "p",
-          "v": "조사 중심 게임플레이로 증거 분석, 용의자 심문, 사건 연결을 통해 음모를 밝히며, 동료의 통찰이 단서를 제공한다. 턴제 전투에서는 사기 시스템과 신체 부위 타격, 집중 능력 교란으로 전략성을 강조한다. 잘못된 판결도 진행을 막지 않으나 세계에 파장을 일으킨다."
+          "v": "조작 체계는 화면 중앙을 둘러싼 8각 트랙 판정 인터페이스를 채택하여 독창적인 손맛을 전달한다. 플레이어는 마우스로 궤적을 조준하고 키보드로 노트를 입력하는 복합적인 컨트롤을 수행해야 한다. 단타, 롱노트, 회피 등 다채로운 형태와 색상의 노트가 쏟아지며, 트랙 바깥뿐만 아니라 상단에서 날아드는 스카이 노트를 통해 입체적이면서도 역동적인 리듬감을 구현했다."
         },
         {
           "t": "p",
-          "v": "파라노이아와 죄책감이 주제인 어두운 이야기로, 매 판결이 영혼의 대가를 요구한다. 알파 테스트를 통해 전투와 탐정 요소를 확인할 수 있으며, Rogue Trader의 자유와 달리 결과의 무게를 탐구한다. 이단의 대가로 인류를 지키는 비밀 전쟁이 펼쳐진다."
+          "v": "스토리 모드는 챕터별로 구성된 행성 탐사 시스템으로 전개된다. 각 행성은 고유한 음악 스타일과 서사 테마를 지니고 있으며, 곡을 완주함에 따라 캐릭터들의 비하인드 스토리와 신규 트랙이 순차적으로 해금된다. 이외에도 멀티플레이어 대전 모드와 독립된 난이도 구간을 제공하는 카오스 플래닛 등 다양한 콘텐츠가 마련되어 있다."
         },
         {
-          "t": "yt",
-          "v": "HS9bCamdNCc"
+          "t": "img",
+          "v": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1692633845.jpg"
         }
       ]
     },
@@ -40497,6 +40537,54 @@
         {
           "t": "yt",
           "v": "C5qWGaqzk98"
+        }
+      ]
+    },
+    {
+      "id": "inven-13470",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "titleKr": "워해머40,000: 다크 헤레시",
+      "developer": "미상",
+      "publisher": "미상",
+      "platforms": [
+        "PC"
+      ],
+      "genres": [],
+      "releaseDate": "2027-02-25",
+      "eventType": "release",
+      "status": "upcoming",
+      "price": null,
+      "hypeScore": null,
+      "rating": null,
+      "tags": [
+        "인벤"
+      ],
+      "description": "",
+      "update": "",
+      "color": "#b14aed",
+      "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1632993399.jpg",
+      "source": {
+        "name": "인벤 발매 캘린더",
+        "url": "https://www.inven.co.kr/webzine/calendar/"
+      },
+      "detailUrl": "https://www.inven.co.kr/webzine/calendar/game/13470",
+      "trailer": "https://youtu.be/HS9bCamdNCc",
+      "content": [
+        {
+          "t": "p",
+          "v": "Warhammer 40,000: Dark Heresy는 칼릭시스 섹터에서 황제의 심판관 보좌관으로서 배신과 이단을 파헤치는 grimdark CRPG다. 오울캣 게임즈가 개발하며, Tyrant Star라는 신비로운 위협을 추적하며 부패, 제노스 영향, 악마 감염을 뿌리 뽑는다. 워밴드 동료들의 도덕 갈등과 신앙 대 진실의 딜레마가 서사를 이끈다."
+        },
+        {
+          "t": "p",
+          "v": "조사 중심 게임플레이로 증거 분석, 용의자 심문, 사건 연결을 통해 음모를 밝히며, 동료의 통찰이 단서를 제공한다. 턴제 전투에서는 사기 시스템과 신체 부위 타격, 집중 능력 교란으로 전략성을 강조한다. 잘못된 판결도 진행을 막지 않으나 세계에 파장을 일으킨다."
+        },
+        {
+          "t": "p",
+          "v": "파라노이아와 죄책감이 주제인 어두운 이야기로, 매 판결이 영혼의 대가를 요구한다. 알파 테스트를 통해 전투와 탐정 요소를 확인할 수 있으며, Rogue Trader의 자유와 달리 결과의 무게를 탐구한다. 이단의 대가로 인류를 지키는 비밀 전쟁이 펼쳐진다."
+        },
+        {
+          "t": "yt",
+          "v": "HS9bCamdNCc"
         }
       ]
     },
@@ -60681,6 +60769,26 @@
   ],
   "news": [
     {
+      "id": "invennews-325055",
+      "title": "마신의 힘으로 해방된 '멜리오다스', 일곱 개의 대죄: 오리진 신규 업데이트",
+      "url": "https://www.inven.co.kr/webzine/news/?news=325055",
+      "source": "인벤",
+      "date": "2026.12.31",
+      "time": "10:25",
+      "summary": "넷마블은 넷마블에프앤씨가 개발한 일곱 개의 대죄: Origin에 어설트 모드 멜리오다스를 추가하고 신규 지역 케인즈 마을과 메인 스토리 ACT 19를 선보인다. 성장 부담을 낮춘 신규 영웅은 전반격 능력을 갖췄다. 또한 SSR 픽업 영웅 선택권 등 역대 최대 보상을 제공하며 2027년 1월 6일부터 에스카노르가 이벤트 보스로 등장한다. 이 외에도 몽환의 틈과 리듬 미니게임 호크 비트 등 다채로운 콘텐츠가 마련되었으니 확인해보길.....",
+      "image": "https://static.inven.co.kr/column/webzine3/news/202612/i1300205344.jpg"
+    },
+    {
+      "id": "invennews-323500",
+      "title": "[인벤어워드] 'AI가 만든 게임이 아닌, AI로 만든 게임' 슬롯바운드 김민 대표",
+      "url": "https://www.inven.co.kr/webzine/news/?news=323500",
+      "source": "인벤",
+      "date": "2026.12.31",
+      "time": "09:00",
+      "summary": "인벤은 2026년 올해의 인물로 옵티마 아치 김민 대표를 선정했다. 그는 개발 경험이 전무함에도 생성형 AI를 적극 활용해 1인 개발 게임 슬롯바운드를 완성했다. 지난해 10월 17일 개발을 시작한 이 게임은 지난 7월 10일 스팀 데모 공개 후 순위 2위를 기록했고, 11월 정식 출시 후 일주일 만에 20만 장이 판매되며 스팀에서 매우 긍정적인 평가를 받았다. AI 활용을 투명하게 공개하고 게임의 본질적 재미에 집중한 그의 행보는.....",
+      "image": "https://static.inven.co.kr/column/2026/12/29/news/thumb/s1319706784.jpg"
+    },
+    {
       "id": "invennews-325053",
       "title": "2,200만장 판 메챠 카멜레온, 신작 대전 게임도 예고",
       "url": "https://www.inven.co.kr/webzine/news/?news=325053",
@@ -61259,26 +61367,6 @@
       "time": "10:55",
       "summary": "밸로프는 라스트오리진의 신규 피규어 2종 예약 판매를 시작하고 일본판 오리지널 사운드트랙(OST)을 출시했다고 28일 밝혔다. 피규어는 통상판과 스페셜 에디션으로 나뉘며, 2027년 6월 발매할 예정이다. 신규 피규어 '에라토 오르카 바니(onlyfanz)'는 일본 제조사 KEYAKI Hobby가 게임 내 아이돌 캐릭터 '에라토'의 스킨을 바탕으로 제작했다...",
       "image": "https://static.inven.co.kr/column/2026/12/28/news/thumb/s1996750976.jpg"
-    },
-    {
-      "id": "invennews-324981",
-      "title": "T1, 2027 공식 멤버십 4종 운영 시작",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324981",
-      "source": "인벤",
-      "date": "2026.12.28",
-      "time": "10:53",
-      "summary": "T1 Entertainment & Sports가 28일 오전 9시부터 2027 T1 공식 멤버십 판매를 시작했다. 이번 멤버십은 프리미엄 연간권 등 총 4종이며, 프리미엄 연간권은 31일까지, 연간권은 2027년 1월 31일까지 판매한다. 플랫폼 구축에는 비마이프렌즈의 비스테이지가 활용되었으며, 서우석 비마이프렌즈 대표는 팬덤이 IP 비즈니스로 확장되도록 T1과 협업해 온라인과 오프라인 경험을 제공하겠다고 밝혔다....",
-      "image": "https://static.inven.co.kr/column/2026/12/28/news/thumb/s1231582989.png"
-    },
-    {
-      "id": "invennews-324979",
-      "title": "경콘진, 게임 개발 AI 가이드북 4종 공개",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324979",
-      "source": "인벤",
-      "date": "2026.12.28",
-      "time": "10:42",
-      "summary": "경기도와 경기콘텐츠진흥원(이하 경콘진)은 중소 게임 개발사의 인공지능(AI) 활용 역량을 높이기 위한 게임 개발 AI 활용 가이드북 4종을 12월 28일 공개했다. 가이드북에는 2026년 경기 게임 제작 지원 사업의 AI융합 분야에 참여한 몽가, 잼스트리, 이지팍스, 익스릭스 등 4개사의 개발 경험을 담았다. 개발 환경을 구축하는 방법부터 단계별 AI 활용...",
-      "image": "https://static.inven.co.kr/column/2026/12/28/news/thumb/s1841379415.jpg"
     }
   ]
 }
