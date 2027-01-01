@@ -1,4 +1,4 @@
-diag_at=2027-01-01T01:45:52.799Z
+diag_at=2027-01-01T05:20:32.337Z
 game_targets=15
 game inven-7335 https://www.inven.co.kr/webzine/calendar/game/7335 status=200 len=124363
   title=파이널 블레이드 - 게임 캘린더 - 인벤

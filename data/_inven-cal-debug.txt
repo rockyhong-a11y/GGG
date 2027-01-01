@@ -1,8 +1,8 @@
-fetched_at=2027-01-01T01:44:51.972Z
+fetched_at=2027-01-01T05:19:29.604Z
 url=https://www.inven.co.kr/webzine/calendar/
 status=200
 error=
-html_length=307794
+html_length=307622
 calendar_game_links=47
 news_links=4
 upload_imgs=94
